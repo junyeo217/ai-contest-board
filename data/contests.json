@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-11-28T19:00:00+09:00",
+  "generated_at": "2026-11-29T19:00:00+09:00",
   "notice": "국내 AI 이미지·영상·생성형 AI 관련 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "sections": {
     "starting_today": [],
     "ongoing": [
-      {
-        "title": "제6회 숏츠멘터리 공모전 [AI시대, 기후기록]",
-        "category": "AI 영상",
-        "organizer": "(사)지속가능월드네트워크",
-        "submission_start": "2026-10-12",
-        "submission_end": "2026-11-28",
-        "result_date": "수상작 발표: 2026년 12월 10일(목) / 시상식 추후 공지",
-        "url": "https://www.sdgsworld.net/notice/%EC%A0%9C6%ED%9A%8C-%EC%88%8F%EC%B8%A0%EB%A9%98%ED%84%B0%EB%A6%AC-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EC%9E%AC%EA%B3%B5%EA%B3%A0",
-        "source_type": "official_notice",
-        "discovery_source": "aside",
-        "discovery_url": "https://contest.486studio.com/",
-        "evidence": "지속가능월드네트워크 공식 재공고(sdgsworld.net)에서 주제 'AI시대, 기후기록', 접수 기간 2026년 10월 12일(월)~11월 28일(토), 수상작 발표 2026년 12월 10일(목)을 확인했습니다. 접수는 구글폼으로 받으며, 1차 공모 응모작은 재제출 없이 재공모 심사에 포함됩니다.",
-        "summary": "AI시대와 기후 기록을 주제로 한 숏폼·다큐 영상 공모전으로, 접수 마감이 2026년 11월 28일입니다.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-27T19:17:00+09:00"
-      },
       {
         "title": "2026 서울관광 프롬프톤",
         "category": "생성형 AI",
@@ -293,6 +277,22 @@
         "source_checked_at": "2026-10-31T19:00:00+09:00"
       },
       {
+        "title": "숏만연구소X칼로데이터 AI 제품광고 공모전 (칼로클립 제품 영상 AI 공모전)",
+        "category": "AI 영상",
+        "organizer": "숏만연구소 (후원: 칼로데이터)",
+        "submission_start": "2026-11-23",
+        "submission_end": "2026-12-15",
+        "result_date": "미기재",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeRH-Tw1p0_qfLA8QtvDc6ZkdV7mWLj-5bPf8R-blGYr_l_bA/viewform",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.campuspick.com/contest/view?id=37168",
+        "evidence": "공식 신청 폼에 '신청폼 제출 마감 12/14(월)', '출품작 마감일 12/15(화) 23시 59분'이라고 적혀 있다. 주최 공식 인스타그램(instagram.com/p/DgE3QU7EjrC)도 접수 11/23~12/14, 작품 제출 마감 12/15(화)로 적는다. 칼로클립 AI 활용이 필수이고 제출 영상은 칼로데이터 공식 SNS·유료 광고 등에 활용되며 편집될 수 있다(신청 폼 2차 활용 동의 항목). 수상자 발표일과 참가비는 공식 원문에서 확인하지 못해 미기재로 둔다.",
+        "summary": "칼로클립 AI로 만든 15초~1분 세로형 제품 광고 영상을 모집하며 총상금은 170만 원이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-29T19:19:00+09:00"
+      },
+      {
         "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」",
         "category": "AI 영상",
         "organizer": "(주)공자아카데미 주최, 서울공자아카데미 주관, 주한중국대사관·(사법)한중문화협력연구원 후원",
@@ -438,6 +438,22 @@
       }
     ],
     "awaiting_results": [
+      {
+        "title": "제6회 숏츠멘터리 공모전 [AI시대, 기후기록]",
+        "category": "AI 영상",
+        "organizer": "(사)지속가능월드네트워크",
+        "submission_start": "2026-10-12",
+        "submission_end": "2026-11-28",
+        "result_date": "수상작 발표: 2026년 12월 10일(목) / 시상식 추후 공지",
+        "url": "https://www.sdgsworld.net/notice/%EC%A0%9C6%ED%9A%8C-%EC%88%8F%EC%B8%A0%EB%A9%98%ED%84%B0%EB%A6%AC-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EC%9E%AC%EA%B3%B5%EA%B3%A0",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://contest.486studio.com/",
+        "evidence": "지속가능월드네트워크 공식 재공고(sdgsworld.net)에서 주제 'AI시대, 기후기록', 접수 기간 2026년 10월 12일(월)~11월 28일(토), 수상작 발표 2026년 12월 10일(목)을 확인했습니다. 접수는 구글폼으로 받으며, 1차 공모 응모작은 재제출 없이 재공모 심사에 포함됩니다.",
+        "summary": "AI시대와 기후 기록을 주제로 한 숏폼·다큐 영상 공모전으로, 접수 마감이 2026년 11월 28일입니다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-27T19:17:00+09:00"
+      },
       {
         "title": "제2회 잠실 미디어아트 공모전",
         "category": "AI 영상",
