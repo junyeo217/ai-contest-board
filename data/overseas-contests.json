@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:00:00+09:00",
+  "generated_at": "2026-11-30T07:00:00+09:00",
   "notice": "해외 AI 이미지·영상 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "scope": {
     "countries": [
@@ -37,40 +37,6 @@
   "sections": {
     "starting_today": [],
     "ongoing": [
-      {
-        "title": "Melbourne AI Film Festival 2026",
-        "category": "AI 영상",
-        "country": "Australia / International",
-        "organizer": "Melbourne AI Film Festival",
-        "submission_start": "2026-06-29",
-        "submission_end": "2026-11-29",
-        "result_date": "2026-12-12 행사·시상",
-        "url": "https://maiff.com.au/submit",
-        "source_type": "official_apply_page",
-        "discovery_source": "aside",
-        "discovery_url": "https://maiff.com.au/submit",
-        "evidence": "Melbourne AI Film Festival 공식 제출 페이지가 전 세계 18세 이상 참가, 2026-06-29 접수 시작, 11-08 정규 마감과 11-29 최종 마감, 12-12 멜버른 행사·시상을 명시함. 1~12분 내러티브·다큐멘터리·애니메이션에 AI 생성 요소를 요구하며 하이브리드 제작도 허용함. 페이지의 10-17 통지 표기는 후속 마감보다 앞서 일정 불일치가 있어 결과일로 사용하지 않음.",
-        "summary": "AI 생성 요소를 활용한 1~12분 내러티브·다큐멘터리·애니메이션을 전 세계에서 모집하는 멜버른 영화제.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-06T07:00:00+09:00"
-      },
-      {
-        "title": "WAICY 2026 – AI Generated Art & Video Tracks",
-        "category": "AI 이미지·영상",
-        "country": "Global / Online",
-        "organizer": "World Artificial Intelligence Competition for Youth (WAICY)",
-        "submission_start": "2026-10-01",
-        "submission_end": "2026-11-29",
-        "result_date": "2026-12-07",
-        "url": "https://www.waicy.org/waicy-2026/",
-        "source_type": "official_apply_page",
-        "discovery_source": "aside",
-        "discovery_url": "https://www.waicy.org/waicy-2026/",
-        "evidence": "WAICY 공식 페이지가 전 세계 6~18세 학생의 개인·팀 온라인 참가, 2026-10-01 접수 시작, 11-29 17:00 ET 마감, 12-07 온라인 수상 발표를 명시함. AI Generated Art와 AI Generated Video 트랙을 운영함.",
-        "summary": "전 세계 6~18세 학생이 AI 생성 이미지 또는 짧은 AI 영상으로 참가하는 글로벌 온라인 대회.",
-        "status": "진행중",
-        "source_checked_at": "2026-10-24T07:05:59+09:00"
-      },
       {
         "title": "Veritas AI Film Festival 2027",
         "category": "AI 영상",
@@ -463,6 +429,23 @@
         "source_checked_at": "2026-11-24T07:24:00+09:00"
       },
       {
+        "title": "Turquoise International AI Film Festival",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Turquoise International AI Film Festival (Türkiye)",
+        "submission_start": "2026-08-11",
+        "submission_end": "2026-12-10",
+        "result_date": "2027-01-01 통지 · 2027-01-15~16 행사 (FilmFreeway 표기)",
+        "url": "https://filmfreeway.com/turquoiseai",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/festivals?q=AI%20film",
+        "evidence": "FilmFreeway 공식 접수 페이지 Dates & Deadlines에 Opening Date 2026-08-11, Regular Deadline 2026-12-10(유일한 마감), Notification Date 2027-01-01, Event Date 2027-01-15~16이 표기되어 있다(PT 기준). 규칙에 'The use of artificial intelligence in the visual creation process is mandatory for all submitted works.'라고 명시되어 있다.",
+        "summary": "튀르키예 주최 국제 AI 영화제로, AI 활용이 필수이며 FilmFreeway에서 2026-12-10까지 온라인 접수한다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-30T07:20:00+09:00"
+      },
+      {
         "title": "CartesianForms: Architecture Reimagined",
         "category": "AI 디자인",
         "country": "Global",
@@ -563,6 +546,40 @@
         "summary": "Showrunner의 Gossip Goblin 세계관으로 2~20분 AI 영화를 만드는 온라인 공모전.",
         "status": "진행중",
         "source_checked_at": "2026-10-23T10:58:11+09:00"
+      },
+      {
+        "title": "London AI-Qualified Festival",
+        "category": "AI 영상",
+        "country": "United Kingdom",
+        "organizer": "London AI-Qualified Festival",
+        "submission_start": "2026-08-25",
+        "submission_end": "2026-12-15",
+        "result_date": "2026-12-22 통지 · 2026-12-29 행사 (FilmFreeway 표기)",
+        "url": "https://filmfreeway.com/laiqfestival",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/festivals?q=AI%20film",
+        "evidence": "FilmFreeway 공식 접수 페이지 Dates & Deadlines에 Opening Date 2026-08-25, 마지막 마감 Pre-Final Deadline 2026-12-15, Notification Date 2026-12-22, Event Date 2026-12-29가 표기되어 있다(PT 기준). 규칙에 'AI-generated, AI-assisted, and traditionally produced films compete equally.'라고 명시되어 있다.",
+        "summary": "런던 상영을 포함한 AI 영화제로, AI 생성·보조 영화를 받으며 FilmFreeway에서 2026-12-15까지 접수한다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-30T07:20:00+09:00"
+      },
+      {
+        "title": "Silicon Valley AI Film Festival 2027 (SVAIFF)",
+        "category": "AI 영상",
+        "country": "United States",
+        "organizer": "Silicon Valley AI Film Festival",
+        "submission_start": "2026-03-01",
+        "submission_end": "2026-12-15",
+        "result_date": "2026-12-31 통지 · 2027-01-10~11 행사 (FilmFreeway 표기)",
+        "url": "https://filmfreeway.com/siliconvalleyaifilmfestival",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/festivals?q=AI%20film",
+        "evidence": "FilmFreeway 공식 접수 페이지 Dates & Deadlines에 Opening Date 2026-03-01, Regular Deadline 2026-12-15(유일한 마감), Notification Date 2026-12-31, Event Date 2027-01-10~11이 표기되어 있다(PT 기준). 소개에 'focusing on the creation of film and television content using AI-generating tools'라고 명시되어 있다.",
+        "summary": "미국 실리콘밸리 AI 영화제로, AI 생성 또는 AI 활용이 실질적인 영상을 받으며 FilmFreeway에서 2026-12-15까지 접수한다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-30T07:20:00+09:00"
       },
       {
         "title": "AI Slop Film Festival 2027 – Season 2",
@@ -1229,6 +1246,40 @@
       }
     ],
     "awaiting_results": [
+      {
+        "title": "Melbourne AI Film Festival 2026",
+        "category": "AI 영상",
+        "country": "Australia / International",
+        "organizer": "Melbourne AI Film Festival",
+        "submission_start": "2026-06-29",
+        "submission_end": "2026-11-29",
+        "result_date": "2026-12-12 행사·시상",
+        "url": "https://maiff.com.au/submit",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://maiff.com.au/submit",
+        "evidence": "Melbourne AI Film Festival 공식 제출 페이지가 전 세계 18세 이상 참가, 2026-06-29 접수 시작, 11-08 정규 마감과 11-29 최종 마감, 12-12 멜버른 행사·시상을 명시함. 1~12분 내러티브·다큐멘터리·애니메이션에 AI 생성 요소를 요구하며 하이브리드 제작도 허용함. 페이지의 10-17 통지 표기는 후속 마감보다 앞서 일정 불일치가 있어 결과일로 사용하지 않음.",
+        "summary": "AI 생성 요소를 활용한 1~12분 내러티브·다큐멘터리·애니메이션을 전 세계에서 모집하는 멜버른 영화제.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-06T07:00:00+09:00"
+      },
+      {
+        "title": "WAICY 2026 – AI Generated Art & Video Tracks",
+        "category": "AI 이미지·영상",
+        "country": "Global / Online",
+        "organizer": "World Artificial Intelligence Competition for Youth (WAICY)",
+        "submission_start": "2026-10-01",
+        "submission_end": "2026-11-29",
+        "result_date": "2026-12-07",
+        "url": "https://www.waicy.org/waicy-2026/",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.waicy.org/waicy-2026/",
+        "evidence": "WAICY 공식 페이지가 전 세계 6~18세 학생의 개인·팀 온라인 참가, 2026-10-01 접수 시작, 11-29 17:00 ET 마감, 12-07 온라인 수상 발표를 명시함. AI Generated Art와 AI Generated Video 트랙을 운영함.",
+        "summary": "전 세계 6~18세 학생이 AI 생성 이미지 또는 짧은 AI 영상으로 참가하는 글로벌 온라인 대회.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-10-24T07:05:59+09:00"
+      },
       {
         "title": "Higgsfield Talent Contest 2026",
         "category": "AI 영상",
@@ -2414,6 +2465,6 @@
       }
     ]
   },
-  "change_notes": "2026-11-29 07:00: 신규 1건(The Year of More: an ElevenCreative competition), 변경 0건, 결과 확인 0건, 섹션 이동 0건. The Year of More(ElevenLabs)는 공식 규칙 원문을 직접 열어 기간(11-16~11-30 ET)·발표일·자격을 재확인해 추가(마감 한국시간 12-01 13:59:59). 결과 게시물 확인 0건(Higgsfield Talent 잠정 발표 12-03 예정, I'Mpossible 12-12 예정). 접수 시작일 미확인으로 보류: 京都AI映画祭2026(마감 11-30 23:59 JST), 札幌国際AI映画祭('2026年12月 受付開始予定', 마감 2027-03-31), AI Cinema Festival Québec City 2027, AI Cinema Festival NYC 2027, NEXTALE Award, SVAIFF 2027, London AI-Qualified Festival, LundinStudio AI FF 2027, ReelFlix AI Series Competition(마감 12-31). CapCut Marketing Skill Challenge는 시작일 표기 충돌(11-09/11-11)로 보류. 충돌로 기존 값 유지: Artefact AI FF 2026(09-02~12-02 vs 'Dec 9~Jan 13'), PAIFF 통지일(28 vs 29 Nov), WAICF 마감(JIFF 12-15 vs filmdais.com Extended 12-05). Chroma Awards S2는 공식 페이지 Jan 7, 2027 재확인. FilmFreeway는 Cloudflare 확인 화면으로 계속 열리지 않아 AI 요건 보류 후보는 그대로.",
+  "change_notes": "2026-11-30 07:00: 신규 3건(London AI-Qualified Festival, Silicon Valley AI Film Festival 2027 (SVAIFF), Turquoise International AI Film Festival), 변경 0건, 결과 확인 0건, 섹션 이동 2건. 신규 3건은 FilmFreeway 원문(Aside 브라우저 열람, 2차 원문 대조 일치)으로 기간·AI 요건 확인. 보류: Toronto AI Awards(1·2차 열람 마감 불일치 2027-06-29 vs 06-22), Australian AI Festival(AI 전용/부문 문구 원문 미확인), 京都AI映画祭2026·札幌国際AI映画祭(접수 시작일 미기재), CapCut Marketing Skill Challenge(마감 12-09 UTC+8 vs 캠페인 페이지 12-10 충돌), AI Cinema Festival Québec City/NYC 2027·NEXTALE·LundinStudio·ReelFlix·Dubai AI Film Award 2nd·WAICF(공식 페이지 미확인). AI London Film Festival 2027 마감 변경 제안(02-26)은 원문 재대조 결과 Final Deadline 2027-02-24로 기존 값이 맞아 미적용. DPIFF 공식 페이지 'Regular Deadline 30 Nov 2026' 표기는 최종 마감 미확인으로 기존 12-31 유지. Artefact AI FF 접수기간 표기 충돌 미해결. 결과 게시물 확인 0건. AI 플랫폼 공식 챌린지 19곳 전수 확인은 못 함.",
   "verification_pending": []
 }
