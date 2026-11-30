@@ -1,25 +1,26 @@
 {
-  "generated_at": "2026-11-29T19:00:00+09:00",
+  "generated_at": "2026-11-30T19:00:00+09:00",
   "notice": "국내 AI 이미지·영상·생성형 AI 관련 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "sections": {
-    "starting_today": [],
-    "ongoing": [
+    "starting_today": [
       {
-        "title": "2026 서울관광 프롬프톤",
-        "category": "생성형 AI",
-        "organizer": "서울관광재단",
-        "submission_start": "2026-11-09",
-        "submission_end": "2026-11-29",
-        "result_date": "미기재",
-        "url": "https://www.sto.or.kr/unitrcrit/16809_/16809",
-        "source_type": "official_notice",
+        "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
+        "category": "AI 영상",
+        "organizer": "티엔제이인터내셔널 (후원: KNN Media Plus)",
+        "submission_start": "2026-11-30",
+        "submission_end": "2027-01-30",
+        "result_date": "2027년 3월 중",
+        "url": "https://storyleague.co.kr/",
+        "source_type": "official_homepage",
         "discovery_source": "aside",
-        "discovery_url": "https://linkareer.com/activity/363459",
-        "evidence": "서울관광재단 공식 모집공고(sto.or.kr, 2026-11-09 작성)에 접수 기간 11.9~11.29이며 제출 기한은 11/29 23:59 KST로 적혀 있습니다. 생성형 AI와 바이브코딩으로 24시간 내 구동 프로토타입을 만드는 대회입니다. 결과 발표일은 공고 본문에서 확인하지 못했습니다.",
-        "summary": "생성형 AI와 프롬프트로 서울관광 서비스 프로토타입을 만드는 IT 개발 대회로, 11월 29일 23:59 KST에 접수가 마감됩니다.",
+        "discovery_url": "https://ai-radar.kr/contests",
+        "evidence": "공식 홈페이지(storyleague.co.kr)에서 모집 기간 2026.11.30~2027.01.30, 수상작 발표 2027년 3월 중, 총상금 400만 원, 생성형 AI 활용 필수 안내를 직접 확인했습니다. 접수 마감 시각은 공식 페이지에서 확인하지 못했습니다.",
+        "summary": "생성형 AI로 2분 이내 오리지널 스토리 영상 예고편을 만드는 공모전으로, 총상금은 400만 원입니다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T19:26:00+09:00"
-      },
+        "source_checked_at": "2026-11-30T19:15:00+09:00"
+      }
+    ],
+    "ongoing": [
       {
         "title": "문경시 관광 AI 영상 공모전",
         "category": "AI 영상",
@@ -163,6 +164,22 @@
         "summary": "부산 시민 대상으로 저상버스를 주제로 한 사진 및 AI 이미지 공모전이며 접수는 12월 4일까지다.",
         "status": "진행중",
         "source_checked_at": "2026-11-23T19:17:00+09:00"
+      },
+      {
+        "title": "2026년 전남광주 청소년 기후행동(디지털편) AI 활용 숏폼 공모전",
+        "category": "AI 영상",
+        "organizer": "미확인 (공고는 한국인터넷진흥원 알림마당 게시)",
+        "submission_start": "2026-11-16",
+        "submission_end": "2026-12-04",
+        "result_date": "미기재",
+        "url": "https://www.kisa.or.kr/401/form?postSeq=3803&page=1",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://scholar.yshme.com/c/board:d20ade29cb6c880d",
+        "evidence": "KISA 공지(2026-11-18 등록)에서 접수 기간 11.16(월)~12.4(금), 생성형 AI 1개 이상 활용, 60초 이내, 총상금 300만 원, 전남·광주 거주 만 8~18세 대상을 직접 확인했습니다. 결과 발표일은 본문에서 찾지 못해 미기재로 두었습니다.",
+        "summary": "전남·광주 청소년이 생성형 AI로 디지털 안전과 기후행동을 주제로 60초 숏폼을 만드는 공모전입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-30T19:15:00+09:00"
       },
       {
         "title": "제1회 CLIIP AI 웹툰 영상화 공모전",
@@ -438,6 +455,22 @@
       }
     ],
     "awaiting_results": [
+      {
+        "title": "2026 서울관광 프롬프톤",
+        "category": "생성형 AI",
+        "organizer": "서울관광재단",
+        "submission_start": "2026-11-09",
+        "submission_end": "2026-11-29",
+        "result_date": "미기재",
+        "url": "https://www.sto.or.kr/unitrcrit/16809_/16809",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/363459",
+        "evidence": "서울관광재단 공식 모집공고(sto.or.kr, 2026-11-09 작성)에 접수 기간 11.9~11.29이며 제출 기한은 11/29 23:59 KST로 적혀 있습니다. 생성형 AI와 바이브코딩으로 24시간 내 구동 프로토타입을 만드는 대회입니다. 결과 발표일은 공고 본문에서 확인하지 못했습니다.",
+        "summary": "생성형 AI와 프롬프트로 서울관광 서비스 프로토타입을 만드는 IT 개발 대회로, 11월 29일 23:59 KST에 접수가 마감됩니다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-21T19:26:00+09:00"
+      },
       {
         "title": "제6회 숏츠멘터리 공모전 [AI시대, 기후기록]",
         "category": "AI 영상",
