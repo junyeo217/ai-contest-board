@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:00:00+09:00",
+  "generated_at": "2026-12-04T07:00:00+09:00",
   "notice": "해외 AI 이미지·영상 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "scope": {
     "countries": [
@@ -37,40 +37,6 @@
   "sections": {
     "starting_today": [],
     "ongoing": [
-      {
-        "title": "Jade Lens Awards 2026 – ZenCreator × Seedance",
-        "category": "AI 영상",
-        "country": "International",
-        "organizer": "Dimeris Ltd. / ZenCreator",
-        "submission_start": "2026-11-13",
-        "submission_end": "2026-12-03",
-        "result_date": "2026-12-11",
-        "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://zencreator.pro/events/contests/jade-lens-awards",
-        "evidence": "ZenCreator 공식 규정은 2026-11-13 00:00 UTC부터 12-03 23:59:59 UTC까지 접수하고 12-11 결과를 발표한다고 명시함. 합법적으로 참가 가능한 18세 이상 유료 계정 이용자가 ZenCreator 안에서 Seedream 이미지와 Seedance 영상으로 아시아 예술·전설을 주제로 한 30초 이하 영상을 제작함.",
-        "summary": "아시아 예술과 전설을 주제로 Seedream·Seedance를 활용하는 국제 AI 단편 영상 공모전.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
-      },
-      {
-        "title": "Kling Image 4.0 8K Creative Challenge",
-        "category": "AI 이미지·영상",
-        "country": "International (국가 제한 문구 미확인)",
-        "organizer": "Kling AI",
-        "submission_start": "2026-11-17",
-        "submission_end": "2026-12-03",
-        "result_date": "2026-12-18 (Winners Announcement)",
-        "url": "https://kling.ai/app/activity-zone?id=951146223321362494",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://kling.ai/app/activity-zone?id=951146223321362494",
-        "evidence": "Kling 공식 활동 페이지에 Event Duration 2026/11/17 07:00:00 ~ 2026/12/03 07:59:59 (UTC-8)와 Winners Announcement December 18, 2026이 표기되어 있다. 현금 상금 표와 국가 제한은 확인하지 못했다.",
-        "summary": "Kling Image 4.0으로 만든 이미지와 영상을 받는 공모로 2026-12-03 (UTC-8)에 마감되며 현금 상금은 독립 창작자 대상이다.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
-      },
       {
         "title": "AI Film Award 2027 – 1 Billion Followers Summit",
         "category": "AI 영상",
@@ -138,6 +104,23 @@
         "summary": "전 세계 전문 크리에이터와 에이전시의 AI 기반 시각 스토리텔링·디자인·이미지·영상 공모전으로, 접수가 종료되어 결과 발표를 기다립니다.",
         "status": "진행중",
         "source_checked_at": "2026-11-21T07:24:00+09:00"
+      },
+      {
+        "title": "Higgsfield WCC#7: Before They Meet",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Higgsfield AI",
+        "submission_start": "2026-12-02",
+        "submission_end": "2026-12-08",
+        "result_date": "2026-12-09 (공식 타임라인 Winners 표기)",
+        "url": "https://higgsfield.ai/contests/wcc-before-they-meet",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://higgsfield.ai/contests",
+        "evidence": "Higgsfield 공식 챌린지 페이지 타임라인에 '제출 접수 중 12월 2일 – 12월 8일', '심사 12월 8일 – 12월 9일', '수상작 12월 9일'이 표기되어 있다(마감 시각 미기재). 공식 위클리 챌린지 규칙 6.3은 '챌린지 페이지의 타임라인이 공식 일정'이라고 명시한다. 목록 카드의 'Open until Dec 09'와 안내문의 'before Sunday 23:59 UTC' 문구는 타임라인과 다르다.",
+        "summary": "Higgsfield 주간 챌린지 WCC#7로, Cinema Studio에서 정확히 120초 애니메이션 필름을 만드는 과제이며 상금은 총 100,000 크레딧이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T07:31:00+09:00"
       },
       {
         "title": "idea.ai Creator Challenge \"Make It Worse. Sell It Better.\"",
@@ -548,6 +531,23 @@
         "source_checked_at": "2026-11-23T07:13:00+09:00"
       },
       {
+        "title": "Berlin AI Film Festival",
+        "category": "AI 영상",
+        "country": "International (주최 Germany, FilmFreeway 접수)",
+        "organizer": "Berlin AI Film Festival",
+        "submission_start": "2026-02-01",
+        "submission_end": "2026-12-31",
+        "result_date": "Notification Date 2027-01-31 (FilmFreeway 표기); 행사 2027-02-16~17",
+        "url": "https://filmfreeway.com/AIBerlin",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/AIBerlin",
+        "evidence": "FilmFreeway 접수 페이지에 Opening Date 2026-02-01, Late Deadline 2026-07-31, Extended Deadline 2026-12-31, Notification 2027-01-31, Event 2027-02-16~17이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'Submissions from all countries and in all languages are welcome'과 AI를 창작 과정에 사용한 영화를 받는다는 문구가 있다. (2026-12-03에는 'currently unavailable'였으나 2026-12-04 정상 게시 재확인)",
+        "summary": "생성형 AI 영상 카테고리를 둔 베를린 AI 영화제이며 FilmFreeway 최종 마감은 2026-12-31이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T07:31:00+09:00"
+      },
+      {
         "title": "Global AI Music Video Awards 2027 (GAIMVA)",
         "category": "AI 영상",
         "country": "International",
@@ -769,6 +769,23 @@
         "source_checked_at": "2026-11-08T07:00:00+09:00"
       },
       {
+        "title": "Milan AI Festival",
+        "category": "AI 영상",
+        "country": "International (주최 Italy, FilmFreeway 접수)",
+        "organizer": "Milan AI Festival (VIA AI Group)",
+        "submission_start": "2026-10-16",
+        "submission_end": "2027-02-15",
+        "result_date": "Notification Date 2027-03-13 (FilmFreeway 표기); 행사 2027-03-13",
+        "url": "https://filmfreeway.com/MilanAIFestival",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/MilanAIFestival",
+        "evidence": "FilmFreeway 접수 페이지에 Opening Date 2026-10-16, Regular 2026-12-15, Late 2027-01-15, Extended Deadline 2027-02-15, Notification 2027-03-13이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'Open to filmmakers, designers and creative teams worldwide', 18세 이상, 생성형 AI가 핵심 창작 요소여야 한다는 조건이 있다.",
+        "summary": "생성형 AI를 창작 도구로 쓴 작업을 받는 밀라노 AI 영화제이며 최종 마감은 2027-02-15이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T07:31:00+09:00"
+      },
+      {
         "title": "AI London Film Festival 2027",
         "category": "AI 영상",
         "country": "United Kingdom",
@@ -920,6 +937,40 @@
         "summary": "CapCut AI Video Studio를 중심으로 1인 제작 방식의 홀리데이 영화를 완성하는 ADC 106th Annual Awards 공식 AI 영화 부문.",
         "status": "진행중",
         "source_checked_at": "2026-10-29T07:00:00+09:00"
+      },
+      {
+        "title": "1st annual Twin Rivers AI Film Fest",
+        "category": "AI 영상",
+        "country": "United States",
+        "organizer": "1st annual Twin Rivers AI Film Fest (Asheville, North Carolina)",
+        "submission_start": "2026-09-30",
+        "submission_end": "2027-03-08",
+        "result_date": "Notification Date 2027-03-20 (FilmFreeway 표기); 행사 2027-03-27",
+        "url": "https://filmfreeway.com/trmf",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/trmf",
+        "evidence": "FilmFreeway 접수 페이지 Dates & Deadlines에 Opening Date 2026-09-30, Regular 2026-11-21, Late 2027-02-01, Last Deadline 2027-03-08, Notification 2027-03-20, Event 2027-03-27이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'All entries must be created with some form of AI'가 명시되어 있고 노스캐롤라이나 애슈빌에서 열린다. 국가 제한·전 세계 참가 문구는 미기재.",
+        "summary": "미국 애슈빌에서 처음 열리는 AI 영화·음악 영화제로, 모든 출품작은 AI를 활용해 제작해야 하며 최종 마감은 2027-03-08이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T07:31:00+09:00"
+      },
+      {
+        "title": "Rome AI Festival (RAIF)",
+        "category": "AI 영상",
+        "country": "International (주최 Italy, FilmFreeway 접수)",
+        "organizer": "Rome AI Festival (VIA AI Group)",
+        "submission_start": "2026-11-06",
+        "submission_end": "2027-03-16",
+        "result_date": "Notification Date 2027-04-06 (FilmFreeway 표기); 행사 2027-04-16",
+        "url": "https://filmfreeway.com/RomeAIFestival",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/RomeAIFestival",
+        "evidence": "FilmFreeway 접수 페이지에 Opening Date 2026-11-06, Earlybird 2027-01-15, Regular 2027-02-16, Late Deadline 2027-03-16, Notification 2027-04-06이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'Open to filmmakers and photographers worldwide'와 생성형 AI를 핵심 창작 요소로 써야 한다는 필수 요건이 있다.",
+        "summary": "전 세계 응모를 받는 생성형 AI 영화제이며 마지막 마감은 2027-03-16이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T07:31:00+09:00"
       },
       {
         "title": "Young Ones 2027 – CapCut: Creative Use of AI",
@@ -1145,6 +1196,40 @@
     ],
     "awaiting_results": [
       {
+        "title": "Jade Lens Awards 2026 – ZenCreator × Seedance",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Dimeris Ltd. / ZenCreator",
+        "submission_start": "2026-11-13",
+        "submission_end": "2026-12-03",
+        "result_date": "2026-12-11",
+        "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://zencreator.pro/events/contests/jade-lens-awards",
+        "evidence": "ZenCreator 공식 규정은 2026-11-13 00:00 UTC부터 12-03 23:59:59 UTC까지 접수하고 12-11 결과를 발표한다고 명시함. 합법적으로 참가 가능한 18세 이상 유료 계정 이용자가 ZenCreator 안에서 Seedream 이미지와 Seedance 영상으로 아시아 예술·전설을 주제로 한 30초 이하 영상을 제작함.",
+        "summary": "아시아 예술과 전설을 주제로 Seedream·Seedance를 활용하는 국제 AI 단편 영상 공모전.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-16T01:19:00+09:00"
+      },
+      {
+        "title": "Kling Image 4.0 8K Creative Challenge",
+        "category": "AI 이미지·영상",
+        "country": "International (국가 제한 문구 미확인)",
+        "organizer": "Kling AI",
+        "submission_start": "2026-11-17",
+        "submission_end": "2026-12-03",
+        "result_date": "2026-12-18 (Winners Announcement)",
+        "url": "https://kling.ai/app/activity-zone?id=951146223321362494",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://kling.ai/app/activity-zone?id=951146223321362494",
+        "evidence": "Kling 공식 활동 페이지에 Event Duration 2026/11/17 07:00:00 ~ 2026/12/03 07:59:59 (UTC-8)와 Winners Announcement December 18, 2026이 표기되어 있다. 현금 상금 표와 국가 제한은 확인하지 못했다.",
+        "summary": "Kling Image 4.0으로 만든 이미지와 영상을 받는 공모로 2026-12-03 (UTC-8)에 마감되며 현금 상금은 독립 창작자 대상이다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-21T07:24:00+09:00"
+      },
+      {
         "title": "Artefact AI Film Festival 2026 – (Dis)Connection",
         "category": "AI 영상",
         "country": "International",
@@ -1176,7 +1261,11 @@
         "evidence": "Higgsfield 공식 챌린지 화면이 2026-11-26 02:00 KST(11-25 17:00 UTC) 제출 접수 시작, 12-02 02:00 KST(12-01 17:00 UTC) 심사 전환, 12-03 02:00 KST 수상작 발표를 표시하고, '제출 마감까지' 카운트다운이 12-02 02:00 KST에 끝남. 정확히 120초 가로형(16:9·21:9) 애니메이션을 요구하며 AI 이미지·영상 생성은 Higgsfield 안에서 해야 하고(오디오는 다른 AI 도구·보유 음원 가능, 외부 편집 허용) 총 100,000 credits를 시상함.",
         "summary": "하나의 고정 프레임이 시간에 따라 변하는 모습을 정확히 120초 애니메이션으로 만드는 Higgsfield 글로벌 주간 챌린지.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-28T07:22:00+09:00"
+        "source_checked_at": "2026-11-28T07:22:00+09:00",
+        "results_confirmed": true,
+        "results_published_at": "2026-12-02",
+        "results_url": "https://higgsfield.ai/contests/wcc-the-fixed-frame",
+        "results_evidence": "공식 챌린지 페이지에 'ANNOUNCED LIVE · DEC 2 · 284 FILMS | THE WINNERS'가 표시되어 있고, 1st @stadolnikstudio(A Cauldron for Two), 2nd @r4ijen(SOLACE), 3rd @peekohlab(Valid Any Day) 수상작이 나열되어 있다."
       },
       {
         "title": "Fairground Animation Imagination 2026",
@@ -2643,6 +2732,6 @@
       }
     ]
   },
-  "change_notes": "2026-12-03 07:00: 신규 3건(Toronto AI Awards, Australian AI Festival, AI WINTER MAGIC 2026), 변경 1건(3rd reEarth International Art Prize 2026 – AI Generative Art), 결과 확인 0건, 섹션 이동 3건. Aside 변경 제안 3건 중 reEarth 마감 연장(2027-02-26, 공식 페이지 재확인) 1건만 적용. AI Artist Festival 제안(최종 마감 12-27·통지 12-26)은 Festhome 원문(Deadline 05 Dec 2026, Notification 27 December 2026)과 달라 미적용, JIFF는 공식 홈 12-15 마감 재확인(기존 값과 같아 변경 없음). 결과 게시 확인 0건(Higgsfield WCC#6 'Reviewing', AI Creativity Awards는 수상 목록 게시일 미기재). 보류: 札幌国際AI映画祭(12월 접수 개시 예정, 시작일 미공지), NEXTALE·ReelFlix·CapCut Marketing Skill Challenge·AI Cinema Festival Québec City/NYC 2027·LundinStudio·Twin Rivers(공식 원문 미확인), Artefact 차기 회차(12-09~2027-01-13 문구, 회차 미확정). 제외: Berlin AI Film Festival(FilmFreeway 비공개), AI Film Festival NZ(범위 밖 국가). 플랫폼 공식 챌린지 신규 공고는 전체 점검 못 함.",
+  "change_notes": "2026-12-04 07:00: 신규 5건(Higgsfield WCC#7: Before They Meet, 1st annual Twin Rivers AI Film Fest, Berlin AI Film Festival, Rome AI Festival (RAIF), Milan AI Festival), 변경 0건, 결과 확인 1건(Higgsfield WCC#6 – The Fixed Frame), 섹션 이동 2건. Aside 신규 제안 6건 중 5건 반영(FilmFreeway 4건은 Aside 2차 원문 확인, 마감은 PT 23:59 기준; Higgsfield WCC#7은 규칙 6.3 '타임라인이 공식 일정'에 따라 12-08 적용, 목록 카드 'Open until Dec 09' 표기 차이 있음). 보류: CapCut Marketing Skill Challenge(같은 페이지 내 11-09~12-09 vs 11-11~12-10 충돌, 로그인 벽). 결과 확인 1건(Higgsfield WCC#6, 공식 페이지 'Announced live · Dec 2'). Graphis 마감 12-08 배너 재확인(변경 없음). 보류 지속: 札幌国際AI映画祭·NEXTALE·ReelFlix·AI Cinema Festival Québec City/NYC 2027(접수 시작일 미확인), Artefact 차기 회차(미공지). LundinStudio는 기존 'Ai Film Festival 2026'과 같은 접수 페이지라 제외. 결과 미게시: Higgsfield Talent Contest('12-04 발표 예정' 표기, 미확인), Fairground, My Style vintage, Kling Holiday Sparks #10 등.",
   "verification_pending": []
 }
