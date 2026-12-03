@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:00:00+09:00",
+  "generated_at": "2026-12-03T19:00:00+09:00",
   "notice": "국내 AI 이미지·영상·생성형 AI 관련 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "sections": {
     "starting_today": [],
@@ -213,6 +213,22 @@
         "source_checked_at": "2026-10-31T19:00:00+09:00"
       },
       {
+        "title": "AI x Seoul 혁신 콘텐츠 공모전 (성균관대학교)",
+        "category": "AI 영상",
+        "organizer": "성균관대학교 문화예술미디어융합원, 성균관대 앵커사업단 서울앵커센터, AI중심대학사업단",
+        "submission_start": "2026-11-09",
+        "submission_end": "2026-12-13",
+        "result_date": "2026-12-16 선정 발표 예정 (집계 사이트 재현 기준)",
+        "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?articleNo=142007&mode=view",
+        "source_type": "reference_link",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/366610",
+        "evidence": "링커리어와 콘테스트코리아 재현 공고에서 접수 2026.11.09~12.13 23:59(이메일 도착 기준), 선정 발표 12.16, 총상금 260만원, 생성형 AI 영상 창작 조건을 확인했다. 성균관대 공지 URL은 열렸지만 본문을 읽지 못해 공식 원문 확인은 미확인이다.",
+        "summary": "생성형 AI로 서울의 혁신 가치나 도시 문제 해결을 영상으로 제안하는 대학생 대상 공모전이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-03T19:14:00+09:00"
+      },
+      {
         "title": "숏만연구소X칼로데이터 AI 제품광고 공모전 (칼로클립 제품 영상 AI 공모전)",
         "category": "AI 영상",
         "organizer": "숏만연구소 (후원: 칼로데이터)",
@@ -323,6 +339,22 @@
         "summary": "NEXMUSE의 MUSE 캐릭터 중 1명 이상을 사용해 AI로 음악과 뮤직비디오를 만드는 국제 공모전(총상금 2,100만 원).",
         "status": "진행중",
         "source_checked_at": "2026-11-26T19:16:00+09:00"
+      },
+      {
+        "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
+        "category": "AI 영상",
+        "organizer": "한국벤처투자",
+        "submission_start": "2026-12-02",
+        "submission_end": "2026-12-29",
+        "result_date": "미기재",
+        "url": "https://www.kvic.or.kr/notice/kvic-notice/other-notice?pageNo=1&searchType=all&searchWord=&id=5251",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "http://www.wevity.com/?c=find&gbn=viewok&gp=1&ix=112682&s=_university",
+        "evidence": "한국벤처투자 공지(작성일자 2026-12-03)에서 접수기간 2026.12.2(수)~2026.12.29(화), 생성형 AI로 만든 1분 세로형(9:16) 영상, AI 활용 문구 3초 이상 삽입 조건, 총상금 500만원을 직접 확인했다. 결과 발표일은 공지 본문에서 찾지 못해 미기재로 둔다.",
+        "summary": "생성형 AI로 만든 1분 세로 영상으로 모태펀드와 벤처투자를 알리는 대국민 공모전이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-03T19:14:00+09:00"
       },
       {
         "title": "2026 SCENE AI·실사 숏드라마 공모전",
