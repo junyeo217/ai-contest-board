@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:00:00+09:00",
+  "generated_at": "2026-12-04T19:00:00+09:00",
   "notice": "국내 AI 이미지·영상·생성형 AI 관련 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "sections": {
     "starting_today": [],
@@ -101,6 +101,22 @@
         "source_checked_at": "2026-11-05T19:00:00+09:00"
       },
       {
+        "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
+        "category": "AI 콘텐츠",
+        "organizer": "서울사이버대학교 (빅데이터·AI센터, AI융합대학, AI크리에이터학과)",
+        "submission_start": "2026-11-04",
+        "submission_end": "2026-12-06",
+        "result_date": "2026-12-20 결과 발표 및 시상식",
+        "url": "https://www.instagram.com/p/DgJUgXpvvhb/",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/368061",
+        "evidence": "서울사이버대 공식 인스타그램(iscu_univ, 2026-11-24 게시)에서 접수 기간 2026년 11월 4일(수)~12월 6일(일)과 결과 발표 및 시상식 2026년 12월 20일(일)을 확인했습니다. 생성형 AI를 활용한 자유 주제 공모이며, 참가 대상은 서울사이버대 학부·대학원 재학생입니다. 학과 홈페이지의 상세 요강 원문은 열지 못해 미확인입니다.",
+        "summary": "서울사이버대 재학생이 생성형 AI로 만든 이미지·영상·음악 등 자유 주제 작품으로 겨루는 공모전입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T19:15:00+09:00"
+      },
+      {
         "title": "2026 비글루 숏드라마 페스티벌 2 x KlingAI 4.0",
         "category": "AI 영상",
         "organizer": "주식회사 스푼랩스 (Vigloo Studio)",
@@ -181,6 +197,22 @@
         "source_checked_at": "2026-10-30T19:00:00+09:00"
       },
       {
+        "title": "CREPET AWARDS 2026 반려용품 디자인 공모전",
+        "category": "AI 디자인",
+        "organizer": "주식회사 에이아이아트 / 미술당",
+        "submission_start": "2026-11-01",
+        "submission_end": "2026-12-10",
+        "result_date": "2026-12-20 (수상자 개별 통보)",
+        "url": "https://www.wevity.com/index.php?c=find&cidx=32&gbn=viewok&gp=10&gub=2&ix=111351&s=1",
+        "source_type": "reference_link",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.thedreamkorea.com/activities/0a6c4782-a47e-40bb-aae9-2fe9a80cc60c",
+        "evidence": "위비티와 아트앤컬처 등 집계 페이지에서 접수 2026.11.01~12.10, 결과 발표 2026.12.20, 생성형 AI 사용 가능(필수 아님)을 확인했습니다. 접수 마감 시각이 24:00, 11:59, 18:00으로 자료마다 달라 미확인이며, 주최 홈페이지(aiarts.kr) 원문은 열지 못했습니다.",
+        "summary": "반려용품 디자인 공모전으로 생성형 AI 도구 사용을 허용하며 총상금은 210만원입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T19:15:00+09:00"
+      },
+      {
         "title": "2026 밀양아리랑대축제 AI 포스터 공모전",
         "category": "AI 이미지",
         "organizer": "밀양시",
@@ -229,6 +261,22 @@
         "source_checked_at": "2026-12-03T19:14:00+09:00"
       },
       {
+        "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+        "category": "AI 영상",
+        "organizer": "경상북도 (문의: 경상북도 사회적경제지원센터 053-850-4805)",
+        "submission_start": "2026-11-27",
+        "submission_end": "2026-12-13",
+        "result_date": "미기재",
+        "url": "https://www.wevity.com/?c=find&s=1&sw=AI&gbn=view&gp=1&ix=112732",
+        "source_type": "reference_link",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.campuspick.com/contest/view?id=37245",
+        "evidence": "위비티 상세 페이지에서 접수 2026-11-27~2026-12-13, 주최 경상북도, 1등 온누리상품권 150만원을 확인했습니다. 아트앤컬처 재게시 글은 종료 시각을 2026-12-13 18:00으로 표기했습니다. 주최 원문 공고는 경북 사회적경제지원센터 홈페이지(gbse.or.kr)에서 찾지 못해 미확인입니다.",
+        "summary": "경상북도 사회적경제를 주제로 한 AI 뮤직비디오·영상 공모전이며, 1등 상품권은 150만원입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T19:15:00+09:00"
+      },
+      {
         "title": "숏만연구소X칼로데이터 AI 제품광고 공모전 (칼로클립 제품 영상 AI 공모전)",
         "category": "AI 영상",
         "organizer": "숏만연구소 (후원: 칼로데이터)",
@@ -243,6 +291,22 @@
         "summary": "칼로클립 AI로 만든 15초~1분 세로형 제품 광고 영상을 모집하며 총상금은 170만 원이다.",
         "status": "진행중",
         "source_checked_at": "2026-11-29T19:19:00+09:00"
+      },
+      {
+        "title": "상상초월 무비대작전! · 제1회 RAYPLE AI 콘텐츠 공모전",
+        "category": "AI 영상",
+        "organizer": "주식회사 님에이아이 (RAYPLE)",
+        "submission_start": "2026-11-27",
+        "submission_end": "2026-12-15",
+        "result_date": "2026년 12월 중",
+        "url": "https://rayple.ai/contest",
+        "source_type": "official_homepage",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/367864",
+        "evidence": "공식 공모 페이지(rayple.ai/contest)에서 접수 기간 2026.11.27~2026.12.15 23:59(KST)와 결과 발표 '2026년 12월 중'을 확인했습니다. 전체 러닝타임의 50% 이상을 생성형 AI로 제작해야 출품할 수 있고, 상업적 이용이 허용된 AI 도구 요금제 사용 증빙이 필요하다고 명시되어 있습니다.",
+        "summary": "사극·액션·코미디 중 하나 이상을 담은 AI 영상을 모집하며, 선정작은 RAYPLE에서 상영되고 수익을 나눕니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T19:15:00+09:00"
       },
       {
         "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」",
@@ -291,6 +355,22 @@
         "summary": "YBM 수능 영어 교재 부스터를 홍보하는 생성형 AI 영상 공모전으로, 총상금 500만 원, 접수는 2026-11-26부터 2026-12-20까지다.",
         "status": "진행중",
         "source_checked_at": "2026-12-01T19:14:00+09:00"
+      },
+      {
+        "title": "더마드라이 AI디어 영상 광고 공모전",
+        "category": "AI 영상",
+        "organizer": "더마드라이 코리아 (트루석세스헬스앤메디컬)",
+        "submission_start": "2026-12-02",
+        "submission_end": "2026-12-20",
+        "result_date": "2026-12-24 (공식 인스타그램 공지 및 수상자 개별 안내)",
+        "url": "https://www.instagram.com/p/Dgbb2WBmDQP/",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/368649",
+        "evidence": "더마드라이 코리아 공식 인스타그램(2026-12-01 게시)에서 접수 2026년 12월 2일(수)~12월 20일(일), 결과 발표 2026년 12월 24일(목), 대학생 대상(개인 또는 5인 이하 팀)을 확인했습니다. 생성형 AI 사용 요건과 권리 조건은 공식 게시물에 없어 집계 사이트 기재만 있으므로 미확인입니다.",
+        "summary": "대학생이 AI로 더마드라이 브랜드 광고 영상을 만드는 공모전이며, 최우수상은 200만원입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-04T19:15:00+09:00"
       },
       {
         "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
