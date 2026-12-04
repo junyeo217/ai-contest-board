@@ -38,6 +38,45 @@
     "starting_today": [],
     "ongoing": [
       {
+        "title": "Jade Lens Awards 2026 – ZenCreator × Seedance",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Dimeris Ltd. / ZenCreator",
+        "submission_start": "2026-11-13",
+        "submission_end": "2026-12-04",
+        "result_date": "2026-12-11",
+        "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://zencreator.pro/events/contests/jade-lens-awards",
+        "evidence": "ZenCreator 공식 규정은 2026-11-13 00:00 UTC부터 12-03 23:59:59 UTC까지 접수하고 12-11 결과를 발표한다고 명시함. 합법적으로 참가 가능한 18세 이상 유료 계정 이용자가 ZenCreator 안에서 Seedream 이미지와 Seedance 영상으로 아시아 예술·전설을 주제로 한 30초 이하 영상을 제작함.",
+        "summary": "아시아 예술과 전설을 주제로 Seedream·Seedance를 활용하는 국제 AI 단편 영상 공모전.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "deadline_kst": "2026-12-04 08:59",
+        "deadline_source": "2026-12-03 23:59 UTC"
+      },
+      {
+        "title": "Kling Image 4.0 8K Creative Challenge",
+        "category": "AI 이미지·영상",
+        "country": "International (국가 제한 문구 미확인)",
+        "organizer": "Kling AI",
+        "submission_start": "2026-11-18",
+        "submission_end": "2026-12-04",
+        "result_date": "2026-12-18 (Winners Announcement)",
+        "url": "https://kling.ai/app/activity-zone?id=951146223321362494",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://kling.ai/app/activity-zone?id=951146223321362494",
+        "evidence": "Kling 공식 활동 페이지에 Event Duration 2026/11/17 07:00:00 ~ 2026/12/03 07:59:59 (UTC-8)와 Winners Announcement December 18, 2026이 표기되어 있다. 현금 상금 표와 국가 제한은 확인하지 못했다.",
+        "summary": "Kling Image 4.0으로 만든 이미지와 영상을 받는 공모로 2026-12-03 (UTC-8)에 마감되며 현금 상금은 독립 창작자 대상이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "deadline_kst": "2026-12-04 00:59",
+        "deadline_source": "2026-12-03 07:59 UTC-8",
+        "start_source": "2026-11-17 07:00 UTC-8"
+      },
+      {
         "title": "AI Film Award 2027 – 1 Billion Followers Summit",
         "category": "AI 영상",
         "country": "Global",
@@ -86,7 +125,9 @@
         "evidence": "Zopia 공식 페이지에 제출 기간 2026-11-17 09:00 ~ 2026-12-07 18:00 (UTC+8)과 발표 2026-12-15가 표기되어 있다. 30~60초 오리지널 영상을 Zopia의 Vidu 모델로 만들어야 하며 참가비 언급은 없다. (2026-12-02 갱신: https://zopia.ai/creator-challenge 공식 페이지에 'Winners announced Dec 15, 2026'과 'All times are UTC+8'이 적혀 있다.)",
         "summary": "Zopia에서 Vidu로 만든 30~60초 영상을 받는 공모로 2026-12-07 18:00 (UTC+8)에 마감된다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "deadline_kst": "2026-12-07 19:00",
+        "deadline_source": "2026-12-07 18:00 UTC+8"
       },
       {
         "title": "Graphis AI Creative Awards 2026",
@@ -145,7 +186,7 @@
         "country": "International",
         "organizer": "PixVerse",
         "submission_start": "2026-11-19",
-        "submission_end": "2026-12-09",
+        "submission_end": "2026-12-10",
         "result_date": "Winner Announcement: 19th December 2026",
         "url": "https://app.pixverse.ai/challenge/436170340356032",
         "source_type": "official_platform",
@@ -154,7 +195,9 @@
         "evidence": "공식 챌린지 규정에 'Submission Period: 19th November 2026, 00:00 to 9th December 2026, 23:59 (UTC+0)'와 'Winner Announcement: 19th December 2026'이 적혀 있다. 같은 페이지 상단 헤더는 '2026-12-10 16:59:59'로 표기해 충돌하므로 규정 문구를 기준으로 했다. MiniMax H3-Image 사용 필수, 30초 이상 트레일러 영상이다.",
         "summary": "MiniMax H3-Image로 가상 영화 트레일러를 만드는 PixVerse 공모전으로 12월 9일(UTC+0) 마감이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "deadline_kst": "2026-12-10 08:59",
+        "deadline_source": "2026-12-09 23:59 UTC"
       },
       {
         "title": "Edit Until It's Perfect (One Subject, Endless Transformations with Seedream 5.5)",
@@ -162,7 +205,7 @@
         "country": "International",
         "organizer": "PixVerse",
         "submission_start": "2026-11-19",
-        "submission_end": "2026-12-09",
+        "submission_end": "2026-12-10",
         "result_date": "Winner Announcement: 18th December 2026",
         "url": "https://app.pixverse.ai/challenge/436118394855744",
         "source_type": "official_platform",
@@ -171,7 +214,9 @@
         "evidence": "공식 챌린지 규정에 'Submission Period: 19th November 2026, 00:00 to 9th December 2026, 23:59 (UTC+0)'와 'Winner Announcement: 18th December 2026'이 적혀 있다. 헤더 표기 '2026-12-10 00:59:59'와 충돌하므로 규정 문구를 기준으로 했다. Seedream 5.5 사용 필수.",
         "summary": "Seedream 5.5로 한 피사체를 단계적으로 편집하는 PixVerse 공모전으로 12월 9일(UTC+0) 마감이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "deadline_kst": "2026-12-10 08:59",
+        "deadline_source": "2026-12-09 23:59 UTC"
       },
       {
         "title": "Turquoise International AI Film Festival",
@@ -179,7 +224,7 @@
         "country": "International",
         "organizer": "Turquoise International AI Film Festival (Türkiye)",
         "submission_start": "2026-08-11",
-        "submission_end": "2026-12-10",
+        "submission_end": "2026-12-11",
         "result_date": "2027-01-01 통지 · 2027-01-15~16 행사 (FilmFreeway 표기)",
         "url": "https://filmfreeway.com/turquoiseai",
         "source_type": "official_apply_page",
@@ -188,24 +233,9 @@
         "evidence": "FilmFreeway 공식 접수 페이지 Dates & Deadlines에 Opening Date 2026-08-11, Regular Deadline 2026-12-10(유일한 마감), Notification Date 2027-01-01, Event Date 2027-01-15~16이 표기되어 있다(PT 기준). 규칙에 'The use of artificial intelligence in the visual creation process is mandatory for all submitted works.'라고 명시되어 있다.",
         "summary": "튀르키예 주최 국제 AI 영화제로, AI 활용이 필수이며 FilmFreeway에서 2026-12-10까지 온라인 접수한다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-30T07:20:00+09:00"
-      },
-      {
-        "title": "CartesianForms: Architecture Reimagined",
-        "category": "AI 디자인",
-        "country": "Global",
-        "organizer": "FORMAS.AI × PAACADEMY × Parametric Architecture",
-        "submission_start": "2026-10-01",
-        "submission_end": "2026-12-13",
-        "result_date": "2026-12-23",
-        "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
-        "source_type": "official_apply_page",
-        "discovery_source": "aside",
-        "discovery_url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
-        "evidence": "공식 페이지가 전 세계 개인·최대 5인 팀 대상 AI 건축 디자인 공모전, 2026-12-06 등록 마감, 12-13 23:59 UTC 작품 제출 마감과 12-23 수상 발표를 명시함.",
-        "summary": "FORMAS.AI로 세계의 장소를 세 세대 관점에서 재구상하는 글로벌 AI 건축 디자인 공모전.",
-        "status": "진행중",
-        "source_checked_at": "2026-10-24T07:05:59+09:00"
+        "source_checked_at": "2026-11-30T07:20:00+09:00",
+        "deadline_kst": "2026-12-11 16:59",
+        "deadline_source": "2026-12-10 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "AGRI VISION 2036",
@@ -223,6 +253,25 @@
         "summary": "생성형 AI로 농가와 AI가 협업하는 2036년 농업을 그리는 국제 영상 공모전.",
         "status": "진행중",
         "source_checked_at": "2026-11-16T01:19:00+09:00"
+      },
+      {
+        "title": "CartesianForms: Architecture Reimagined",
+        "category": "AI 디자인",
+        "country": "Global",
+        "organizer": "FORMAS.AI × PAACADEMY × Parametric Architecture",
+        "submission_start": "2026-10-01",
+        "submission_end": "2026-12-14",
+        "result_date": "2026-12-23",
+        "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
+        "evidence": "공식 페이지가 전 세계 개인·최대 5인 팀 대상 AI 건축 디자인 공모전, 2026-12-06 등록 마감, 12-13 23:59 UTC 작품 제출 마감과 12-23 수상 발표를 명시함.",
+        "summary": "FORMAS.AI로 세계의 장소를 세 세대 관점에서 재구상하는 글로벌 AI 건축 디자인 공모전.",
+        "status": "진행중",
+        "source_checked_at": "2026-10-24T07:05:59+09:00",
+        "deadline_kst": "2026-12-14 08:59",
+        "deadline_source": "2026-12-13 23:59 UTC"
       },
       {
         "title": "Reimagine: 5th AI-ARTS Competition 2026",
@@ -298,7 +347,7 @@
         "country": "United Kingdom",
         "organizer": "London AI-Qualified Festival",
         "submission_start": "2026-08-25",
-        "submission_end": "2026-12-15",
+        "submission_end": "2026-12-16",
         "result_date": "2026-12-22 통지 · 2026-12-29 행사 (FilmFreeway 표기)",
         "url": "https://filmfreeway.com/laiqfestival",
         "source_type": "official_apply_page",
@@ -307,7 +356,9 @@
         "evidence": "FilmFreeway 공식 접수 페이지 Dates & Deadlines에 Opening Date 2026-08-25, 마지막 마감 Pre-Final Deadline 2026-12-15, Notification Date 2026-12-22, Event Date 2026-12-29가 표기되어 있다(PT 기준). 규칙에 'AI-generated, AI-assisted, and traditionally produced films compete equally.'라고 명시되어 있다.",
         "summary": "런던 상영을 포함한 AI 영화제로, AI 생성·보조 영화를 받으며 FilmFreeway에서 2026-12-15까지 접수한다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-30T07:20:00+09:00"
+        "source_checked_at": "2026-11-30T07:20:00+09:00",
+        "deadline_kst": "2026-12-16 16:59",
+        "deadline_source": "2026-12-15 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Silicon Valley AI Film Festival 2027 (SVAIFF)",
@@ -315,7 +366,7 @@
         "country": "United States",
         "organizer": "Silicon Valley AI Film Festival",
         "submission_start": "2026-03-01",
-        "submission_end": "2026-12-15",
+        "submission_end": "2026-12-16",
         "result_date": "2026-12-31 통지 · 2027-01-10~11 행사 (FilmFreeway 표기)",
         "url": "https://filmfreeway.com/siliconvalleyaifilmfestival",
         "source_type": "official_apply_page",
@@ -324,7 +375,9 @@
         "evidence": "FilmFreeway 공식 접수 페이지 Dates & Deadlines에 Opening Date 2026-03-01, Regular Deadline 2026-12-15(유일한 마감), Notification Date 2026-12-31, Event Date 2027-01-10~11이 표기되어 있다(PT 기준). 소개에 'focusing on the creation of film and television content using AI-generating tools'라고 명시되어 있다.",
         "summary": "미국 실리콘밸리 AI 영화제로, AI 생성 또는 AI 활용이 실질적인 영상을 받으며 FilmFreeway에서 2026-12-15까지 접수한다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-30T07:20:00+09:00"
+        "source_checked_at": "2026-11-30T07:20:00+09:00",
+        "deadline_kst": "2026-12-16 16:59",
+        "deadline_source": "2026-12-15 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "AI Slop Film Festival 2027 – Season 2",
@@ -366,7 +419,7 @@
         "country": "Global / Online",
         "organizer": "Vidu",
         "submission_start": "2026-11-26",
-        "submission_end": "2026-12-17",
+        "submission_end": "2026-12-18",
         "result_date": "미기재",
         "url": "https://www.vidu.com/activity/3560709581669025",
         "source_type": "official_platform",
@@ -375,7 +428,9 @@
         "evidence": "Vidu 공식 이벤트 페이지에 'November 26 – December 17, 2026 (UTC+8)' 기간과 최소 15초 광고 영상 조건이 적혀 있다. 지역 제한 문구와 최종 발표일은 확인하지 못했고, 주간 시상만 언급되어 있다.",
         "summary": "Vidu로 만든 15초 이상 광고 영상을 11월 26일부터 12월 17일(UTC+8)까지 받는 공모전이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "deadline_kst": "2026-12-18 00:59",
+        "deadline_source": "2026-12-17 UTC+8 (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Australian AI Festival",
@@ -383,7 +438,7 @@
         "country": "Australia",
         "organizer": "Australian AI Festival (Festival Director Matt Kirby)",
         "submission_start": "2026-11-17",
-        "submission_end": "2026-12-18",
+        "submission_end": "2026-12-19",
         "result_date": "Notification Date 2026-12-20 (통지일 표기); 행사 2026-12-23",
         "url": "https://filmfreeway.com/AustralianAIFestival",
         "source_type": "official_apply_page",
@@ -392,7 +447,9 @@
         "evidence": "FilmFreeway 공식 페이지 Dates & Deadlines에 Opening Date 2026-11-17, Regular Deadline 2026-11-22, Late Deadline 2026-12-18, Notification Date 2026-12-20, Event Date 2026-12-23가 적혀 있다. 최종 마감 2026-12-18은 FilmFreeway 표기이며 PT 23:59 기준이다. 카테고리에 Best in AI Animation, AI Art, AI Short Films, AI Music Videos 등이 있다.",
         "summary": "호주 Australian AI Festival의 AI 애니메이션·아트·단편 공모로, 접수는 2026-11-17에 시작해 Late Deadline 2026-12-18(PT)까지 받는다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-03T07:15:00+09:00"
+        "source_checked_at": "2026-12-03T07:15:00+09:00",
+        "deadline_kst": "2026-12-19 16:59",
+        "deadline_source": "2026-12-18 23:59 PT"
       },
       {
         "title": "AKOOL AI Film Challenge 2026",
@@ -417,7 +474,7 @@
         "country": "International",
         "organizer": "OmniRogue Inc.",
         "submission_start": "2026-11-02",
-        "submission_end": "2026-12-20",
+        "submission_end": "2026-12-21",
         "result_date": "2026-12-31 (자정 ET 우승작 발표 및 프리미어)",
         "url": "https://omnirogue.com/contest",
         "source_type": "official_platform",
@@ -426,7 +483,9 @@
         "evidence": "omnirogue.com/contest 공식 페이지에서 Entries open Nov 2, Entries close Dec 20(US Eastern), Dec 31 midnight ET 프리미어를 확인했다. 참가 무료 표기이나 유료 플랜을 우승자 발표까지 유지해야 하며, 모든 샷은 크레딧으로 생성되어야 한다(무료 생성분 불인정).",
         "summary": "OmniRogue Cinema Studio로 만든 1분 이상 AI 영화 중 자정 장면이 들어간 작품을 모집하는 글로벌 공모전이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-23T07:13:00+09:00"
+        "source_checked_at": "2026-11-23T07:13:00+09:00",
+        "deadline_kst": "2026-12-21 13:59",
+        "deadline_source": "2026-12-20 ET (시각 미기재, 23:59 가정)"
       },
       {
         "title": "AI International Advertising Festival",
@@ -434,7 +493,7 @@
         "country": "United States",
         "organizer": "미기재 (FilmFreeway 표기명 AI International Advertising Festival)",
         "submission_start": "2026-11-08",
-        "submission_end": "2026-12-21",
+        "submission_end": "2026-12-22",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/AIInternationalAdvertisingFestival",
         "source_type": "official_apply_page",
@@ -443,7 +502,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-11-08, Earlybird 2026-11-30, Regular 2026-12-21, Notification 2027-01-02가 표기되어 있다. 마감은 PT 기준이며, 규칙에서 광고 제작에 AI 도구 사용을 명시적으로 다룬다.",
         "summary": "AI로 제작한 광고 영상을 대상으로 하는 미국 캘리포니아 기반 공모전으로 2026-11-08부터 접수하며 마감은 2026-12-21이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2026-12-22 16:59",
+        "deadline_source": "2026-12-21 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "MetaMorph × TapNow AI Film Competition Winter Edition",
@@ -468,7 +529,7 @@
         "country": "International",
         "organizer": "Kling AI",
         "submission_start": "2026-12-01",
-        "submission_end": "2026-12-30",
+        "submission_end": "2026-12-31",
         "result_date": "Winners Announcement: January 29, 2027",
         "url": "https://kling.ai/app/activity-zone?id=956680023019237402",
         "source_type": "official_platform",
@@ -477,24 +538,9 @@
         "evidence": "공식 이벤트 페이지에 'Event Duration 2026/12/01 02:00:00 ~ 2026/12/30 07:59:59 (UTC-8)', 'Submission: December 1, 2026 - December 30, 2026', 'Winners Announcement: January 29, 2027'가 적혀 있다. 콘텐츠는 Kling AI로 주로 생성해야 하며 1등 상금은 16000 크레딧이다.",
         "summary": "Kling 4.0으로 만든 크리스마스 테마 영상을 12월 1일부터 30일(PT)까지 받는 Kling AI 공모전이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
-      },
-      {
-        "title": "Migoo Video Challenge",
-        "category": "AI 영상",
-        "country": "United States",
-        "organizer": "Migoo",
-        "submission_start": "2026-11-17",
-        "submission_end": "2026-12-31",
-        "result_date": "2027-01-07 발표 예정",
-        "url": "https://migoo.ai/campaign/agenthon",
-        "source_type": "official_apply_page",
-        "discovery_source": "aside",
-        "discovery_url": "https://aifc.news/contest/migoo-video-challenge-2026",
-        "evidence": "Migoo 공식 챌린지 페이지의 Rules(2026 Official Competition Rules)에서 참가 자격은 미국 거주자, 접수(Register)와 제작 기간은 11월 17일부터, 제출 마감은 12월 6일 23:59 PT(모든 날짜 PT 기준), 당선자 발표는 12월 8일(예정)로 확인했다. 제출물은 Migoo 안에서 만든 영상이어야 한다. (2026-11-28 갱신: 공식 챌린지 페이지 https://migoo.ai/campaign/agenthon 이 등록 NOV 17–DEC 31, 영상 제작·제출 BY DEC 31, 수상자 발표 JAN 7, 2027(예정)을 표시함. Aside는 Official Rules Key Dates가 PT 기준이라고 보고함.)",
-        "summary": "미국 거주자 대상으로 Migoo에서 만든 AI 영상(이커머스 광고, AI 숏필름, 브랜드 광고 트랙)을 받는 공모전으로 상금은 12,300달러 이상이다.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-28T07:22:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "deadline_kst": "2026-12-31 00:59",
+        "deadline_source": "2026-12-30 07:59 UTC-8"
       },
       {
         "title": "CSFCCA International AI Film Festival – Winter 2026",
@@ -531,12 +577,31 @@
         "source_checked_at": "2026-11-23T07:13:00+09:00"
       },
       {
+        "title": "Migoo Video Challenge",
+        "category": "AI 영상",
+        "country": "United States",
+        "organizer": "Migoo",
+        "submission_start": "2026-11-17",
+        "submission_end": "2027-01-01",
+        "result_date": "2027-01-07 발표 예정",
+        "url": "https://migoo.ai/campaign/agenthon",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://aifc.news/contest/migoo-video-challenge-2026",
+        "evidence": "Migoo 공식 챌린지 페이지의 Rules(2026 Official Competition Rules)에서 참가 자격은 미국 거주자, 접수(Register)와 제작 기간은 11월 17일부터, 제출 마감은 12월 6일 23:59 PT(모든 날짜 PT 기준), 당선자 발표는 12월 8일(예정)로 확인했다. 제출물은 Migoo 안에서 만든 영상이어야 한다. (2026-11-28 갱신: 공식 챌린지 페이지 https://migoo.ai/campaign/agenthon 이 등록 NOV 17–DEC 31, 영상 제작·제출 BY DEC 31, 수상자 발표 JAN 7, 2027(예정)을 표시함. Aside는 Official Rules Key Dates가 PT 기준이라고 보고함.)",
+        "summary": "미국 거주자 대상으로 Migoo에서 만든 AI 영상(이커머스 광고, AI 숏필름, 브랜드 광고 트랙)을 받는 공모전으로 상금은 12,300달러 이상이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-11-28T07:22:00+09:00",
+        "deadline_kst": "2027-01-01 16:59",
+        "deadline_source": "2026-12-31 PT (시각 미기재, 23:59 가정)"
+      },
+      {
         "title": "Berlin AI Film Festival",
         "category": "AI 영상",
         "country": "International (주최 Germany, FilmFreeway 접수)",
         "organizer": "Berlin AI Film Festival",
         "submission_start": "2026-02-01",
-        "submission_end": "2026-12-31",
+        "submission_end": "2027-01-01",
         "result_date": "Notification Date 2027-01-31 (FilmFreeway 표기); 행사 2027-02-16~17",
         "url": "https://filmfreeway.com/AIBerlin",
         "source_type": "official_apply_page",
@@ -545,7 +610,9 @@
         "evidence": "FilmFreeway 접수 페이지에 Opening Date 2026-02-01, Late Deadline 2026-07-31, Extended Deadline 2026-12-31, Notification 2027-01-31, Event 2027-02-16~17이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'Submissions from all countries and in all languages are welcome'과 AI를 창작 과정에 사용한 영화를 받는다는 문구가 있다. (2026-12-03에는 'currently unavailable'였으나 2026-12-04 정상 게시 재확인)",
         "summary": "생성형 AI 영상 카테고리를 둔 베를린 AI 영화제이며 FilmFreeway 최종 마감은 2026-12-31이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-04T07:31:00+09:00"
+        "source_checked_at": "2026-12-04T07:31:00+09:00",
+        "deadline_kst": "2027-01-01 16:59",
+        "deadline_source": "2026-12-31 23:59 PT"
       },
       {
         "title": "Global AI Music Video Awards 2027 (GAIMVA)",
@@ -604,7 +671,7 @@
         "country": "Canada",
         "organizer": "미기재 (문의 주소 inquiry@montrealaiffestival.com)",
         "submission_start": "2026-08-25",
-        "submission_end": "2027-01-04",
+        "submission_end": "2027-01-05",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/montrealaifestival",
         "source_type": "official_apply_page",
@@ -613,15 +680,17 @@
         "evidence": "FilmFreeway 페이지에 Opening Date 2026-08-25, 다음 마감 2026-12-13, Final deadline 2027-01-04가 표기되어 있다. 마감은 PT 기준이며, 규칙에서 AI 생성 및 AI 보조 영화를 함께 심사한다고 명시한다.",
         "summary": "몬트리올의 AI 및 하이브리드 단편 영화제로 2026-08-25부터 접수하며 최종 마감은 2027-01-04이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-01-05 16:59",
+        "deadline_source": "2027-01-04 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Chroma Awards Season 2",
         "category": "AI 영상",
         "country": "Global",
         "organizer": "ElevenLabs / Chroma Awards",
-        "submission_start": "2026-10-19",
-        "submission_end": "2027-01-07",
+        "submission_start": "2026-10-20",
+        "submission_end": "2027-01-08",
         "result_date": "2027-02-11",
         "url": "https://chromaawards.com/",
         "source_type": "official_platform",
@@ -630,7 +699,10 @@
         "evidence": "Chroma 공식 규정과 ElevenLabs 발표가 2026-10-19 12:00 PT~2027-01-07 23:45 PT 접수, 글로벌 AI Film·Music Video·Advertising 부문과 2027-02-11 발표를 명시함.",
         "summary": "ElevenLabs가 인큐베이팅한 글로벌 AI 영화·미디어 공모전 시즌 2.",
         "status": "진행중",
-        "source_checked_at": "2026-10-23T10:58:11+09:00"
+        "source_checked_at": "2026-10-23T10:58:11+09:00",
+        "deadline_kst": "2027-01-08 16:45",
+        "deadline_source": "2027-01-07 23:45 PT",
+        "start_source": "2026-10-19 12:00 PT"
       },
       {
         "title": "Hollywood AI Short Film Awards 2027 (HASFA)",
@@ -655,7 +727,7 @@
         "country": "Global / Online",
         "organizer": "Flick",
         "submission_start": "2026-09-29",
-        "submission_end": "2027-01-15",
+        "submission_end": "2027-01-16",
         "result_date": "2027-02-20 버추얼 시사회 및 수상자 발표",
         "url": "https://flick.art/festival/rules",
         "source_type": "official_notice",
@@ -664,7 +736,9 @@
         "evidence": "Flick 공식 규정이 무료 글로벌 온라인 영화제로 2026-09-29 접수 시작, 12-15 23:59 PT 마감, 2027-01-05 공식선정 통지와 01-20 수상 발표를 명시함. AI 단편·장편·애니메이션·뮤직비디오·세로 드라마·광고를 모집함. (2026-11-25 갱신: flick.art/festival/rules(최종 수정 2026-11-19) 타임라인과 flick.art 랜딩 모두 제출 마감 2027-01-15 오후 11:59 PT 표기) (2026-11-26 갱신: flick.art/festival/rules 타임라인 표: 제출 마감 2027-01-15 11:59 PM PT(변경 없음), 심사 2027-01-16~02-04, 버추얼 시사회 및 수상자 발표 2027-02-20)",
         "summary": "AI를 창작 핵심 도구로 활용한 다양한 형식의 영화를 모집하는 무료 글로벌 온라인 영화제.",
         "status": "진행중",
-        "source_checked_at": "2026-11-26T07:16:00+09:00"
+        "source_checked_at": "2026-11-26T07:16:00+09:00",
+        "deadline_kst": "2027-01-16 16:59",
+        "deadline_source": "2027-01-15 23:59 PT"
       },
       {
         "title": "WAIFF USA Los Angeles 2027",
@@ -706,7 +780,7 @@
         "country": "International",
         "organizer": "CNAIFF",
         "submission_start": "2026-11-01",
-        "submission_end": "2027-01-25",
+        "submission_end": "2027-01-26",
         "result_date": "미기재",
         "url": "https://www.cnaiff.com/en/index.html",
         "source_type": "official_homepage",
@@ -715,7 +789,9 @@
         "evidence": "공식 홈페이지(2026-11-22 확인)에 'Submission period 2026.11.01 — 2027.01.25, Open worldwide, UTC+8'과 'Call for AI Films Worldwide'가 있다. 공식 뉴스룸(2026-11-01)에는 7개 부문, 15초~12분, 편당 ¥199 참가비가 표기되어 있다. 시상 발표 시점은 '각 제출 주기 후 발표'라고만 되어 있다.",
         "summary": "전 세계 AI 영상 작품을 2027년 1월 25일(UTC+8)까지 모집하는 공모로, 편당 참가비는 ¥199이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-22T07:26:00+09:00"
+        "source_checked_at": "2026-11-22T07:26:00+09:00",
+        "deadline_kst": "2027-01-26 00:59",
+        "deadline_source": "2027-01-25 UTC+8 (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Indywood International AI Cinefest 2027",
@@ -740,7 +816,7 @@
         "country": "Canada",
         "organizer": "미기재 (FilmFreeway 표기명 AI CINEMA - Film Festival)",
         "submission_start": "2026-05-20",
-        "submission_end": "2027-02-05",
+        "submission_end": "2027-02-06",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/IAMCINEMA",
         "source_type": "official_apply_page",
@@ -749,7 +825,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-05-20, 다음 마감 2026-12-09(Late), 최종 마감 2027-02-05(Final Deadline)이 표기되어 있다. 마감은 PT 기준이며, 규칙에 AI Short, AI Narrative Feature 등 AI 부문이 있다.",
         "summary": "몬트리올 AI 영화제로 2026-05-20부터 접수하며 최종 마감은 2027-02-05이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-02-06 16:59",
+        "deadline_source": "2027-02-05 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "WAIFF Cannes 2027",
@@ -774,7 +852,7 @@
         "country": "International (주최 Italy, FilmFreeway 접수)",
         "organizer": "Milan AI Festival (VIA AI Group)",
         "submission_start": "2026-10-16",
-        "submission_end": "2027-02-15",
+        "submission_end": "2027-02-16",
         "result_date": "Notification Date 2027-03-13 (FilmFreeway 표기); 행사 2027-03-13",
         "url": "https://filmfreeway.com/MilanAIFestival",
         "source_type": "official_apply_page",
@@ -783,7 +861,9 @@
         "evidence": "FilmFreeway 접수 페이지에 Opening Date 2026-10-16, Regular 2026-12-15, Late 2027-01-15, Extended Deadline 2027-02-15, Notification 2027-03-13이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'Open to filmmakers, designers and creative teams worldwide', 18세 이상, 생성형 AI가 핵심 창작 요소여야 한다는 조건이 있다.",
         "summary": "생성형 AI를 창작 도구로 쓴 작업을 받는 밀라노 AI 영화제이며 최종 마감은 2027-02-15이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-04T07:31:00+09:00"
+        "source_checked_at": "2026-12-04T07:31:00+09:00",
+        "deadline_kst": "2027-02-16 16:59",
+        "deadline_source": "2027-02-15 23:59 PT"
       },
       {
         "title": "AI London Film Festival 2027",
@@ -791,7 +871,7 @@
         "country": "United Kingdom",
         "organizer": "미기재 (Festival Director Erich Schultz 표기)",
         "submission_start": "2026-11-05",
-        "submission_end": "2027-02-24",
+        "submission_end": "2027-02-25",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/ailondon",
         "source_type": "official_apply_page",
@@ -800,7 +880,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-11-05, Early 2026-12-16, Regular 2027-01-13, Late 2027-02-03, Final Deadline 2027-02-24가 표기되어 있다. 마감은 PT 기준이며, 규칙은 AI 도구를 쓴 단편을 받는다고 명시한다.",
         "summary": "런던 Close-Up Cinema 상영을 목표로 하는 AI 영화제로 2026-11-05부터 접수하며 최종 마감은 2027-02-24이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-02-25 16:59",
+        "deadline_source": "2027-02-24 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "WAIFF London 2027",
@@ -893,7 +975,7 @@
         "country": "Canada",
         "organizer": "미기재 (FilmFreeway 표기명 Ai Toronto Shorts Fest)",
         "submission_start": "2026-08-24",
-        "submission_end": "2027-03-01",
+        "submission_end": "2027-03-02",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/taiffest",
         "source_type": "official_apply_page",
@@ -902,7 +984,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-08-24, 다음 마감 2026-12-07(Don't miss), 최종 마감 2027-03-01(Final deadline)이 표기되어 있다. 마감은 PT 기준이며, 규칙은 AI 생성 영화와 전통 방식 영화를 동등하게 심사한다고 명시한다.",
         "summary": "토론토 명칭의 AI 및 하이브리드 단편 공모전으로 2026-08-24부터 접수하며 최종 마감은 2027-03-01이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-03-02 16:59",
+        "deadline_source": "2027-03-01 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Filmboard Film & AI Awards",
@@ -910,7 +994,7 @@
         "country": "United States",
         "organizer": "미기재 (FilmFreeway 표기명 Filmboard Film & AI Awards)",
         "submission_start": "2026-06-01",
-        "submission_end": "2027-03-04",
+        "submission_end": "2027-03-05",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/filmboardawards",
         "source_type": "official_apply_page",
@@ -919,7 +1003,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-06-01, 다음 마감 2026-12-05(Final Act), 최종 마감 2027-03-04(Final Curtain)가 표기되어 있다. 마감은 PT 기준이며, 카테고리에 Best AI-Generated Short가 있다.",
         "summary": "Burbank에서 열리는 영화 및 AI 시상으로 2026-06-01부터 접수하며 최종 마감은 2027-03-04이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-03-05 16:59",
+        "deadline_source": "2027-03-04 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "ADC 106th Annual Awards – AI Filmmaking: CapCut AI",
@@ -944,7 +1030,7 @@
         "country": "United States",
         "organizer": "1st annual Twin Rivers AI Film Fest (Asheville, North Carolina)",
         "submission_start": "2026-09-30",
-        "submission_end": "2027-03-08",
+        "submission_end": "2027-03-09",
         "result_date": "Notification Date 2027-03-20 (FilmFreeway 표기); 행사 2027-03-27",
         "url": "https://filmfreeway.com/trmf",
         "source_type": "official_apply_page",
@@ -953,7 +1039,9 @@
         "evidence": "FilmFreeway 접수 페이지 Dates & Deadlines에 Opening Date 2026-09-30, Regular 2026-11-21, Late 2027-02-01, Last Deadline 2027-03-08, Notification 2027-03-20, Event 2027-03-27이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'All entries must be created with some form of AI'가 명시되어 있고 노스캐롤라이나 애슈빌에서 열린다. 국가 제한·전 세계 참가 문구는 미기재.",
         "summary": "미국 애슈빌에서 처음 열리는 AI 영화·음악 영화제로, 모든 출품작은 AI를 활용해 제작해야 하며 최종 마감은 2027-03-08이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-04T07:31:00+09:00"
+        "source_checked_at": "2026-12-04T07:31:00+09:00",
+        "deadline_kst": "2027-03-09 16:59",
+        "deadline_source": "2027-03-08 23:59 PT"
       },
       {
         "title": "Rome AI Festival (RAIF)",
@@ -961,7 +1049,7 @@
         "country": "International (주최 Italy, FilmFreeway 접수)",
         "organizer": "Rome AI Festival (VIA AI Group)",
         "submission_start": "2026-11-06",
-        "submission_end": "2027-03-16",
+        "submission_end": "2027-03-17",
         "result_date": "Notification Date 2027-04-06 (FilmFreeway 표기); 행사 2027-04-16",
         "url": "https://filmfreeway.com/RomeAIFestival",
         "source_type": "official_apply_page",
@@ -970,7 +1058,9 @@
         "evidence": "FilmFreeway 접수 페이지에 Opening Date 2026-11-06, Earlybird 2027-01-15, Regular 2027-02-16, Late Deadline 2027-03-16, Notification 2027-04-06이 표기되어 있다(페이지에 시간대 미기재; FilmFreeway 마감은 PT 23:59 기준). 규정에 'Open to filmmakers and photographers worldwide'와 생성형 AI를 핵심 창작 요소로 써야 한다는 필수 요건이 있다.",
         "summary": "전 세계 응모를 받는 생성형 AI 영화제이며 마지막 마감은 2027-03-16이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-04T07:31:00+09:00"
+        "source_checked_at": "2026-12-04T07:31:00+09:00",
+        "deadline_kst": "2027-03-17 15:59",
+        "deadline_source": "2027-03-16 23:59 PT"
       },
       {
         "title": "Young Ones 2027 – CapCut: Creative Use of AI",
@@ -995,7 +1085,7 @@
         "country": "United States",
         "organizer": "미기재 (FilmFreeway 표기명 AI TALENTS NEW YORK)",
         "submission_start": "2026-10-15",
-        "submission_end": "2027-04-04",
+        "submission_end": "2027-04-05",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/aitalentsny",
         "source_type": "official_apply_page",
@@ -1004,7 +1094,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-10-15, 다음 마감 2026-12-02(Regular), 최종 마감 2027-04-04(Firm Deadline)가 표기되어 있다. 마감은 PT 기준이며, 카테고리에 Best AI Animation 등 AI 부문이 있다.",
         "summary": "뉴욕의 AI 영화 공모전으로 2026-10-15부터 접수하며 최종 마감은 2027-04-04이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-04-05 15:59",
+        "deadline_source": "2027-04-04 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Runway AI Festival 2027 (AIF) Film Track",
@@ -1012,7 +1104,7 @@
         "country": "International (쿠바, 이란, 북한, 러시아, 시리아 등 제재 지역 제외)",
         "organizer": "Runway",
         "submission_start": "2026-11-18",
-        "submission_end": "2027-04-05",
+        "submission_end": "2027-04-06",
         "result_date": "약 2027-04-30 발표 예정 (약관 §6)",
         "url": "https://aif.runway.com/terms-film",
         "source_type": "official_notice",
@@ -1021,7 +1113,9 @@
         "evidence": "공식 약관 §3에 참가 기간이 2026-11-18 09:00 ET부터 2027-04-05 11:59:59 AM ET까지로 명시되어 있다. 참가비는 없고, 메인 페이지의 12:00 PM ET 표기와 1분 차이가 있어 약관 값을 우선했다.",
         "summary": "Runway가 운영하는 무료 AI 영상 필름 트랙으로 마감은 2027-04-05이며 Runway에 비독점 홍보·상영 라이선스를 부여한다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "deadline_kst": "2027-04-06 00:59",
+        "deadline_source": "2027-04-05 11:59 ET"
       },
       {
         "title": "Red Rocks AI Film Festival",
@@ -1029,7 +1123,7 @@
         "country": "United States",
         "organizer": "미기재 (FilmFreeway 표기명 Red Rocks AI Film Festival)",
         "submission_start": "2026-10-10",
-        "submission_end": "2027-04-10",
+        "submission_end": "2027-04-11",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/RedRocksAIFilmFestival",
         "source_type": "official_apply_page",
@@ -1038,7 +1132,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-10-10, 다음 마감 2027-02-06(Regular), 최종 마감 2027-04-10(Extended)이 표기되어 있다. 마감은 PT 기준이며, 규칙은 원본 AI 생성 작품만 허용한다.",
         "summary": "미국 Utah의 AI 생성 영화 전용 영화제로 2026-10-10부터 접수하며 최종 마감은 2027-04-10이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-04-11 15:59",
+        "deadline_source": "2027-04-10 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Dasein AI Film Festival",
@@ -1046,7 +1142,7 @@
         "country": "United States",
         "organizer": "미기재 (FilmFreeway 표기명 Dasein AI Film Festival)",
         "submission_start": "2026-05-05",
-        "submission_end": "2027-04-18",
+        "submission_end": "2027-04-19",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/DaseinFilmFestival",
         "source_type": "official_apply_page",
@@ -1055,7 +1151,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-05-05, 다음 마감 2027-02-01(Late), 최종 마감 2027-04-18(Extended)이 표기되어 있다. 마감은 PT 기준이며, 2027 시상에 AI 활용 작품 부문이 있다.",
         "summary": "샌프란시스코의 AI 영화제로 2026-05-05부터 접수하며 최종 마감은 2027-04-18이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-04-19 15:59",
+        "deadline_source": "2027-04-18 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "UK Film AI Awards 2027",
@@ -1080,7 +1178,7 @@
         "country": "United States",
         "organizer": "미기재 (FilmFreeway 표기명 AIMF - AI Media Festival)",
         "submission_start": "2026-11-01",
-        "submission_end": "2027-04-30",
+        "submission_end": "2027-05-01",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/AIMF",
         "source_type": "official_apply_page",
@@ -1089,7 +1187,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-11-01, Earlybird 2026-12-31, Regular 2027-01-31, Late 2027-04-30가 표기되어 있다. 마감은 PT 기준이며, 페이지에서 AI 기반 스토리텔링 시상을 명시한다.",
         "summary": "미국 Sherman Oaks에서 열리는 AI 미디어 영화제로 2026-11-01부터 접수하며 최종 마감은 2027-04-30이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-05-01 15:59",
+        "deadline_source": "2027-04-30 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Meta Morph AI Film Award",
@@ -1097,7 +1197,7 @@
         "country": "United Kingdom",
         "organizer": "MetaMorph",
         "submission_start": "2026-07-12",
-        "submission_end": "2027-05-15",
+        "submission_end": "2027-05-16",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/metamorph-award",
         "source_type": "official_apply_page",
@@ -1106,7 +1206,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-07-12, Earlybird 2026-09-30, Normal 2027-04-30, Late 2027-05-08, Extended 2027-05-15가 표기되어 있다. 마감은 PT 기준이며, 규칙은 생성형 기술을 사용하는 실사 및 애니메이션 작품을 받는다고 명시한다.",
         "summary": "런던에서 열리는 AI 영화 시상으로 2026-07-12부터 접수하며 최종 마감은 2027-05-15이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-05-16 15:59",
+        "deadline_source": "2027-05-15 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "London AI Independent",
@@ -1114,7 +1216,7 @@
         "country": "United Kingdom",
         "organizer": "미기재 (FilmFreeway 표기명 London AI Independent)",
         "submission_start": "2026-09-27",
-        "submission_end": "2027-06-02",
+        "submission_end": "2027-06-03",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/LondonAIIndependent",
         "source_type": "official_apply_page",
@@ -1123,7 +1225,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-09-27, 다음 마감 2026-11-25(Broken Plane), 최종 마감 2027-06-02(Final Prism)가 표기되어 있다. 마감은 PT 기준이며, 규칙은 제작 과정에 AI가 의미 있게 기여해야 한다고 명시한다.",
         "summary": "런던의 AI 독립영화 공모전으로 2026-09-27부터 접수하며 최종 마감은 2027-06-02이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-06-03 15:59",
+        "deadline_source": "2027-06-02 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "AI Indie Valley LA",
@@ -1131,7 +1235,7 @@
         "country": "United States",
         "organizer": "미기재 (주최 Mateusz Murgrabia 표기)",
         "submission_start": "2026-10-14",
-        "submission_end": "2027-06-21",
+        "submission_end": "2027-06-22",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/AIIndieValley",
         "source_type": "official_apply_page",
@@ -1140,7 +1244,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-10-14, 다음 마감 2026-12-14(Fast Lane), 최종 마감 2027-06-21(Last Exit)이 표기되어 있다. 마감은 PT 기준이며, 규칙은 제작 과정 어딘가에 AI가 실제로 작업했을 것을 요구한다.",
         "summary": "로스앤젤레스의 AI 개입 독립영화 공모전으로 2026-10-14부터 접수하며 최종 마감은 2027-06-21이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-06-22 15:59",
+        "deadline_source": "2027-06-21 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Toronto AI Awards",
@@ -1148,7 +1254,7 @@
         "country": "Canada",
         "organizer": "Toronto AI Awards",
         "submission_start": "2026-11-06",
-        "submission_end": "2027-06-22",
+        "submission_end": "2027-06-23",
         "result_date": "Notification Date 2027-06-29 (통지일 표기); 행사 2027-07-09",
         "url": "https://filmfreeway.com/TorontoAIAwards",
         "source_type": "official_apply_page",
@@ -1157,7 +1263,9 @@
         "evidence": "FilmFreeway 공식 페이지 Dates & Deadlines에 Opening Date 2026-11-06, 단계별 마감(First Cut 11-14 ~ Absolute Final 2027-06-22), Notification 2027-06-29, Event 2027-07-09가 적혀 있다. FilmFreeway 마감은 PT 23:59 기준이며 페이지 표기 날짜는 그대로 옮겼다. 규정은 AI 사용 부문을 허용하고 AI가 작품에 추적 가능한 형태로 들어가야 한다고 명시한다.",
         "summary": "캐나다 Toronto AI Awards의 AI 영상 공모로, 접수는 2026-11-06에 시작해 최종 마감은 2027-06-22(PT)이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-03T07:15:00+09:00"
+        "source_checked_at": "2026-12-03T07:15:00+09:00",
+        "deadline_kst": "2027-06-23 15:59",
+        "deadline_source": "2027-06-22 23:59 PT"
       },
       {
         "title": "AI Independent Montreal Festival",
@@ -1165,7 +1273,7 @@
         "country": "Canada",
         "organizer": "미기재 (FilmFreeway 주최자 Sylwester)",
         "submission_start": "2026-10-17",
-        "submission_end": "2027-07-02",
+        "submission_end": "2027-07-03",
         "result_date": "미기재",
         "url": "https://filmfreeway.com/AIIndependentMontrealFestival",
         "source_type": "official_apply_page",
@@ -1174,7 +1282,9 @@
         "evidence": "FilmFreeway Dates & Deadlines에 Opening Date 2026-10-17, 다음 마감 2026-12-17, 최종 마감 2027-07-02(Final Word)가 표기되어 있다. 마감은 PT 기준이며, 규칙은 AI 도구 사용을 허용한다.",
         "summary": "독립 영화를 대상으로 한 몬트리올 AI 영화제로 2026-10-17부터 접수하며 최종 마감은 2027-07-02이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-25T07:25:00+09:00"
+        "source_checked_at": "2026-11-25T07:25:00+09:00",
+        "deadline_kst": "2027-07-03 15:59",
+        "deadline_source": "2027-07-02 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Warsaw Glitch Awards 2027",
@@ -1195,40 +1305,6 @@
       }
     ],
     "awaiting_results": [
-      {
-        "title": "Jade Lens Awards 2026 – ZenCreator × Seedance",
-        "category": "AI 영상",
-        "country": "International",
-        "organizer": "Dimeris Ltd. / ZenCreator",
-        "submission_start": "2026-11-13",
-        "submission_end": "2026-12-03",
-        "result_date": "2026-12-11",
-        "url": "https://zencreator.pro/events/contests/jade-lens-awards/official-rules",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://zencreator.pro/events/contests/jade-lens-awards",
-        "evidence": "ZenCreator 공식 규정은 2026-11-13 00:00 UTC부터 12-03 23:59:59 UTC까지 접수하고 12-11 결과를 발표한다고 명시함. 합법적으로 참가 가능한 18세 이상 유료 계정 이용자가 ZenCreator 안에서 Seedream 이미지와 Seedance 영상으로 아시아 예술·전설을 주제로 한 30초 이하 영상을 제작함.",
-        "summary": "아시아 예술과 전설을 주제로 Seedream·Seedance를 활용하는 국제 AI 단편 영상 공모전.",
-        "status": "발표 대기",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
-      },
-      {
-        "title": "Kling Image 4.0 8K Creative Challenge",
-        "category": "AI 이미지·영상",
-        "country": "International (국가 제한 문구 미확인)",
-        "organizer": "Kling AI",
-        "submission_start": "2026-11-17",
-        "submission_end": "2026-12-03",
-        "result_date": "2026-12-18 (Winners Announcement)",
-        "url": "https://kling.ai/app/activity-zone?id=951146223321362494",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://kling.ai/app/activity-zone?id=951146223321362494",
-        "evidence": "Kling 공식 활동 페이지에 Event Duration 2026/11/17 07:00:00 ~ 2026/12/03 07:59:59 (UTC-8)와 Winners Announcement December 18, 2026이 표기되어 있다. 현금 상금 표와 국가 제한은 확인하지 못했다.",
-        "summary": "Kling Image 4.0으로 만든 이미지와 영상을 받는 공모로 2026-12-03 (UTC-8)에 마감되며 현금 상금은 독립 창작자 대상이다.",
-        "status": "발표 대기",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
-      },
       {
         "title": "Artefact AI Film Festival 2026 – (Dis)Connection",
         "category": "AI 영상",
@@ -1265,7 +1341,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-12-02",
         "results_url": "https://higgsfield.ai/contests/wcc-the-fixed-frame",
-        "results_evidence": "공식 챌린지 페이지에 'ANNOUNCED LIVE · DEC 2 · 284 FILMS | THE WINNERS'가 표시되어 있고, 1st @stadolnikstudio(A Cauldron for Two), 2nd @r4ijen(SOLACE), 3rd @peekohlab(Valid Any Day) 수상작이 나열되어 있다."
+        "results_evidence": "공식 챌린지 페이지에 'ANNOUNCED LIVE · DEC 2 · 284 FILMS | THE WINNERS'가 표시되어 있고, 1st @stadolnikstudio(A Cauldron for Two), 2nd @r4ijen(SOLACE), 3rd @peekohlab(Valid Any Day) 수상작이 나열되어 있다.",
+        "deadline_kst": "2026-12-02 02:00",
+        "deadline_source": "2026-12-02 02:00 KST"
       },
       {
         "title": "Fairground Animation Imagination 2026",
@@ -1273,7 +1351,7 @@
         "country": "Global / Online",
         "organizer": "Fairground Entertainment / CapCut",
         "submission_start": "2026-11-04",
-        "submission_end": "2026-12-01",
+        "submission_end": "2026-12-02",
         "result_date": "2026-12-04 파이널리스트 · 2026-12-10 수상 발표",
         "url": "https://fairground.tv/creator/fairground-animation-imagination",
         "source_type": "official_apply_page",
@@ -1282,7 +1360,9 @@
         "evidence": "Fairground 공식 캠페인·규정이 전 세계 18세 이상 창작자를 대상으로 Family Friendly Stories, Saturday Morning Cartoons, Past Your Bedtime의 AI 애니메이션 부문과 CapCut 특별상을 운영한다고 명시함. 캠페인 페이지의 12-01 안내와 공식 규정의 11-19 23:59 PT 마감이 충돌해 보수적으로 공식 규정의 빠른 날짜를 적용했으며, 12-04 파이널리스트와 12-10 수상 발표 일정을 확인함. (2026-11-21 갱신: https://fairground.tv/creator/contest-terms-and-conditions 와 https://fairground.tv/creator/fairground-animation-imagination 에 Pacific Time 2026-12-01 11:59 PM 마감이 표기되어 있다. 11-19는 오래된 약관 페이지에만 남아 있다.)",
         "summary": "세 가지 테마의 AI 애니메이션과 CapCut 특별상을 모집하는 Fairground 글로벌 온라인 공모전.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "deadline_kst": "2026-12-02 16:59",
+        "deadline_source": "2026-12-01 23:59 PT"
       },
       {
         "title": "The HeyGen Video Contest 2026",
@@ -1290,7 +1370,7 @@
         "country": "Global",
         "organizer": "HeyGen Technology Inc.",
         "submission_start": "2026-11-10",
-        "submission_end": "2026-12-01",
+        "submission_end": "2026-12-02",
         "result_date": "2026-12-10 예정",
         "url": "https://www.heygen.com/blog/video-contest",
         "source_type": "official_platform",
@@ -1299,7 +1379,9 @@
         "evidence": "HeyGen 공식 허브와 11월 12일 개정 규정은 2026-11-10 06:30 PST부터 12-01 23:59:59 PST까지 접수하고 12-10 전후 결과를 발표한다고 명시함. 지정 제외 지역 외 전 세계 성인이 HeyGen MCP의 Video 1.0을 주요 제작 도구로 사용해 참가할 수 있음.",
         "summary": "HeyGen MCP와 Video 1.0을 활용한 광고·스토리·시네마틱 영상 글로벌 공모전.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "deadline_kst": "2026-12-02 16:59",
+        "deadline_source": "2026-12-01 23:59 PT"
       },
       {
         "title": "AI FilmFest Málaga 2027",
@@ -1317,6 +1399,44 @@
         "summary": "AI로 만든 극영화·다큐·실험영상·뮤직비디오를 무료 모집하는 국제 영화제.",
         "status": "발표 대기",
         "source_checked_at": "2026-11-16T07:00:00+09:00"
+      },
+      {
+        "title": "PixVerse TVC Challenge Series – The Advent Reveal",
+        "category": "AI 영상",
+        "country": "Online",
+        "organizer": "PixVerse",
+        "submission_start": "2026-11-12",
+        "submission_end": "2026-12-01",
+        "result_date": "2026-12-08",
+        "url": "https://app.pixverse.ai/challenge/434734651092672",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://app.pixverse.ai/challenge/434734651092672",
+        "evidence": "PixVerse 공식 챌린지 페이지는 2026-11-12~11-30 PST 접수, 12-01~12-07 심사, 12-08 수상 발표를 명시하며 모든 PixVerse 사용자가 60초 이상의 어드벤트 캘린더 서프라이즈 광고 영상과 16:9 커버를 제출할 수 있다고 안내함.",
+        "summary": "어드벤트 캘린더의 선물 공개 장면을 PixVerse 광고 영상으로 만드는 온라인 챌린지.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "deadline_kst": "2026-12-01 16:59",
+        "deadline_source": "2026-11-30 PT (시각 미기재, 23:59 가정)"
+      },
+      {
+        "title": "The Year of More: an ElevenCreative competition",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "ElevenLabs (ElevenCreative)",
+        "submission_start": "2026-11-16",
+        "submission_end": "2026-12-01",
+        "result_date": "일일 수상 후보 11-23·11-30·12-03 발표, 대상(Grand Prize) 2026-12-10경 선정 (공식 규칙 \"on or about\")",
+        "url": "https://join.elevenlabs.io/year-of-more",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://aifc.news/",
+        "evidence": "공식 규칙(join.elevenlabs.io/year-of-more/terms) Contest Period: 2026-11-16 00:00 ET ~ 2026-11-30 23:59:59 ET(한국시간 12-01 13:59:59). 만 18세 이상, 본인 명의 ElevenLabs 계정(무료 가능) 필요, 브라질·이탈리아·퀘벡·러시아·벨라루스·OFAC 제재 지역 거주자 제외. ElevenCreative로 만든 30초~5분, 2개 이상 샷을 편집한 영상에 공식 워터마크를 넣어 2개 플랫폼에 게시 후 Entry Form 등록. 일일상 15명 각 US$10,000, 대상 US$50,000(총 US$200,000). 참가비 없음.",
+        "summary": "ElevenLabs ElevenCreative로 만든 30초~5분 영상을 SNS에 게시해 응모하는 글로벌 챌린지로, 총상금 20만 달러이며 11-30 23:59:59 ET 마감이다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-29T07:14:00+09:00",
+        "deadline_kst": "2026-12-01 13:59",
+        "deadline_source": "2026-11-30 23:59 ET"
       },
       {
         "title": "Veritas AI Film Festival 2027",
@@ -1404,23 +1524,6 @@
         "source_checked_at": "2026-10-23T10:58:11+09:00"
       },
       {
-        "title": "PixVerse TVC Challenge Series – The Advent Reveal",
-        "category": "AI 영상",
-        "country": "Online",
-        "organizer": "PixVerse",
-        "submission_start": "2026-11-12",
-        "submission_end": "2026-11-30",
-        "result_date": "2026-12-08",
-        "url": "https://app.pixverse.ai/challenge/434734651092672",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://app.pixverse.ai/challenge/434734651092672",
-        "evidence": "PixVerse 공식 챌린지 페이지는 2026-11-12~11-30 PST 접수, 12-01~12-07 심사, 12-08 수상 발표를 명시하며 모든 PixVerse 사용자가 60초 이상의 어드벤트 캘린더 서프라이즈 광고 영상과 16:9 커버를 제출할 수 있다고 안내함.",
-        "summary": "어드벤트 캘린더의 선물 공개 장면을 PixVerse 광고 영상으로 만드는 온라인 챌린지.",
-        "status": "발표 대기",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
-      },
-      {
         "title": "第1回 AI年賀状グランプリ2027",
         "category": "AI 디자인",
         "country": "Japan",
@@ -1452,7 +1555,9 @@
         "evidence": "공식 모집요강과 약관은 거주지와 무관한 13세 이상 개인·팀을 대상으로 2026-08-29부터 11-30 23:59 JST까지 AI 기술을 활용한 오리지널 SF 영상(쇼트 90초 이하, 롱 20분 이하)을 무료 모집한다고 명시함. 2027-01-17 상영·시상식 예정.",
         "summary": "AI·로보틱스와 인류의 공생을 주제로 오리지널 SF 영상을 모집하는 국제 공모전.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-16T07:00:00+09:00"
+        "source_checked_at": "2026-11-16T07:00:00+09:00",
+        "deadline_kst": "2026-11-30 23:59",
+        "deadline_source": "2026-11-30 23:59 JST"
       },
       {
         "title": "Hailuo Creative Fest #1 Horror Film Contest",
@@ -1489,21 +1594,23 @@
         "source_checked_at": "2026-11-25T07:25:00+09:00"
       },
       {
-        "title": "The Year of More: an ElevenCreative competition",
-        "category": "AI 영상",
-        "country": "International",
-        "organizer": "ElevenLabs (ElevenCreative)",
-        "submission_start": "2026-11-16",
+        "title": "WAICY 2026 – AI Generated Art & Video Tracks",
+        "category": "AI 이미지·영상",
+        "country": "Global / Online",
+        "organizer": "World Artificial Intelligence Competition for Youth (WAICY)",
+        "submission_start": "2026-10-01",
         "submission_end": "2026-11-30",
-        "result_date": "일일 수상 후보 11-23·11-30·12-03 발표, 대상(Grand Prize) 2026-12-10경 선정 (공식 규칙 \"on or about\")",
-        "url": "https://join.elevenlabs.io/year-of-more",
+        "result_date": "2026-12-07",
+        "url": "https://www.waicy.org/waicy-2026/",
         "source_type": "official_apply_page",
         "discovery_source": "aside",
-        "discovery_url": "https://aifc.news/",
-        "evidence": "공식 규칙(join.elevenlabs.io/year-of-more/terms) Contest Period: 2026-11-16 00:00 ET ~ 2026-11-30 23:59:59 ET(한국시간 12-01 13:59:59). 만 18세 이상, 본인 명의 ElevenLabs 계정(무료 가능) 필요, 브라질·이탈리아·퀘벡·러시아·벨라루스·OFAC 제재 지역 거주자 제외. ElevenCreative로 만든 30초~5분, 2개 이상 샷을 편집한 영상에 공식 워터마크를 넣어 2개 플랫폼에 게시 후 Entry Form 등록. 일일상 15명 각 US$10,000, 대상 US$50,000(총 US$200,000). 참가비 없음.",
-        "summary": "ElevenLabs ElevenCreative로 만든 30초~5분 영상을 SNS에 게시해 응모하는 글로벌 챌린지로, 총상금 20만 달러이며 11-30 23:59:59 ET 마감이다.",
+        "discovery_url": "https://www.waicy.org/waicy-2026/",
+        "evidence": "WAICY 공식 페이지가 전 세계 6~18세 학생의 개인·팀 온라인 참가, 2026-10-01 접수 시작, 11-29 17:00 ET 마감, 12-07 온라인 수상 발표를 명시함. AI Generated Art와 AI Generated Video 트랙을 운영함.",
+        "summary": "전 세계 6~18세 학생이 AI 생성 이미지 또는 짧은 AI 영상으로 참가하는 글로벌 온라인 대회.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-29T07:14:00+09:00"
+        "source_checked_at": "2026-10-24T07:05:59+09:00",
+        "deadline_kst": "2026-11-30 07:00",
+        "deadline_source": "2026-11-29 17:00 ET"
       },
       {
         "title": "Melbourne AI Film Festival 2026",
@@ -1523,29 +1630,12 @@
         "source_checked_at": "2026-11-06T07:00:00+09:00"
       },
       {
-        "title": "WAICY 2026 – AI Generated Art & Video Tracks",
-        "category": "AI 이미지·영상",
-        "country": "Global / Online",
-        "organizer": "World Artificial Intelligence Competition for Youth (WAICY)",
-        "submission_start": "2026-10-01",
-        "submission_end": "2026-11-29",
-        "result_date": "2026-12-07",
-        "url": "https://www.waicy.org/waicy-2026/",
-        "source_type": "official_apply_page",
-        "discovery_source": "aside",
-        "discovery_url": "https://www.waicy.org/waicy-2026/",
-        "evidence": "WAICY 공식 페이지가 전 세계 6~18세 학생의 개인·팀 온라인 참가, 2026-10-01 접수 시작, 11-29 17:00 ET 마감, 12-07 온라인 수상 발표를 명시함. AI Generated Art와 AI Generated Video 트랙을 운영함.",
-        "summary": "전 세계 6~18세 학생이 AI 생성 이미지 또는 짧은 AI 영상으로 참가하는 글로벌 온라인 대회.",
-        "status": "발표 대기",
-        "source_checked_at": "2026-10-24T07:05:59+09:00"
-      },
-      {
         "title": "Higgsfield Talent Contest 2026",
         "category": "AI 영상",
         "country": "Global",
         "organizer": "Higgsfield Inc.",
         "submission_start": "2026-11-12",
-        "submission_end": "2026-11-26",
+        "submission_end": "2026-11-27",
         "result_date": "2026-12-03 잠정 수상자 발표",
         "url": "https://higgsfield.ai/contests/talent-contest?tab=rules",
         "source_type": "official_platform",
@@ -1554,7 +1644,9 @@
         "evidence": "Higgsfield 공식 규정은 2026-11-12 접수 개시, 11-26 19:00 UTC 마감, 12-03 잠정 수상자 발표를 명시하며 법률·제재상 제한 지역을 제외한 전 세계 18세 이상 개인 또는 최대 4인 팀의 3~7분 AI 영화를 모집함.",
         "summary": "전 세계 크리에이터가 3~7분 오리지널 AI 영화를 출품하는 Higgsfield 글로벌 콘테스트.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "deadline_kst": "2026-11-27 04:00",
+        "deadline_source": "2026-11-26 19:00 UTC"
       },
       {
         "title": "第2回 My Style vintage 生成AIコンテスト 2026『秋』",
@@ -1571,7 +1663,9 @@
         "evidence": "주최사 공식 공모 페이지가 2026-11-02~11-23 23:59 JST 접수, 12-04 결과 발표, 국적 불문·해외 참가 가능과 지정 건물 사진을 활용한 생성형 AI 이미지 또는 10~15초 영상 제출을 명시함. 경품 수령처는 일본 국내 주소가 필요함.",
         "summary": "지정 건물 사진을 생성형 AI 이미지 또는 짧은 영상으로 재해석하는 일본 국제 온라인 공모전.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-04T07:00:00+09:00"
+        "source_checked_at": "2026-11-04T07:00:00+09:00",
+        "deadline_kst": "2026-11-23 23:59",
+        "deadline_source": "2026-11-23 23:59 JST"
       },
       {
         "title": "AI NEW YORK AWARDS 2026",
@@ -1596,7 +1690,7 @@
         "country": "United States / International",
         "organizer": "Cue Film Fest / AFRO TV",
         "submission_start": "2026-10-05",
-        "submission_end": "2026-11-20",
+        "submission_end": "2026-11-21",
         "result_date": "2026-12-01 파이널리스트 · 2026-12-12 수상 발표",
         "url": "https://cuefilmfest.com/",
         "source_type": "official_homepage",
@@ -1605,7 +1699,9 @@
         "evidence": "Cue Film Fest 공식 페이지와 약관이 2026-10-05~11-20 23:59 ET 접수, 생성형 AI 영상 도구로 만든 2~6분 크리스마스 단편 또는 AI 뮤직비디오, 12월 1일 공식 선정과 12월 12일 수상 발표를 명시함. 현재 공식 페이지의 2~6분 규격을 초기 보도자료보다 우선 적용함.",
         "summary": "AFRO TV가 미국 전국 방송과 온라인 스트리밍으로 진행하는 크리스마스 테마 생성형 AI 단편·뮤직비디오 영화제.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-01T07:00:00+09:00"
+        "source_checked_at": "2026-11-01T07:00:00+09:00",
+        "deadline_kst": "2026-11-21 13:59",
+        "deadline_source": "2026-11-20 23:59 ET"
       },
       {
         "title": "M.AI International AI Short Film Festival 2026",
@@ -1664,7 +1760,7 @@
         "country": "Online",
         "organizer": "Runway",
         "submission_start": "2026-11-10",
-        "submission_end": "2026-11-16",
+        "submission_end": "2026-11-17",
         "result_date": "2026-11-20",
         "url": "https://www.reddit.com/r/runwayml/comments/1xsxcfe/weekly_challenge_4_out_of_place/",
         "source_type": "official_platform",
@@ -1673,7 +1769,9 @@
         "evidence": "Runway 공식 커뮤니티 운영진 공지는 2026-11-10 개시, 11-16 12:00 EST 마감, 11-20 투표 종료·수상 발표를 명시함. Runway로 만든 15~30초 영상에서 어울리지 않는 장소의 대상을 표현하는 온라인 챌린지임.",
         "summary": "Runway로 ‘어울리지 않는 곳에 놓인 대상’을 표현하는 15~30초 주간 영상 챌린지.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "deadline_kst": "2026-11-17 02:00",
+        "deadline_source": "2026-11-16 12:00 ET"
       },
       {
         "title": "AIボツ作品の逆襲 Vol.1",
@@ -1693,6 +1791,25 @@
         "source_checked_at": "2026-11-16T01:19:00+09:00"
       },
       {
+        "title": "8th Hainan Island International Film Festival – AI Film Season",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "HIIFF Organizing Committee",
+        "submission_start": "2026-10-21",
+        "submission_end": "2026-11-16",
+        "result_date": "2026-11 중하순 선정 · 2026-12 초 시상",
+        "url": "https://www.hiiff.net/en/news/20261022-01",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "http://www.liblib.tv/hiiff-aifilmseason",
+        "evidence": "HIIFF 공식 본부와 지정 모집 원문은 전 세계 창작자의 AI 장편·시리즈·단편·실험영상을 2026-10-21부터 11-15 23:59 중국시간까지 모집하고 11월 중하순 선정작 공개와 12월 초 행사를 명시함. 2026-11-16 07:00 KST 기준 접수 종료 후 결과 미발표 상태임.",
+        "summary": "제8회 HIIFF가 전 세계 AI 장편·시리즈·단편·실험영상을 모집한 공식 AI Film Season.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-16T07:00:00+09:00",
+        "deadline_kst": "2026-11-16 00:59",
+        "deadline_source": "2026-11-15 23:59 UTC+8"
+      },
+      {
         "title": "Atlanta AI Ad Fest 2026",
         "category": "AI 영상",
         "country": "United States / International",
@@ -1708,23 +1825,6 @@
         "summary": "전 세계 창작자의 30~60초 AI 광고 또는 단편영화를 모집하는 애틀랜타 기반 국제 페스티벌.",
         "status": "발표 대기",
         "source_checked_at": "2026-11-21T07:24:00+09:00"
-      },
-      {
-        "title": "8th Hainan Island International Film Festival – AI Film Season",
-        "category": "AI 영상",
-        "country": "International",
-        "organizer": "HIIFF Organizing Committee",
-        "submission_start": "2026-10-21",
-        "submission_end": "2026-11-15",
-        "result_date": "2026-11 중하순 선정 · 2026-12 초 시상",
-        "url": "https://www.hiiff.net/en/news/20261022-01",
-        "source_type": "official_notice",
-        "discovery_source": "aside",
-        "discovery_url": "http://www.liblib.tv/hiiff-aifilmseason",
-        "evidence": "HIIFF 공식 본부와 지정 모집 원문은 전 세계 창작자의 AI 장편·시리즈·단편·실험영상을 2026-10-21부터 11-15 23:59 중국시간까지 모집하고 11월 중하순 선정작 공개와 12월 초 행사를 명시함. 2026-11-16 07:00 KST 기준 접수 종료 후 결과 미발표 상태임.",
-        "summary": "제8회 HIIFF가 전 세계 AI 장편·시리즈·단편·실험영상을 모집한 공식 AI Film Season.",
-        "status": "발표 대기",
-        "source_checked_at": "2026-11-16T07:00:00+09:00"
       },
       {
         "title": "Uzumasa JidAI Short Film Competition 2026",
@@ -1749,7 +1849,7 @@
         "country": "Global / Online",
         "organizer": "Wandura",
         "submission_start": "2026-10-30",
-        "submission_end": "2026-11-11",
+        "submission_end": "2026-11-12",
         "result_date": "미정",
         "url": "https://www.wandura.ai/contests/cinematic-ads-challenge",
         "source_type": "official_platform",
@@ -1758,7 +1858,28 @@
         "evidence": "Wandura 공식 챌린지 페이지가 전 세계 18세 이상 개인·최대 4인 팀을 대상으로 Round 1을 2026-10-30 개시하고 11-11 23:59 UTC에 마감한다고 명시함. Wandura Studio 또는 도구 페이지에서 AI 비주얼과 음성을 제작한 시네마틱 광고 영상을 요구함. 2026-11-16 기준 접수가 종료되어 공식 결과를 기다리는 상태임.",
         "summary": "Wandura AI로 시네마틱 광고 영상을 제작하는 글로벌 격주 챌린지의 첫 라운드.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "deadline_kst": "2026-11-12 08:59",
+        "deadline_source": "2026-11-11 23:59 UTC"
+      },
+      {
+        "title": "Wandura Weekly Challenge Week 02 – The Knock",
+        "category": "AI 영상",
+        "country": "Global / Online",
+        "organizer": "Wandura",
+        "submission_start": "2026-11-03",
+        "submission_end": "2026-11-11",
+        "result_date": "2026-11-17 (UTC)",
+        "url": "https://www.wandura.ai/contests/film-weekly-challenges/the-knock",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.wandura.ai/contests/film-weekly-challenges",
+        "evidence": "Wandura 공식 주간 챌린지 페이지가 전 세계 18세 이상 개인·최대 4인 팀을 대상으로 2026-11-03 개시, 11-07 23:59 UTC 아이디어 마감, 11-10 23:59 UTC 영상 마감, 11-17 UTC 결과 발표를 명시함. Seedance 2.0 Fast와 Wandura AI Edits로 25~35초 세로형 호러 영상을 제작해야 함. 2026-11-16 기준 접수가 종료되어 공식 결과를 기다리는 상태임. (2026-11-21 갱신: https://www.wandura.ai/contests/film-weekly-challenges/the-knock 에 films by 10 Nov 23:59 UTC, Results on 17 Nov (UTC)가 표기되어 있다.)",
+        "summary": "문을 두드리는 장면을 주제로 25~35초 세로형 AI 호러 영상을 제작하는 Wandura 주간 챌린지.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "deadline_kst": "2026-11-11 08:59",
+        "deadline_source": "2026-11-10 23:59 UTC"
       },
       {
         "title": "The AI in Anime 2026",
@@ -1796,7 +1917,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-11-20",
         "results_url": "https://blog.pixai.art/en/pixai-halloween-contest-2026-winners/",
-        "results_evidence": "공식 블로그에 Judging is complete on both PixAI and X가 있고 1st place 수상자 QuiMi, AURA와 X 그랑프리 수상자가 공개되어 있다."
+        "results_evidence": "공식 블로그에 Judging is complete on both PixAI and X가 있고 1st place 수상자 QuiMi, AURA와 X 그랑프리 수상자가 공개되어 있다.",
+        "deadline_kst": "2026-11-10 00:00",
+        "deadline_source": "2026-11-10 00:00 JST"
       },
       {
         "title": "International AI Short Film Festival 2026",
@@ -1814,23 +1937,6 @@
         "summary": "생성형 AI와 인간 창작의 협업으로 만든 단편·실험영화를 전 세계에서 모집하는 온라인 국제 영화제.",
         "status": "발표 대기",
         "source_checked_at": "2026-11-22T07:26:00+09:00"
-      },
-      {
-        "title": "Wandura Weekly Challenge Week 02 – The Knock",
-        "category": "AI 영상",
-        "country": "Global / Online",
-        "organizer": "Wandura",
-        "submission_start": "2026-11-03",
-        "submission_end": "2026-11-10",
-        "result_date": "2026-11-17 (UTC)",
-        "url": "https://www.wandura.ai/contests/film-weekly-challenges/the-knock",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://www.wandura.ai/contests/film-weekly-challenges",
-        "evidence": "Wandura 공식 주간 챌린지 페이지가 전 세계 18세 이상 개인·최대 4인 팀을 대상으로 2026-11-03 개시, 11-07 23:59 UTC 아이디어 마감, 11-10 23:59 UTC 영상 마감, 11-17 UTC 결과 발표를 명시함. Seedance 2.0 Fast와 Wandura AI Edits로 25~35초 세로형 호러 영상을 제작해야 함. 2026-11-16 기준 접수가 종료되어 공식 결과를 기다리는 상태임. (2026-11-21 갱신: https://www.wandura.ai/contests/film-weekly-challenges/the-knock 에 films by 10 Nov 23:59 UTC, Results on 17 Nov (UTC)가 표기되어 있다.)",
-        "summary": "문을 두드리는 장면을 주제로 25~35초 세로형 AI 호러 영상을 제작하는 Wandura 주간 챌린지.",
-        "status": "발표 대기",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
       },
       {
         "title": "NadouPro × Vidu AI Challenge – Extraordinary Happens Here",
@@ -1872,7 +1978,7 @@
         "country": "Global / Online",
         "organizer": "TopMediai",
         "submission_start": "2026-10-08",
-        "submission_end": "2026-11-08",
+        "submission_end": "2026-11-09",
         "result_date": "2026-11-22(FAQ) 또는 2026-11-23(타임라인), 공식 페이지 내 불일치",
         "url": "https://www.topmediai.com/challenge/ai-dance-mv-challenge/",
         "source_type": "official_platform",
@@ -1881,7 +1987,9 @@
         "evidence": "TopMediai 공식 챌린지 페이지가 글로벌 사용자를 대상으로 2026-10-08~11-08 23:59 UTC 접수와 11-22 결과 발표를 명시함. 한국시간 마감은 11-09 08:59이며 TopMediai 생성 음악을 사용한 15초 이상 댄스 뮤직비디오, 워터마크와 공개 게시를 요구함. 2026-11-16 기준 접수가 종료되어 공식 결과를 기다리는 상태임. (2026-11-21 갱신: https://www.topmediai.com/challenge/ai-dance-mv-challenge/ 에 Entries close Nov 8, 2026 at 23:59 UTC가 표기되어 있다.)",
         "summary": "TopMediai 생성 음악으로 15초 이상 AI 댄스 뮤직비디오를 제작하는 글로벌 챌린지.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "deadline_kst": "2026-11-09 08:59",
+        "deadline_source": "2026-11-08 23:59 UTC"
       },
       {
         "title": "World AI Cinema Festival – November 2026 Edition",
@@ -1906,7 +2014,7 @@
         "country": "United States / Canada / Australia",
         "organizer": "Adobe",
         "submission_start": "2026-10-15",
-        "submission_end": "2026-11-06",
+        "submission_end": "2026-11-07",
         "result_date": "2026-11-10~12",
         "url": "https://community.adobe.com/announcements-402/the-adobe-firefly-ai-fashion-lab-challenge-official-rules-1650954",
         "source_type": "official_platform",
@@ -1915,7 +2023,9 @@
         "evidence": "Adobe 공식 커뮤니티 규정이 미국·캐나다(퀘벡 제외)·호주·뉴질랜드 거주자를 대상으로 2026-10-15 00:01 PT~11-06 23:59 PT 접수, 11-07~10 심사와 11-10~12 수상자 선정을 명시함. 한국시간 11-07 16:59에 접수가 종료됐으며 11월 8일 오전 현재 공식 수상 결과는 아직 확인되지 않음. (2026-11-21 갱신: https://community.adobe.com/announcements-402/the-adobe-firefly-ai-fashion-lab-challenge-official-rules-1650954 의 3.2 Schedule에 Entry Phase 종료 Nov 6, 2026 11:59 PM PT가 표기되어 있다.)",
         "summary": "Adobe Firefly로 AI 패션 이미지 또는 영상을 제작한 공식 챌린지로, 접수가 종료되어 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "deadline_kst": "2026-11-07 16:59",
+        "deadline_source": "2026-11-06 23:59 PT"
       },
       {
         "title": "さばえeスポーツDAY AIイラストコンテスト 2026",
@@ -1936,7 +2046,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-11-20",
         "results_url": "https://aicompe.com/contests/sabae-ai-illustration-contest-2026#special-awards",
-        "results_evidence": "갤러리에 受賞作品 8点이 게시되어 있고 그랑프리는 みく의 작품 その瞳に映る、つながる未来다."
+        "results_evidence": "갤러리에 受賞作品 8点이 게시되어 있고 그랑프리는 みく의 작품 その瞳に映る、つながる未来다.",
+        "deadline_kst": "2026-11-06 23:59",
+        "deadline_source": "2026-11-06 23:59 JST"
       },
       {
         "title": "PixAI Manga Contest 2026",
@@ -1953,7 +2065,9 @@
         "evidence": "PixAI 공식 공고와 접수 페이지가 2026-10-22~11-05 23:59 JST 신청, 영어 또는 일본어 16~48쪽 오리지널 원샷 만화, Tsubaki.3 주 사용 요건과 12-25 결과 발표를 명시함. 11월 6일 기준 실제 수상 결과는 아직 확인되지 않음.",
         "summary": "Tsubaki.3로 제작한 영어 또는 일본어 오리지널 원샷 만화 공모전으로, 접수가 종료되어 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-06T07:00:00+09:00"
+        "source_checked_at": "2026-11-06T07:00:00+09:00",
+        "deadline_kst": "2026-11-05 23:59",
+        "deadline_source": "2026-11-05 23:59 JST"
       },
       {
         "title": "I’Mpossible Film Festival 2026 – The Unfilmable Edition",
@@ -1991,7 +2105,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-11-18",
         "results_url": "https://blog.pixai.art/en/pixai-zeta-oc-creation-contest-2026-winners/",
-        "results_evidence": "공식 블로그에 November 18, 2026 게시, Judging is complete across all three tracks라고 명시되어 있다."
+        "results_evidence": "공식 블로그에 November 18, 2026 게시, Judging is complete across all three tracks라고 명시되어 있다.",
+        "deadline_kst": "2026-11-04 23:59",
+        "deadline_source": "2026-11-04 23:59 KST"
       },
       {
         "title": "VIC AI Awards 2026",
@@ -2054,7 +2170,7 @@
         "country": "Global / Online",
         "organizer": "Wandura",
         "submission_start": "2026-10-26",
-        "submission_end": "2026-11-02",
+        "submission_end": "2026-11-03",
         "result_date": "2026-11-09",
         "url": "https://www.wandura.ai/weekly-challenge",
         "source_type": "official_platform",
@@ -2063,7 +2179,9 @@
         "evidence": "Wandura 공식 Weekly Challenge 페이지가 2026-11-02 23:59 UTC 영상 제출 마감과 11-09 결과 공개를 명시함. Seedance 2.0 Fast로 만든 25~35초 세로형 AI 영상을 요구하며 18세 이상 개인·최대 4인 팀 참가가 가능함.",
         "summary": "캐릭터의 마지막 결전을 25~35초 세로형 AI 영상으로 제작한 글로벌 주간 챌린지로, 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-04T07:00:00+09:00"
+        "source_checked_at": "2026-11-04T07:00:00+09:00",
+        "deadline_kst": "2026-11-03 08:59",
+        "deadline_source": "2026-11-02 23:59 UTC"
       },
       {
         "title": "AI Creativity Awards 2026",
@@ -2071,7 +2189,7 @@
         "country": "International",
         "organizer": "AI Creativity Awards",
         "submission_start": "2026-06-01",
-        "submission_end": "2026-11-01",
+        "submission_end": "2026-11-02",
         "result_date": "2026-12-01",
         "url": "https://aicreativityawards.com/",
         "source_type": "official_homepage",
@@ -2080,7 +2198,9 @@
         "evidence": "공식 홈페이지와 규정이 전 세계 참가자를 대상으로 AI Image & Illustration, Motion & Film, Design & Brand Systems 등을 모집하며 2026-11-01 23:59 GMT(한국시간 11-02 08:59) 마감과 12-01 결과 발표를 명시함.",
         "summary": "AI로 생성·보정·확장된 이미지, 영상, 디자인 등 국제 AI 창작 어워드로, 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-03T07:00:00+09:00"
+        "source_checked_at": "2026-11-03T07:00:00+09:00",
+        "deadline_kst": "2026-11-02 08:59",
+        "deadline_source": "2026-11-01 23:59 GMT"
       },
       {
         "title": "The Search for the World’s Catchiest Ad – ElevenCreative",
@@ -2088,7 +2208,7 @@
         "country": "International / Online",
         "organizer": "ElevenLabs / ElevenCreative",
         "submission_start": "2026-10-05",
-        "submission_end": "2026-11-01",
+        "submission_end": "2026-11-02",
         "result_date": "2026-11-10",
         "url": "https://elevenlabs.io/creative/thesearch",
         "source_type": "official_platform",
@@ -2101,7 +2221,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-11-10",
         "results_url": "https://elevenlabs.io/creative/thesearch/winners",
-        "results_evidence": "Winners 페이지에 Winners announced 10 November 9:30am PST와 Top 10 수상 목록, 최고 상금 $50,000 수상자가 표기되어 있다."
+        "results_evidence": "Winners 페이지에 Winners announced 10 November 9:30am PST와 Top 10 수상 목록, 최고 상금 $50,000 수상자가 표기되어 있다.",
+        "deadline_kst": "2026-11-02 16:59",
+        "deadline_source": "2026-11-01 23:59 PT"
       },
       {
         "title": "AI M0V1E Film Festival 2026",
@@ -2126,7 +2248,7 @@
         "country": "Global",
         "organizer": "PixVerse",
         "submission_start": "2026-08-07",
-        "submission_end": "2026-10-31",
+        "submission_end": "2026-11-01",
         "result_date": "2026-11 하순",
         "url": "https://app.pixverse.ai/challenge/pixlight/guidelines",
         "source_type": "official_platform",
@@ -2135,7 +2257,9 @@
         "evidence": "PixVerse 공식 챌린지 가이드가 전 세계 18세 이상 창작자의 Pilot Track 및 Script Track을 안내함. 접수 기간은 2026-08-07~10-31 23:59 UTC로 연장되었고, 11월 초 심사와 11월 하순 수상 발표를 명시함. 한국시간 2026-11-01 08:59에 접수가 종료됨.",
         "summary": "PixVerse Canvas를 주 플랫폼으로 완성 AI 영화·파일럿 또는 장편 각본과 영상 피치를 접수한 글로벌 공모전으로, 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-02T07:00:00+09:00"
+        "source_checked_at": "2026-11-02T07:00:00+09:00",
+        "deadline_kst": "2026-11-01 08:59",
+        "deadline_source": "2026-10-31 23:59 UTC"
       },
       {
         "title": "MagicShot Halloween Glow-Up Challenge 2026",
@@ -2143,7 +2267,7 @@
         "country": "Global / Online",
         "organizer": "MagicShot",
         "submission_start": "2026-10-20",
-        "submission_end": "2026-10-31",
+        "submission_end": "2026-11-01",
         "result_date": "미정",
         "url": "https://magicshot.ai/halloween",
         "source_type": "official_platform",
@@ -2152,7 +2276,9 @@
         "evidence": "MagicShot 공식 챌린지 페이지가 2026-10-20 02:30 UTC 개시, 10-31 18:29 UTC 접수 마감, 11-03 18:29 UTC 투표 마감과 심사 후 수상자 발표를 명시함. 무료 계정으로 본인·지인·반려동물 사진을 Image Editing으로 할로윈 이미지로 편집해 공개 템플릿으로 제출하며 상위 3명에게 총 100,000 크레딧을 시상함. 한국시간 2026-11-01 03:29에 접수가 종료되어 결과 발표 대기로 전환함.",
         "summary": "실제 사진을 MagicShot Image Editing으로 할로윈 콘셉트 이미지로 변환한 글로벌 커뮤니티 챌린지로, 접수가 종료되어 투표와 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-01T07:00:00+09:00"
+        "source_checked_at": "2026-11-01T07:00:00+09:00",
+        "deadline_kst": "2026-11-01 03:29",
+        "deadline_source": "2026-10-31 18:29 UTC"
       },
       {
         "title": "TCCP GENERATE 2026",
@@ -2284,7 +2410,7 @@
         "country": "Global / Online",
         "organizer": "Curious Refuge × Epidemic Sound",
         "submission_start": "2026-09-01",
-        "submission_end": "2026-10-09",
+        "submission_end": "2026-10-10",
         "result_date": "2026-10-29",
         "url": "https://curiousrefuge.com/2026-ai-horror-film-contest-rules",
         "source_type": "official_notice",
@@ -2297,7 +2423,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-10-29",
         "results_url": "https://curiousrefuge.com/ai-film-gallery/kagome-ai-horror-short",
-        "results_evidence": "공식 갤러리 페이지가 해당 작품을 'won first place in the 2026 Curious Refuge AI Horror Film Competition'으로 소개하고, 공식 YouTube 'Winners' 영상이 'Premiered Oct 29, 2026'으로 표기되어 있다. (2026-12-02 재확인: 갤러리 게시물 'won first place in the 2026 Curious Refuge AI Horror Film Competition', 게시 표기 Oct 30.)"
+        "results_evidence": "공식 갤러리 페이지가 해당 작품을 'won first place in the 2026 Curious Refuge AI Horror Film Competition'으로 소개하고, 공식 YouTube 'Winners' 영상이 'Premiered Oct 29, 2026'으로 표기되어 있다. (2026-12-02 재확인: 갤러리 게시물 'won first place in the 2026 Curious Refuge AI Horror Film Competition', 게시 표기 Oct 30.)",
+        "deadline_kst": "2026-10-10 15:59",
+        "deadline_source": "2026-10-09 23:59 PT"
       },
       {
         "title": "Slamdance 2027 – DIG AI-driven Film & Music",
@@ -2370,7 +2498,9 @@
         "results_confirmed": true,
         "results_published_at": "2026-10-30",
         "results_url": "https://next-art-ai.com/en/notice/bf188c01-2774-4c71-8c45-e20edcd3e8f3",
-        "results_evidence": "공식 공지에 2026 AI ART AWARD NEXT ART AI Winners Announcement 2026-10-30과 최종 수상자 발표 문구가 있다."
+        "results_evidence": "공식 공지에 2026 AI ART AWARD NEXT ART AI Winners Announcement 2026-10-30과 최종 수상자 발표 문구가 있다.",
+        "deadline_kst": "2026-09-30 23:59",
+        "deadline_source": "2026-09-30 23:59 KST"
       },
       {
         "title": "MiniMax H3 × SeaArt App & Play Challenge",
@@ -2626,7 +2756,9 @@
         "evidence": "FilmFreeway 접수 페이지와 Gyeonggi Content Agency 공고 PDF가 2026 Korea AI Content Awards를 생성형 AI를 활용한 콘텐츠·AI 영화 공모로 안내함. 접수 기간은 2026-06-01~2026-07-12 23:59 KST이며, PDF는 만 18세 이상 창작자 대상·국적 제한 없음을 명시함.",
         "summary": "생성형 AI를 활용한 AI 영화·콘텐츠 공모전. 국적 제한 없이 접수되었으며, 접수 마감 후 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-07-14T07:00:00+09:00"
+        "source_checked_at": "2026-07-14T07:00:00+09:00",
+        "deadline_kst": "2026-07-12 23:59",
+        "deadline_source": "2026-07-12 23:59 KST"
       },
       {
         "title": "AI Futures Challenge 2026",
@@ -2694,7 +2826,9 @@
         "evidence": "공식 TOKYO AI Fashion Week 2026 모집요강이 Future Utility를 주제로 생성AI를 활용해 만든 아이템 이미지 5점의 패션 컬렉션을 모집한다고 안내함. 작품 모집기간은 2026-04-03~2026-05-27 23:59 JST로 종료됐고, 일본 국내외 누구나 응모 가능하며 우수작은 2026년 7월 공식 사이트 등에서 발표 예정이라고 공지함.",
         "summary": "생성AI 이미지로 미래형 패션 컬렉션을 제안하는 국제 참가 가능 일본 AI 패션 디자인 공모. 접수 종료 후 발표 대기 단계.",
         "status": "발표 대기",
-        "source_checked_at": "2026-06-23T07:00:00+09:00"
+        "source_checked_at": "2026-06-23T07:00:00+09:00",
+        "deadline_kst": "2026-05-27 23:59",
+        "deadline_source": "2026-05-27 23:59 JST"
       },
       {
         "title": "Architecture in Perspective 40 Competition",
@@ -2702,7 +2836,7 @@
         "country": "United States",
         "organizer": "American Society of Architectural Illustrators (ASAI)",
         "submission_start": "2026-01-01",
-        "submission_end": "2026-05-05",
+        "submission_end": "2026-05-06",
         "result_date": "미정",
         "url": "https://asai.org/competition/",
         "source_type": "official_notice",
@@ -2711,7 +2845,9 @@
         "evidence": "공식 페이지가 건축 일러스트레이션 국제 공모로, 올해 주제에서 전통·디지털·AI-assisted 출품을 허용하고 AI 사용 여부를 선언해야 한다고 명시. 2026-05-19 재확인 시 Professional/Student competition deadline은 2026-05-05 11:59pm EST이며 selected artists will be announced on the website라고 공지함.",
         "summary": "AI-assisted 건축/디자인 이미지 출품을 허용하는 ASAI 국제 건축 일러스트 공모. 접수 종료 후 발표 대기 단계.",
         "status": "발표 대기",
-        "source_checked_at": "2026-06-23T07:00:00+09:00"
+        "source_checked_at": "2026-06-23T07:00:00+09:00",
+        "deadline_kst": "2026-05-06 12:59",
+        "deadline_source": "2026-05-05 23:59 ET"
       },
       {
         "title": "Higgsfield Seedance 2.0 Contest",
