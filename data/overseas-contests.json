@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:00:00+09:00",
+  "generated_at": "2026-12-07T07:00:00+09:00",
   "notice": "해외 AI 이미지·영상 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "scope": {
     "countries": [
@@ -2925,6 +2925,6 @@
       }
     ]
   },
-  "change_notes": "2026-12-06 07:00: 신규 0건, 변경 0건, 결과 확인 0건, 섹션 이동 2건. Aside 제안 신규·변경·결과 모두 0건(마감 12-05~12-09 항목 공식 원문 재확인 결과 기존 값과 일치). 보류 지속: 札幌国際AI映画祭(12月 受付開始予定, 시작일 미확인)·NEXTALE Award(launches in December, 시작일 미확인)·ReelFlix AI Series Competition(접수 시작일 미기재)·AI Cinema Festival Québec City/NYC 2027·CapCut Marketing Skill Challenge(이번 미확인), AI International Film Festival 새 사이클(기존 레코드와 같은 URL). 확인 필요: Graphis AI Creative Awards 2026 info 본문 'Final Deadline: October 27, 2026' vs 기존 12-08(연장 배너), Artefact AI Film Festival 'Sept 2 - Dec 2'와 'Dec 9 - Jan 13' 병기, Edit Until It's Perfect 배너 '2026-12-10 00:59:59' vs 규정 12-09 23:59 UTC(규정값 유지), LifeArt AI Global Film Festival 공식 Late Jan 9 2027 vs FilmFreeway Jan 31 2027. 결과 미확정: The Year of More·Fairground·HeyGen·Hailuo Creative Fest #1(12-10 예정), Cue Christmas '26(12-12), WAICY 2026, AI Creativity Awards 2026(결과 게시 문구 있으나 게시일 미확인), Kling Holiday Sparks #10. FilmFreeway는 Cloudflare 차단으로 이번 미재확인.",
+  "change_notes": "2026-12-07 07:00: 신규 0건, 변경 0건, 결과 확인 0건, 섹션 이동 0건. Aside 제안 신규·변경·결과 모두 0건(공식 페이지 확인 위주, 신규 발견 스윕은 미완료). 마감 재확인 일치: Zopia x Vidu(12-07 18:00 UTC+8)·each::labs x MiniMax H3(12-08 23:59 GMT+3)·Higgsfield WCC#7(Dec 2-8)·AGRI VISION 2036(12-13 23:59, 시간대 미기재)·CartesianForms(13 Dec). 확인 필요: Graphis AI Creative Awards 2026 info 본문 'Final Deadline: October 27, 2026', 이번엔 12-08 연장 배너 미표시(기존 값 유지). 미확인: idea.ai·Turquoise(403)·The Movie That Doesn't Exist (Yet)·Edit Until It's Perfect(PixVerse 본문 미표시). 보류 지속: 札幌国際AI映画祭(마감 2027-03-31 23:59 JST 확인, 12月 受付開始予定로 시작일 미확인)·ReelFlix(12-31 마감, 시작일 미기재)·NEXTALE Award(12-14 제출, 시작일 미기재)·CapCut Marketing Skill Challenge·AI Cinema Festival Québec City/NYC 2027(이번 미확인). 결과 미확정: WAICY 2026(파이널리스트만)·Uzumasa JidAI(12-06 예정, 게시물 미발견)·TCCP GENERATE(12-08)·HeyGen(12-10)·AI Creativity Awards 2026(결과 게시 문구 있으나 게시일 미확인).",
   "verification_pending": []
 }
