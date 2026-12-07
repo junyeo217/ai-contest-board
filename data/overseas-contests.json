@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:00:00+09:00",
+  "generated_at": "2026-12-08T07:00:00+09:00",
   "notice": "해외 AI 이미지·영상 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "scope": {
     "countries": [
@@ -35,27 +35,29 @@
     "platform_scope_mode": "always_on"
   },
   "sections": {
-    "starting_today": [],
-    "ongoing": [
+    "starting_today": [
       {
-        "title": "Zopia x Vidu 2nd Creation Challenge (Vidu Cinematic)",
+        "title": "Higgsfield Prompt Battle (Arena)",
         "category": "AI 영상",
-        "country": "International (전 세계 AI 영상 창작자)",
-        "organizer": "Zopia (Vidu 공동 운영)",
-        "submission_start": "2026-11-17",
-        "submission_end": "2026-12-07",
-        "result_date": "2026-12-15 (UTC+8)",
-        "url": "https://zopia.ai/creator-challenge",
-        "source_type": "official_apply_page",
+        "country": "International",
+        "organizer": "Higgsfield AI",
+        "submission_start": "2026-12-08",
+        "submission_end": "2026-12-11",
+        "result_date": "Results by 2026-12-12 08:00 UTC (공식 규칙 표기)",
+        "url": "https://higgsfield.ai/contests/arena",
+        "source_type": "official_platform",
         "discovery_source": "aside",
-        "discovery_url": "https://zopia.ai/creator-challenge",
-        "evidence": "Zopia 공식 페이지에 제출 기간 2026-11-17 09:00 ~ 2026-12-07 18:00 (UTC+8)과 발표 2026-12-15가 표기되어 있다. 30~60초 오리지널 영상을 Zopia의 Vidu 모델로 만들어야 하며 참가비 언급은 없다. (2026-12-02 갱신: https://zopia.ai/creator-challenge 공식 페이지에 'Winners announced Dec 15, 2026'과 'All times are UTC+8'이 적혀 있다.)",
-        "summary": "Zopia에서 Vidu로 만든 30~60초 영상을 받는 공모로 2026-12-07 18:00 (UTC+8)에 마감된다.",
+        "discovery_url": "https://higgsfield.ai/contests/arena",
+        "evidence": "Higgsfield 공식 규칙에 제출 시작 2026-12-07 18:00 UTC, 제출 마감 2026-12-10 20:00 UTC, 투표 마감 2026-12-11 20:00 UTC, 결과 2026-12-12 08:00 UTC로 명시됨. 전 세계 참가(제재 지역 제외)이며 유료 구독, 18세 이상, 공개 X 게시가 필요함.",
+        "summary": "여러 AI 영상 모델을 사용자 프롬프트로 비교하는 Higgsfield 배틀이며 상금 풀은 $500,000이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00",
-        "deadline_kst": "2026-12-07 19:00",
-        "deadline_source": "2026-12-07 18:00 UTC+8"
-      },
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2026-12-11 05:00",
+        "deadline_source": "2026-12-10 20:00 UTC",
+        "start_source": "2026-12-07 18:00 UTC"
+      }
+    ],
+    "ongoing": [
       {
         "title": "Graphis AI Creative Awards 2026",
         "category": "AI 이미지·영상",
@@ -108,6 +110,25 @@
         "source_checked_at": "2026-12-05T07:23:00+09:00",
         "deadline_kst": "2026-12-09 05:59",
         "deadline_source": "2026-12-08 23:59 GMT+3"
+      },
+      {
+        "title": "Higgsfield RUN:TIME Contest (48-hour hackathon)",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Higgsfield AI",
+        "submission_start": "2026-12-07",
+        "submission_end": "2026-12-09",
+        "result_date": "미기재",
+        "url": "https://higgsfield.ai/contests/runtime-contest",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://higgsfield.ai/contests/runtime-contest",
+        "evidence": "Higgsfield 공식 규칙에 해커톤 시작 2026-12-07 12:00 UTC, 마감 2026-12-09 11:59 UTC, 규칙상 모든 시각은 UTC로 명시됨. 같은 페이지 요약 블록은 'Dates coming soon'으로 표기되어 일정 표기가 엇갈림. 무료, 전 세계 참가(제재 지역 제외), 18세 이상, 단독 참가, 공개 X 게시가 필요함.",
+        "summary": "48시간 해커톤 형식의 AI 영상 대회이며 길이 45~90초, 모든 AI 모델 사용 가능, 마감은 2026-12-09 11:59 UTC이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2026-12-09 20:59",
+        "deadline_source": "2026-12-09 11:59 UTC"
       },
       {
         "title": "idea.ai Creator Challenge \"Make It Worse. Sell It Better.\"",
@@ -203,23 +224,23 @@
         "source_checked_at": "2026-11-16T01:19:00+09:00"
       },
       {
-        "title": "CartesianForms: Architecture Reimagined",
-        "category": "AI 디자인",
-        "country": "Global",
-        "organizer": "FORMAS.AI × PAACADEMY × Parametric Architecture",
-        "submission_start": "2026-10-01",
-        "submission_end": "2026-12-14",
-        "result_date": "2026-12-23",
-        "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
-        "source_type": "official_apply_page",
+        "title": "CapCut Wanted: Gingerbread (Seedance 2.5 4K film challenge)",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "CapCut, hosted by Machine Cinema",
+        "submission_start": "2026-12-02",
+        "submission_end": "2026-12-13",
+        "result_date": "미기재",
+        "url": "https://hub.machinecinema.ai/competitions/capcut-seedance",
+        "source_type": "official_platform",
         "discovery_source": "aside",
-        "discovery_url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
-        "evidence": "공식 페이지가 전 세계 개인·최대 5인 팀 대상 AI 건축 디자인 공모전, 2026-12-06 등록 마감, 12-13 23:59 UTC 작품 제출 마감과 12-23 수상 발표를 명시함.",
-        "summary": "FORMAS.AI로 세계의 장소를 세 세대 관점에서 재구상하는 글로벌 AI 건축 디자인 공모전.",
+        "discovery_url": "https://hub.machinecinema.ai/competitions/capcut-seedance",
+        "evidence": "Machine Cinema 대회 페이지에 'Dates Dec 2 - Dec 12'와 'Sat, Dec 12 at 11:59 PM PST' 마감이 표시됨. CapCut Video Studio에서 만든 AI 영상만 가능하며 국가 제한은 페이지에 기재되지 않음. 상금은 $3,000 / $2,000 / $1,000.",
+        "summary": "CapCut Video Studio로 만든 4K AI 영상 챌린지이며 마감은 2026-12-12 PST 23:59이다.",
         "status": "진행중",
-        "source_checked_at": "2026-10-24T07:05:59+09:00",
-        "deadline_kst": "2026-12-14 08:59",
-        "deadline_source": "2026-12-13 23:59 UTC"
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2026-12-13 16:59",
+        "deadline_source": "2026-12-12 23:59 PST"
       },
       {
         "title": "Reimagine: 5th AI-ARTS Competition 2026",
@@ -415,6 +436,25 @@
         "summary": "AKOOL을 활용한 오리지널 AI 영화·트레일러 글로벌 챌린지.",
         "status": "진행중",
         "source_checked_at": "2026-10-23T10:58:11+09:00"
+      },
+      {
+        "title": "CartesianForms: Architecture Reimagined",
+        "category": "AI 디자인",
+        "country": "Global",
+        "organizer": "FORMAS.AI × PAACADEMY × Parametric Architecture",
+        "submission_start": "2026-10-01",
+        "submission_end": "2026-12-21",
+        "result_date": "2026-12-23",
+        "url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://paacademy.com/competitions/cartesianforms-architecture-reimagined",
+        "evidence": "공식 페이지가 전 세계 개인·최대 5인 팀 대상 AI 건축 디자인 공모전, 2026-12-06 등록 마감, 12-13 23:59 UTC 작품 제출 마감과 12-23 수상 발표를 명시함. (2026-12-08 갱신: https://paacademy.com/competitions/cartesianforms-architecture-reimagined 에 'Final submission deadline: 20 December, 23:59 UTC'로 기재됨. 등록 마감 13 December 23:59 UTC는 별도 단계로 남아 있음.)",
+        "summary": "FORMAS.AI로 세계의 장소를 세 세대 관점에서 재구상하는 글로벌 AI 건축 디자인 공모전.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2026-12-21 08:59",
+        "deadline_source": "2026-12-20 23:59 UTC"
       },
       {
         "title": "Midnight Premiere (OmniRogue Cinema Studio Film Contest)",
@@ -670,6 +710,25 @@
         "source_checked_at": "2026-11-21T07:24:00+09:00"
       },
       {
+        "title": "Napoli AI Film Festival",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Napoli AI Film Festival (NAIFF), Naples, Italy",
+        "submission_start": "2026-10-20",
+        "submission_end": "2027-01-11",
+        "result_date": "Notification Date 2027-01-20 (FilmFreeway 표기)",
+        "url": "https://filmfreeway.com/NapoliAIFilmFestival",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/festivals?q=AI+film",
+        "evidence": "FilmFreeway 주최 등록 페이지 Dates & Deadlines에 Opening Date 2026-10-20, Early 2026-11-20, Standard 2026-12-20, Late 2027-01-10, Notification 2027-01-20, Event 2027-01-29로 표시됨. 날짜는 FilmFreeway 표시일이며 PT 기준이고 시각은 미기재. 공식 홈페이지 링크는 확인하지 못함.",
+        "summary": "생성형 AI로 만든 단편(내러티브, 광고, 뮤직비디오, 나폴리 테마)을 받는 국제 AI 영화제이며 최종 마감은 2027-01-10.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2027-01-11 16:59",
+        "deadline_source": "2027-01-10 PT (시각 미기재, 23:59 가정)"
+      },
+      {
         "title": "Flick AI Film Festival 2026",
         "category": "AI 영상",
         "country": "Global / Online",
@@ -793,6 +852,25 @@
         "summary": "AI·하이브리드 영화와 광고·뮤직비디오·CapCut 작품을 모집하는 WAIFF 칸 그랜드 피날레.",
         "status": "진행중",
         "source_checked_at": "2026-11-08T07:00:00+09:00"
+      },
+      {
+        "title": "Bali International AI Film Festival",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "Bali International AI Film Festival (Indonesia)",
+        "submission_start": "2026-10-24",
+        "submission_end": "2027-02-15",
+        "result_date": "Notification Date 2027-02-15 (FilmFreeway 표기)",
+        "url": "https://filmfreeway.com/BaliAiFilmFestival",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/festivals?q=AI+film",
+        "evidence": "FilmFreeway 주최 등록 페이지 Dates & Deadlines에 Opening Date 2026-10-24, Earlybird 2026-11-15, Regular 2026-12-31, Late 2027-01-25, Extended 2027-02-14, Notification 2027-02-15, Event 2027-02-24로 표시됨. PT 기준이며 시각은 미기재. 각 출품작에 AI 사용 방식을 설명하는 커버레터(42단어 이상)가 필요하다고 명시됨.",
+        "summary": "모든 장르의 AI 영상을 받는 국제 AI 영화제이며 연장 마감은 2027-02-14이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2027-02-15 16:59",
+        "deadline_source": "2027-02-14 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "Milan AI Festival",
@@ -1026,6 +1104,25 @@
         "summary": "CapCut 브리프에 맞춰 인간의 창의성과 AI 활용을 결합한 국제 학생·최근 졸업생 대상 크리에이티브 공모 부문.",
         "status": "진행중",
         "source_checked_at": "2026-10-29T07:00:00+09:00"
+      },
+      {
+        "title": "Czech International AI Film Festival (CIAIFF)",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "zero1cine, Czech Association of AI (Prague, Czechia)",
+        "submission_start": "2026-12-01",
+        "submission_end": "2027-03-22",
+        "result_date": "Notification Date 2027-04-12 (FilmFreeway 표기)",
+        "url": "https://filmfreeway.com/CIAIFF",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://filmfreeway.com/festivals?q=AI+film",
+        "evidence": "FilmFreeway 주최 등록 페이지 Dates & Deadlines에 Opening Date 2026-12-01, Early Bird 2027-01-01, Regular 2027-02-01, Late 2027-03-21, Notification 2027-04-12, Event 2027-05-13 to 05-16으로 표시됨. PT 기준이며 시각은 미기재. Best AI Feature, Best AI Short, Best AI Animation, Best AI Music Video 부문이 있음.",
+        "summary": "프라하에서 열리는 AI 단편, 장편, 애니메이션, 뮤직비디오 부문 국제 AI 영화제이며 마감은 2027-03-21이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-08T07:22:00+09:00",
+        "deadline_kst": "2027-03-22 15:59",
+        "deadline_source": "2027-03-21 PT (시각 미기재, 23:59 가정)"
       },
       {
         "title": "AI TALENTS NEW YORK",
@@ -1289,6 +1386,25 @@
       }
     ],
     "awaiting_results": [
+      {
+        "title": "Zopia x Vidu 2nd Creation Challenge (Vidu Cinematic)",
+        "category": "AI 영상",
+        "country": "International (전 세계 AI 영상 창작자)",
+        "organizer": "Zopia (Vidu 공동 운영)",
+        "submission_start": "2026-11-17",
+        "submission_end": "2026-12-07",
+        "result_date": "2026-12-15 (UTC+8)",
+        "url": "https://zopia.ai/creator-challenge",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://zopia.ai/creator-challenge",
+        "evidence": "Zopia 공식 페이지에 제출 기간 2026-11-17 09:00 ~ 2026-12-07 18:00 (UTC+8)과 발표 2026-12-15가 표기되어 있다. 30~60초 오리지널 영상을 Zopia의 Vidu 모델로 만들어야 하며 참가비 언급은 없다. (2026-12-02 갱신: https://zopia.ai/creator-challenge 공식 페이지에 'Winners announced Dec 15, 2026'과 'All times are UTC+8'이 적혀 있다.)",
+        "summary": "Zopia에서 Vidu로 만든 30~60초 영상을 받는 공모로 2026-12-07 18:00 (UTC+8)에 마감된다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "deadline_kst": "2026-12-07 19:00",
+        "deadline_source": "2026-12-07 18:00 UTC+8"
+      },
       {
         "title": "AI Film Award 2027 – 1 Billion Followers Summit",
         "category": "AI 영상",
@@ -1722,7 +1838,11 @@
         "status": "발표 대기",
         "source_checked_at": "2026-11-04T07:00:00+09:00",
         "deadline_kst": "2026-11-23 23:59",
-        "deadline_source": "2026-11-23 23:59 JST"
+        "deadline_source": "2026-11-23 23:59 JST",
+        "results_confirmed": true,
+        "results_published_at": "2026-12-04",
+        "results_url": "https://www.cel-co.com/ai-contest_aut/result.html",
+        "results_evidence": "결과 페이지에 '受賞発表 12.4 FRI'와 '下記のとおり各賞を決定いたしました' 문구가 있고 부문별 수상작이 게시되어 있음. 페이지에 적힌 발표일을 기준으로 기재함."
       },
       {
         "title": "AI NEW YORK AWARDS 2026",
@@ -2198,7 +2318,11 @@
         "evidence": "Kling AI 공식 이벤트 화면이 2026-10-20~11-03 접수, 현재 Reviewing 상태와 12-02 결과 발표를 표시함. 할로윈 의상·변신·캐릭터를 주제로 한 20초 초과 720p AI 영상 제출 요건을 확인함.",
         "summary": "할로윈 의상과 변신 장면을 Kling AI 영상으로 제작한 Holiday Sparks 챌린지로, 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-04T07:00:00+09:00"
+        "source_checked_at": "2026-11-04T07:00:00+09:00",
+        "results_confirmed": true,
+        "results_published_at": "2026-12-02",
+        "results_url": "https://kling.ai/app/activity-zone?id=941439536637952059",
+        "results_evidence": "Activity 페이지에 'Winners Announcement: December 2, 2026'이 표기되어 있고 수상 등급 표시(1st 5, 2nd 10, 3rd 20, Honorable Mention 30)와 수상 목록 화면이 확인됨. 목록 전체를 다 읽지 못해 일부만 확인함."
       },
       {
         "title": "AI MUSIC VIDEO WAVE 2026",
@@ -2925,6 +3049,6 @@
       }
     ]
   },
-  "change_notes": "2026-12-07 07:00: 신규 0건, 변경 0건, 결과 확인 0건, 섹션 이동 0건. Aside 제안 신규·변경·결과 모두 0건(공식 페이지 확인 위주, 신규 발견 스윕은 미완료). 마감 재확인 일치: Zopia x Vidu(12-07 18:00 UTC+8)·each::labs x MiniMax H3(12-08 23:59 GMT+3)·Higgsfield WCC#7(Dec 2-8)·AGRI VISION 2036(12-13 23:59, 시간대 미기재)·CartesianForms(13 Dec). 확인 필요: Graphis AI Creative Awards 2026 info 본문 'Final Deadline: October 27, 2026', 이번엔 12-08 연장 배너 미표시(기존 값 유지). 미확인: idea.ai·Turquoise(403)·The Movie That Doesn't Exist (Yet)·Edit Until It's Perfect(PixVerse 본문 미표시). 보류 지속: 札幌国際AI映画祭(마감 2027-03-31 23:59 JST 확인, 12月 受付開始予定로 시작일 미확인)·ReelFlix(12-31 마감, 시작일 미기재)·NEXTALE Award(12-14 제출, 시작일 미기재)·CapCut Marketing Skill Challenge·AI Cinema Festival Québec City/NYC 2027(이번 미확인). 결과 미확정: WAICY 2026(파이널리스트만)·Uzumasa JidAI(12-06 예정, 게시물 미발견)·TCCP GENERATE(12-08)·HeyGen(12-10)·AI Creativity Awards 2026(결과 게시 문구 있으나 게시일 미확인).",
+  "change_notes": "2026-12-08 07:00: 신규 6건(Napoli AI Film Festival, Bali International AI Film Festival, Czech International AI Film Festival (CIAIFF), CapCut Wanted: Gingerbread (Seedance 2.5 4K film challenge), Higgsfield Prompt Battle (Arena), Higgsfield RUN:TIME Contest (48-hour hackathon)), 변경 1건(CartesianForms: Architecture Reimagined), 결과 확인 2건(第2回 My Style vintage 生成AIコンテスト 2026『秋』, Kling Holiday Sparks #10 – Costume Chaos), 섹션 이동 1건. 제외: AI Media Award(FilmFreeway, 2027-09-05 마감 — Swiss AI Creator 부문이 있어 국적 제한 여부 미확인). AGRI VISION 2036 마감 시각 23:59 확인, 시간대 미기재로 변경 없음. CartesianForms는 등록 마감 12-13 23:59 UTC, 최종 제출 12-20 23:59 UTC로 1주 연장. 보류 지속: 札幌国際AI映画祭(12월 FilmFreeway 접수 예정, 시작일 미기재)·NEXTALE Award·ReelFlix·AI Cinema Festival Québec City/NYC 2027(시작일 미기재)·CapCut Marketing Skill Challenge(페이지 내 마감 충돌)·Genflick AI Film Festival(Opening 12-08 vs 'Opening Soon')·Melbourne AI Film Festival 2027·Ai & Robots Film Festival·Adobe Firefly Camp Challenge(자격 미확인). 충돌 표기(기존 값 유지): Higgsfield WCC#7·PixVerse 2건·Vidu AD CHALLENGE·Graphis(연장 배너 12-08)·Ai Toronto Shorts Fest(FilmFreeway 'Next Deadline: Today'). 결과 미확정(게시일 미기재·미발표): WAICY 2026·AI Creativity Awards 2026·PixLight 2026·Uzumasa JidAI·TCCP GENERATE·PixVerse Advent Reveal·Zopia x Vidu(12-15 예정)·Higgsfield Talent Contest.",
   "verification_pending": []
 }
