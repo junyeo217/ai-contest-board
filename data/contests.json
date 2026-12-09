@@ -1,41 +1,26 @@
 {
-  "generated_at": "2026-12-08T19:00:00+09:00",
+  "generated_at": "2026-12-09T19:00:00+09:00",
   "notice": "국내 AI 이미지·영상·생성형 AI 관련 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "sections": {
-    "starting_today": [],
-    "ongoing": [
+    "starting_today": [
       {
-        "title": "2026 깨노니 CM송 가요제 (종근당 깨노니 가요제)",
-        "category": "AI 콘텐츠",
-        "organizer": "종근당",
-        "submission_start": "2026-11-18",
-        "submission_end": "2026-12-08",
-        "result_date": "최종 수상작 발표 2026.12.25 (금) (공식 게시물 표기)",
-        "url": "https://www.instagram.com/p/Df3fWTlmSpj",
-        "source_type": "official_platform",
-        "discovery_source": "aside",
-        "discovery_url": "https://linkareer.com/activity/365606",
-        "evidence": "종근당 공식 인스타그램 계정(kkenoni.official, 2026.11.18 게시)에서 접수 11.18~12.08 23:59, 만 19세 이상, 20~40초 세로형 MP4, 'AI 활용은 선택 사항', 총 1,260만원 상당 시상을 확인했다. AI 활용 작품은 사용 AI 서비스명과 제작 증빙을 제출해야 한다.",
-        "summary": "깨노니 CM송을 활용한 자유 형식 숏폼 공모전으로, 생성형 AI 사용은 선택 사항이며 접수 마감은 12월 8일이다.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-23T19:17:00+09:00"
-      },
-      {
-        "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
+        "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
         "category": "AI 영상",
-        "organizer": "삼색이수상권상인 협동조합 (주관: 공간다움주식회사)",
-        "submission_start": "2026-11-25",
-        "submission_end": "2026-12-08",
-        "result_date": "결과 발표: 2026. 12. 11.(금)",
-        "url": "https://form.naver.com/response/Dg6sWyIt7d0",
-        "source_type": "official_apply_page",
+        "organizer": "미확인 (adobaRo AIGC Studio 관련 표기)",
+        "submission_start": "2026-12-09",
+        "submission_end": "2027-01-10",
+        "result_date": "미기재",
+        "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612090001",
+        "source_type": "reference_link",
         "discovery_source": "aside",
-        "discovery_url": "https://contest.486studio.com/contests/2026/%EC%82%BC%EC%83%89%EC%9D%B4%EC%88%98-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%99%8D%EB%B3%B4-ai-%EC%88%8F%ED%8F%BC-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84",
-        "evidence": "주최 측 공식 참가 신청 폼(네이버폼)에서 접수 기간 2026. 11. 25.(수)~12. 8.(화) 23:59, 결과 발표 2026. 12. 11.(금)을 확인했습니다. 생성형 AI 활용이 필수이며 총상금은 100만 원, 4개 작품 선정입니다.",
-        "summary": "삼색이수 상권 브랜드를 생성형 AI 세로형 숏폼으로 표현하는 공모전으로, 접수 마감은 2026년 12월 8일입니다.",
+        "discovery_url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=&Txt_word=AI",
+        "evidence": "콘테스트코리아 참고 본문에 '접수기간 2026.12.09 ~ 2027.01.10', '심사기간 2027.01.12 ~ 2027.01.22'가 적혀 있다. 주최사 공고 링크(aigc.adobaro.com)는 본문을 읽을 수 없어 AI 허용 조건과 권리 조건은 확인하지 못했다.",
+        "summary": "AI 숏폼 영상을 모집하는 온라인 공모전이며, 대학생과 일반인이 참가할 수 있다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-27T19:17:00+09:00"
-      },
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
+      }
+    ],
+    "ongoing": [
       {
         "title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
         "category": "생성형 AI",
@@ -58,15 +43,15 @@
         "organizer": "춘천MBC",
         "submission_start": "2026-10-27",
         "submission_end": "2026-12-10",
-        "result_date": "2026-12-17 예정",
+        "result_date": "2026년 12월 17일 (개별 통보)",
         "url": "https://chmbc.co.kr/board/cn5vT4b5XTN3UmfP2vYB/single/uptCseab2R",
         "source_type": "official_notice",
         "discovery_source": "manual",
         "discovery_url": "https://chmbc.co.kr/board/cn5vT4b5XTN3UmfP2vYB/single/uptCseab2R",
-        "evidence": "춘천MBC 공식 공고와 첨부 요강에 30~50초 AI 영상(뮤직비디오 60초까지), 2026.10.27~12.10 18:00 접수와 AI 사용 도구 명시가 규정됨.",
+        "evidence": "춘천MBC 공식 공고와 첨부 요강에 30~50초 AI 영상(뮤직비디오 60초까지), 2026.10.27~12.10 18:00 접수와 AI 사용 도구 명시가 규정됨. (2026-12-09 갱신: 춘천MBC 공식 게시물(https://chmbc.co.kr/board/cn5vT4b5XTN3UmfP2vYB/single/uptCseab2R)의 첨부 안내문 일정표에 '접수 마감 2026년 12월 10일 당일 오후 6시', '수상작 발표 2026년 12월 17일 개별 통보'가 적혀 있다.)",
         "summary": "춘천·강원 지역의 이야기와 창의적 아이디어를 AI 영상으로 표현하는 공모전입니다.",
         "status": "진행중",
-        "source_checked_at": "2026-10-30T19:00:00+09:00"
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
       },
       {
         "title": "CREPET AWARDS 2026 반려용품 디자인 공모전",
@@ -99,6 +84,22 @@
         "summary": "생성형 AI로 밀양아리랑대축제 홍보 포스터 이미지를 만드는 공모전이며, 접수는 12월 11일 18시까지다.",
         "status": "진행중",
         "source_checked_at": "2026-11-25T19:15:00+09:00"
+      },
+      {
+        "title": "2026 충청남도 자치경찰위원회 교통안전 콘텐츠 공모전 (포스터·숏폼)",
+        "category": "생성형 AI",
+        "organizer": "충청남도 자치경찰위원회",
+        "submission_start": "2026-11-11",
+        "submission_end": "2026-12-11",
+        "result_date": "미기재",
+        "url": "https://www.chungnam.go.kr/contest/competition/codeManage/view.do?menuNo=2600003&pssrpDspyCd=10016",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://contest.486studio.com/",
+        "evidence": "충청남도 공모전 모집요강 페이지에 '접수기간 2026-11-11 (Wed) 09:00 ~ 2026-12-11 (Fri) 18:00', '접수방법 온라인'이 적혀 있다. 숏폼 부문에 'AI활용 가능'과 '생성형 AI는 작품 제작에 활용할 수 있으나 활용 도구·범위를 밝혀야 한다'는 조건이 있다.",
+        "summary": "교통안전 포스터와 숏폼을 모집하며, 숏폼은 생성형 AI 활용이 허용되고 활용 사실을 밝혀야 한다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
       },
       {
         "title": "제2회 VIVID AI 영상 공모전 「VIVID RE:PLAY」",
@@ -197,6 +198,22 @@
         "source_checked_at": "2026-11-25T19:15:00+09:00"
       },
       {
+        "title": "2026 은평구 청소년 환경숏폼 공모전 「감(減)탄(CO₂)행동도시, 은평구」",
+        "category": "AI 영상",
+        "organizer": "서울특별시 은평구",
+        "submission_start": "2026-11-16",
+        "submission_end": "2026-12-18",
+        "result_date": "미기재",
+        "url": "https://www.ep.go.kr/www/selectEminwonView.do?pageUnit=10&pageIndex=2&searchCnd=all&key=754&notAncmtMgtNo=51292&notAncmtSeCode=01",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://contest.486studio.com/",
+        "evidence": "은평구청 공고에 '접수기간: 2026. 11. 16.(월) ~ 12. 18.(금), 18:00까지 (3주간 연장)'이 적혀 있다. 출품분야는 '직접 촬영한 영상 또는 AI를 활용하여 자유롭게 표현한 숏폼 영상'이다.",
+        "summary": "관내 중고생 청소년을 대상으로 환경 주제 세로형 숏폼을 모집하며, AI 활용 영상도 허용된다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
+      },
+      {
         "title": "세종사이버대학교 전국민 AI 공모전 AI 불씨",
         "category": "AI 콘텐츠",
         "organizer": "세종사이버대학교",
@@ -245,6 +262,22 @@
         "source_checked_at": "2026-12-04T19:15:00+09:00"
       },
       {
+        "title": "커뮤니버시티 AI 공모전 「우리 삶 속의 열린대학, AI로 보고 듣고 디자인 하다」",
+        "category": "AI 영상",
+        "organizer": "전남대학교 앵커사업단",
+        "submission_start": "2026-12-07",
+        "submission_end": "2026-12-22",
+        "result_date": "미기재",
+        "url": "https://events.jnu.ac.kr/EventView.aspx?eventId=2525",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=&Txt_word=AI",
+        "evidence": "전남대 행사 페이지(등록일 2026.12.07)에 '2026.12.7.(월) ~ 2026.12.22.(화)'와 본문 'O 공모 개요: 접수기간 2026. 12. 7.(월) ~ 12. 22.(화) 18:00까지'가 적혀 있다. 주제는 AI 숏폼 영상 제작이다.",
+        "summary": "전남대 캠퍼스를 주제로 AI 숏폼 영상을 만드는 공모전이며, 대학 부문과 광주 지역 일반 부문으로 나뉜다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
+      },
+      {
         "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
         "category": "AI 디자인",
         "organizer": "라사라패션교육개발",
@@ -277,6 +310,22 @@
         "source_checked_at": "2026-11-28T19:15:00+09:00"
       },
       {
+        "title": "2026 지역 중소기업 숏폼 영상 공모전 「우리 지역 알짜 챔피언」 (AI 영상 부문)",
+        "category": "AI 영상",
+        "organizer": "중소기업기술정보진흥원·한국전파진흥협회",
+        "submission_start": "2026-12-04",
+        "submission_end": "2026-12-24",
+        "result_date": "미기재",
+        "url": "https://www.rapa.or.kr/ft/ny/bd04/view.do?boardSeq=7670",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://contest.486studio.com/",
+        "evidence": "한국전파진흥협회 공고(2026.12.04 접수 시작)에 '접수 기간: 2026. 12. 4.(금) ~ 12. 24.(목) 12:00', 응모 분야 '실사 영상 / AI 영상 (1~2분 세로형)'이 적혀 있다. 권리·AI 공개 조건이 있을 수 있는 첨부 공고문은 읽지 않았다.",
+        "summary": "지역 중소기업을 1~2분 세로형 숏폼으로 소개하는 공모전이며, AI 영상 부문이 따로 있다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
+      },
+      {
         "title": "NEXMUSE AI Music Video Contest 2027",
         "category": "AI 영상",
         "organizer": "AI아트 (NEXMUSE 공식 사이트 nexmuse.kr 운영, 주최 국가 미확인)",
@@ -298,15 +347,15 @@
         "organizer": "한국벤처투자",
         "submission_start": "2026-12-02",
         "submission_end": "2026-12-29",
-        "result_date": "2027년 1월 셋째 주 (예정)",
+        "result_date": "최종 결과 발표 1월 셋째 주(예정), 1차 내부평가 2026.12.30~2027.01.06, 2차 대국민평가 2027.01.11~01.17",
         "url": "https://www.kvic.or.kr/notice/kvic-notice/other-notice?pageNo=1&searchType=all&searchWord=&id=5251",
         "source_type": "official_notice",
         "discovery_source": "aside",
         "discovery_url": "http://www.wevity.com/?c=find&gbn=viewok&gp=1&ix=112682&s=_university",
-        "evidence": "한국벤처투자 공지(작성일자 2026-12-03)에서 접수기간 2026.12.2(수)~2026.12.29(화), 생성형 AI로 만든 1분 세로형(9:16) 영상, AI 활용 문구 3초 이상 삽입 조건, 총상금 500만원을 직접 확인했다. 결과 발표일은 공지 본문에서 찾지 못해 미기재로 둔다. (2026-12-04 검수 반영: 공고문 PDF 2쪽에 결과 발표 2027년 1월 셋째 주(예정)로 적혀 있음)",
+        "evidence": "한국벤처투자 공지(작성일자 2026-12-03)에서 접수기간 2026.12.2(수)~2026.12.29(화), 생성형 AI로 만든 1분 세로형(9:16) 영상, AI 활용 문구 3초 이상 삽입 조건, 총상금 500만원을 직접 확인했다. 결과 발표일은 공지 본문에서 찾지 못해 미기재로 둔다. (2026-12-04 검수 반영: 공고문 PDF 2쪽에 결과 발표 2027년 1월 셋째 주(예정)로 적혀 있음) (2026-12-09 갱신: 한국벤처투자 공고 PDF(https://www.kvic.or.kr/upload/notice/20261202/20261202092650_77315.pdf)에 '접수기간 2026. 12. 2.(수) ~ 12. 29.(화) 23:59'와 상세 일정이 적혀 있다. 기존 목록에는 결과 발표일이 없어 이번에 추가했다.)",
         "summary": "생성형 AI로 만든 1분 세로 영상으로 모태펀드와 벤처투자를 알리는 대국민 공모전이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-03T19:14:00+09:00"
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
       },
       {
         "title": "2026 SCENE AI·실사 숏드라마 공모전",
@@ -323,6 +372,22 @@
         "summary": "AI 또는 실사로 만든 5화 이상 숏드라마를 모집하는 공모전이며, AI 제작 작품도 출품 가능하다.",
         "status": "진행중",
         "source_checked_at": "2026-11-20T19:33:00+09:00"
+      },
+      {
+        "title": "봄날엔 Ai런 맛 어때? AI 영상·이미지 공모전",
+        "category": "AI 이미지·영상",
+        "organizer": "봄날엔",
+        "submission_start": "2026-12-07",
+        "submission_end": "2026-12-31",
+        "result_date": "미기재",
+        "url": "https://www.wevity.com/?c=find&s=1&sw=AI&gbn=view&gp=1&ix=112785",
+        "source_type": "reference_link",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.wevity.com/?c=find&s=1&sw=AI&gbn=list",
+        "evidence": "위비티 참고 본문에 '접수기간 2026-12-07 ~ 2026-12-31', '아직 선보이지 않은 맛과 형태의 디저트를 AI 활용해 만들어 주세요', '만 14세 이상 국내 거주 내국인, 개인 또는 최대 4인'이 적혀 있다. 주최 공고는 Instagram 게시물이며 직접 열지 못했다.",
+        "summary": "디저트 신메뉴를 상상해 AI로 영상이나 이미지를 만드는 공모전이다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-09T19:17:00+09:00"
       },
       {
         "title": "뉴테이크 AI 영상 공모전 (Newtake X AI-Kive)",
@@ -390,6 +455,38 @@
       }
     ],
     "awaiting_results": [
+      {
+        "title": "2026 깨노니 CM송 가요제 (종근당 깨노니 가요제)",
+        "category": "AI 콘텐츠",
+        "organizer": "종근당",
+        "submission_start": "2026-11-18",
+        "submission_end": "2026-12-08",
+        "result_date": "최종 수상작 발표 2026.12.25 (금) (공식 게시물 표기)",
+        "url": "https://www.instagram.com/p/Df3fWTlmSpj",
+        "source_type": "official_platform",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/365606",
+        "evidence": "종근당 공식 인스타그램 계정(kkenoni.official, 2026.11.18 게시)에서 접수 11.18~12.08 23:59, 만 19세 이상, 20~40초 세로형 MP4, 'AI 활용은 선택 사항', 총 1,260만원 상당 시상을 확인했다. AI 활용 작품은 사용 AI 서비스명과 제작 증빙을 제출해야 한다.",
+        "summary": "깨노니 CM송을 활용한 자유 형식 숏폼 공모전으로, 생성형 AI 사용은 선택 사항이며 접수 마감은 12월 8일이다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-23T19:17:00+09:00"
+      },
+      {
+        "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
+        "category": "AI 영상",
+        "organizer": "삼색이수상권상인 협동조합 (주관: 공간다움주식회사)",
+        "submission_start": "2026-11-25",
+        "submission_end": "2026-12-08",
+        "result_date": "결과 발표: 2026. 12. 11.(금)",
+        "url": "https://form.naver.com/response/Dg6sWyIt7d0",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://contest.486studio.com/contests/2026/%EC%82%BC%EC%83%89%EC%9D%B4%EC%88%98-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%99%8D%EB%B3%B4-ai-%EC%88%8F%ED%8F%BC-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84",
+        "evidence": "주최 측 공식 참가 신청 폼(네이버폼)에서 접수 기간 2026. 11. 25.(수)~12. 8.(화) 23:59, 결과 발표 2026. 12. 11.(금)을 확인했습니다. 생성형 AI 활용이 필수이며 총상금은 100만 원, 4개 작품 선정입니다.",
+        "summary": "삼색이수 상권 브랜드를 생성형 AI 세로형 숏폼으로 표현하는 공모전으로, 접수 마감은 2026년 12월 8일입니다.",
+        "status": "발표 대기",
+        "source_checked_at": "2026-11-27T19:17:00+09:00"
+      },
       {
         "title": "2026 비글루 숏드라마 페스티벌 2 x KlingAI 4.0",
         "category": "AI 영상",
