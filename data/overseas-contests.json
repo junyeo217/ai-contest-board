@@ -54,7 +54,11 @@
         "status": "진행중",
         "source_checked_at": "2026-12-05T07:23:00+09:00",
         "deadline_kst": "2026-12-10 07:59",
-        "deadline_source": "2026-12-09 23:59 CET"
+        "deadline_source": "2026-12-09 23:59 CET",
+        "prize_text": "$5,000 + 코인 (1위 $4,000 + 620,000 코인)",
+        "prize_type": "cash_plus",
+        "prize_value": 5000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "The Movie That Doesn't Exist (Yet)",
@@ -73,7 +77,11 @@
         "status": "진행중",
         "source_checked_at": "2026-12-02T07:23:00+09:00",
         "deadline_kst": "2026-12-10 08:59",
-        "deadline_source": "2026-12-09 23:59 UTC"
+        "deadline_source": "2026-12-09 23:59 UTC",
+        "prize_text": "1위 $250+30,000크레딧 / 2위 $150+20,000×2명 / 3위 $100+15,000×3명",
+        "prize_type": "cash_plus",
+        "prize_value": 850,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Edit Until It's Perfect (One Subject, Endless Transformations with Seedream 5.5)",
@@ -92,7 +100,11 @@
         "status": "진행중",
         "source_checked_at": "2026-12-02T07:23:00+09:00",
         "deadline_kst": "2026-12-10 08:59",
-        "deadline_source": "2026-12-09 23:59 UTC"
+        "deadline_source": "2026-12-09 23:59 UTC",
+        "prize_text": "1위 $250+30,000크레딧 / 2위 $150+20,000×2명 / 3위 $100+15,000×3명",
+        "prize_type": "cash_plus",
+        "prize_value": 850,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Higgsfield Prompt Battle (Arena)",
@@ -112,7 +124,11 @@
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2026-12-11 05:00",
         "deadline_source": "2026-12-10 20:00 UTC",
-        "start_source": "2026-12-07 18:00 UTC"
+        "start_source": "2026-12-07 18:00 UTC",
+        "prize_text": "$500,000 (93명, 1위 $25,000~$5,000)",
+        "prize_type": "cash",
+        "prize_value": 500000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Turquoise International AI Film Festival",
@@ -131,7 +147,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-30T07:20:00+09:00",
         "deadline_kst": "2026-12-11 16:59",
-        "deadline_source": "2026-12-10 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-10 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(공식 laurel + 트로피)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AGRI VISION 2036",
@@ -148,7 +167,10 @@
         "evidence": "현행 공식 접수 페이지는 2026-11-09~12-13 23:59 접수, 2027년 1월 결과 발표를 명시함. 국적·거주지 제한 없이 해외 참가를 허용하며 생성형 AI로 2036년 농업을 그린 30~60초 영상을 모집하고 비일본어 작품에는 일본어 자막을 요구함.",
         "summary": "생성형 AI로 농가와 AI가 협업하는 2036년 농업을 그리는 국제 영상 공모전.",
         "status": "진행중",
-        "source_checked_at": "2026-11-16T01:19:00+09:00"
+        "source_checked_at": "2026-11-16T01:19:00+09:00",
+        "prize_text": "현물: 그랑프리 쌀 10kg, 준GP 5kg 등",
+        "prize_type": "goods",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "CapCut Wanted: Gingerbread (Seedance 2.5 4K film challenge)",
@@ -167,7 +189,11 @@
         "status": "진행중",
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2026-12-13 16:59",
-        "deadline_source": "2026-12-12 23:59 PST"
+        "deadline_source": "2026-12-12 23:59 PST",
+        "prize_text": "$6,000 (3,000/2,000/1,000)",
+        "prize_type": "cash",
+        "prize_value": 6000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Reimagine: 5th AI-ARTS Competition 2026",
@@ -184,7 +210,10 @@
         "evidence": "AI-ARTS 공식 규정이 온라인 공모전 접수를 2026-11-06 00:00~12-15 23:59 런던 시간으로 운영하고 2027-02-15 결과 발표를 명시함. AI 이미지·시리즈, moving image, 애니메이션과 혼합매체를 모집하며 운영 주체는 잉글랜드·웨일스 법인 Empirical Cultures Ltd임. (2026-11-21 갱신: https://ai-arts.org/competitions/5th-ai-arts-competition-2026 에 close at 23:59 on 15 December 2026, 결과 발표 15 Feb 2027 12:00 (UK time)이 명시되어 있다.)",
         "summary": "AI 이미지·영상·애니메이션·혼합매체를 온라인으로 모집하는 영국 기반 AI 예술 공모전.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "prize_text": "원문에 상금 표기 없음",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Cascade Greenlight Competition 2026",
@@ -201,7 +230,11 @@
         "evidence": "Cascade 공식 공모 페이지와 제출 약관이 2026-10-13 18:00~12-15 23:59 GST 접수, 국제 성인 참가와 2027년 2월 초 결과 발표를 명시함. 1~5분 16:9 티저·트레일러·파일럿의 모든 영상 숏을 Cascade에서 생성해야 하며 외부 편집은 허용됨. 공식 약관의 국가·제재지역 제외 조건을 적용함.",
         "summary": "Cascade에서 모든 영상 숏을 생성해 장편 이야기의 1~5분 티저·트레일러·파일럿을 제작하는 국제 공모전.",
         "status": "진행중",
-        "source_checked_at": "2026-11-06T07:00:00+09:00"
+        "source_checked_at": "2026-11-06T07:00:00+09:00",
+        "prize_text": "$100,000 in prizes (현금 상 4개 합계 $65,000, 나머지 $35,000은 성격 미기재)",
+        "prize_type": "cash_plus",
+        "prize_value": 65000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "World AI Cinema Competition – JIFF 2027",
@@ -218,7 +251,10 @@
         "evidence": "JIFF 공식 사이트가 모든 대륙 참가자 대상 AI 영화·애니메이션·뮤직비디오 부문, 2026-12-05 최종 마감과 12-21 최종 지명을 명시함. (2026-11-21 갱신: https://www.jiffindia.org/ 에 Final Film Submission Deadline 15 December 2026이 표기되어 있다. 12-05는 두 번째 노미네이션 목록 날짜다. 제출은 FilmDais에서 한다.)",
         "summary": "JIFF 2027의 국제 AI 영화·영상 경쟁 부문.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "prize_text": "영화제 전체 상금 최대 INR 5,000,000(약 $80,000, 정부 지원에 따라 변동), 이 부문 상금은 따로 없음",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Gossip Goblin × Showrunner Competition",
@@ -235,7 +271,11 @@
         "evidence": "Showrunner 공식 페이지가 Studio로 제작한 2~20분 AI 영화를 2026-12-15까지 접수하고 총 20,000달러 상금과 워터마크 요건을 명시함.",
         "summary": "Showrunner의 Gossip Goblin 세계관으로 2~20분 AI 영화를 만드는 온라인 공모전.",
         "status": "진행중",
-        "source_checked_at": "2026-10-23T10:58:11+09:00"
+        "source_checked_at": "2026-10-23T10:58:11+09:00",
+        "prize_text": "$20,000",
+        "prize_type": "cash",
+        "prize_value": 20000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "London AI-Qualified Festival",
@@ -254,7 +294,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-30T07:20:00+09:00",
         "deadline_kst": "2026-12-16 16:59",
-        "deadline_source": "2026-12-15 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-15 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Silicon Valley AI Film Festival 2027 (SVAIFF)",
@@ -273,7 +316,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-30T07:20:00+09:00",
         "deadline_kst": "2026-12-16 16:59",
-        "deadline_source": "2026-12-15 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-15 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드 12종+)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AI Slop Film Festival 2027 – Season 2",
@@ -290,7 +336,10 @@
         "evidence": "2026-10-27 공식 홈페이지 원문 확인: Toronto Rumiversal Studio에서 열리는 Season 2가 2026-05-26 접수를 시작해 12-16 최종 마감, 12-23 통지, 2027-01-23 행사를 진행함. AI가 의미 있게 사용된 내러티브·실험·애니메이션·다큐멘터리·밈·하이브리드 영화를 모집하며 완성작 길이 제한은 없음.",
         "summary": "AI를 의미 있게 활용한 영화·애니메이션·실험 영상 등을 모집하는 토론토 기반 AI 영화제 시즌 2.",
         "status": "진행중",
-        "source_checked_at": "2026-10-27T07:00:00+09:00"
+        "source_checked_at": "2026-10-27T07:00:00+09:00",
+        "prize_text": "비현금(laurel)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "AI WINTER MAGIC 2026",
@@ -307,7 +356,12 @@
         "evidence": "주최 일반사단법인 일본AI창조진흥기구의 2026-12-01 13:03 보도자료에 2026-12-01(화)부터 X에서 개최하고, 영상(15~30초)과 이미지 작품을 12월 16일(수) 23:59까지 모집한다고 적혀 있다. 시간대 표기는 원문에 없고, 발표일은 미기재다. 생성형 AI 활용을 전제로 한다. (2026-12-04 검수 반영: 공식 원문에 결과 발표 2026-12-24(목) 이후 예정으로 적혀 있음)",
         "summary": "일본 AI 창조 진흥기구가 X에서 여는 생성형 AI 영상·이미지 공모로, 접수는 2026-12-01에 시작해 2026-12-16 23:59까지 받는다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-03T07:15:00+09:00"
+        "source_checked_at": "2026-12-03T07:15:00+09:00",
+        "prize_text": "총 150만엔 (Newtake賞 100만엔, GP 20만엔 등)",
+        "prize_type": "cash",
+        "prize_value": 9312,
+        "prize_value_approx": true,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "WCC#8: Close Enough",
@@ -326,7 +380,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-10T07:16:00+09:00",
         "deadline_kst": "2026-12-16 01:59",
-        "deadline_source": "2026-12-15 16:59 UTC"
+        "deadline_source": "2026-12-15 16:59 UTC",
+        "prize_text": "Higgsfield 크레딧 총 300,000 (1위 100,000·2위 70,000·3위 40,000 등), 현금 없음",
+        "prize_type": "credit",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Vidu AD CHALLENGE",
@@ -345,7 +402,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-02T07:23:00+09:00",
         "deadline_kst": "2026-12-18 00:59",
-        "deadline_source": "2026-12-17 UTC+8 (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-17 UTC+8 (시각 미기재, 23:59 가정)",
+        "prize_text": "응모 300 크레딧·공유 500 크레딧(주 1회), 우수작 2편 Ultimate 플랜 1개월, 현금 없음",
+        "prize_type": "credit",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Australian AI Festival",
@@ -364,7 +424,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-03T07:15:00+09:00",
         "deadline_kst": "2026-12-19 16:59",
-        "deadline_source": "2026-12-18 23:59 PT"
+        "deadline_source": "2026-12-18 23:59 PT",
+        "prize_text": "비현금(트로피)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AKOOL AI Film Challenge 2026",
@@ -381,7 +444,11 @@
         "evidence": "AKOOL 공식 챌린지와 규정이 2026-09-15 개시, 12-20 마감, 2027-01-15 발표와 AKOOL을 의미 있게 사용한 30초 이상 AI 영상 부문을 명시함.",
         "summary": "AKOOL을 활용한 오리지널 AI 영화·트레일러 글로벌 챌린지.",
         "status": "진행중",
-        "source_checked_at": "2026-10-23T10:58:11+09:00"
+        "source_checked_at": "2026-10-23T10:58:11+09:00",
+        "prize_text": "1위 $50,000 / 2위 $25,000 / 3위 $15,000 / 파이널리스트 10명 각 $2,500",
+        "prize_type": "cash",
+        "prize_value": 115000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "CartesianForms: Architecture Reimagined",
@@ -400,7 +467,11 @@
         "status": "진행중",
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2026-12-21 08:59",
-        "deadline_source": "2026-12-20 23:59 UTC"
+        "deadline_source": "2026-12-20 23:59 UTC",
+        "prize_text": "총 가치 $120,000 (현금 $5,000 + 혜택)",
+        "prize_type": "cash_plus",
+        "prize_value": 5000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Midnight Premiere (OmniRogue Cinema Studio Film Contest)",
@@ -419,7 +490,11 @@
         "status": "진행중",
         "source_checked_at": "2026-11-23T07:13:00+09:00",
         "deadline_kst": "2026-12-21 13:59",
-        "deadline_source": "2026-12-20 ET (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-20 ET (시각 미기재, 23:59 가정)",
+        "prize_text": "1위 $2,500 / 2위 $1,500 / 3위 $1,000 + 상위 20편 크레딧 (검색 발췌로 확인, 페이지 직접 확인 못 함)",
+        "prize_type": "cash_plus",
+        "prize_value": 5000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "AI International Advertising Festival",
@@ -438,7 +513,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2026-12-22 16:59",
-        "deadline_source": "2026-12-21 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-21 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "MetaMorph × TapNow AI Film Competition Winter Edition",
@@ -455,7 +533,12 @@
         "evidence": "app.tapnow.ai/event/72에서 Submissions 10.30.2026 - 12.30.2026 23:59(시간대 미기재)를 확인했다. 상금은 Winner £500 + 20,000 Tapies, Runner-Up 10,000 Tapies이며, Winners announced 칸에는 날짜가 없다. 참가비 무료 여부와 TapNow 생성 비율 규정은 공식 페이지에서 확인하지 못해 미확인.",
         "summary": "TapNow 캔버스에서 만든 AI 영화를 모집하는 시즌 공모전으로 £500 상금을 제공한다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-23T07:13:00+09:00"
+        "source_checked_at": "2026-11-23T07:13:00+09:00",
+        "prize_text": "£500 + 30,000 Tapies",
+        "prize_type": "cash_plus",
+        "prize_value": 652,
+        "prize_value_approx": true,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Holiday Sparks #11: Glamorous Christmas",
@@ -474,7 +557,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-02T07:23:00+09:00",
         "deadline_kst": "2026-12-31 00:59",
-        "deadline_source": "2026-12-30 07:59 UTC-8"
+        "deadline_source": "2026-12-30 07:59 UTC-8",
+        "prize_text": "크레딧 16,000/3,500/1,320/660",
+        "prize_type": "credit",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "CSFCCA International AI Film Festival – Winter 2026",
@@ -491,7 +577,10 @@
         "evidence": "공식 FilmFreeway 접수 페이지가 전 세계 창작자를 대상으로 AI 영화·애니메이션·캐릭터 디자인·코믹·뮤직비디오·광고 등을 모집하며 2026-10-05 개시, 12-31 최종 마감, 2027-01-22 통지, 02-26 행사를 명시함. 규정은 창작·제작 과정 또는 최종 시각물에 AI가 통상 50% 이상 의미 있게 사용될 것을 요구함.",
         "summary": "AI가 제작 과정에 핵심적으로 사용된 영화·애니메이션·디자인을 전 세계에서 모집하는 겨울 시즌 국제 영화제.",
         "status": "진행중",
-        "source_checked_at": "2026-11-01T07:00:00+09:00"
+        "source_checked_at": "2026-11-01T07:00:00+09:00",
+        "prize_text": "비현금(트로피성 조각상, 수상자 구매 $299)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "DPIFF 2027 – Best AI Short Film",
@@ -508,7 +597,12 @@
         "evidence": "DPIFF 공식 안내와 접수 FAQ가 전 세계 참가자의 1~40분 AI 단편을 모집하며 2026-11-30 정규 마감, 12-31 최종 마감, 2027-02-10 선정 통지를 명시함. AI 도구와 기여 수준 공개를 요구함. (2026-11-23 갱신: dpiff.in/short-film/best-ai-short-film-award-2027-submit-your-ai-film-to-dpiff/ 공식 표에서 Regular Deadline 30 November 2026, Late Deadline 31 December 2026, Selected Filmmakers Notified 10 February 2027, 시상식 TBA를 확인했다. 오늘(2026-11-23) 기준 Regular Deadline까지 7일 남았다.)",
         "summary": "전 세계 AI 스토리텔러의 1~40분 AI 단편을 모집하는 DPIFF 2027 공식 부문.",
         "status": "진행중",
-        "source_checked_at": "2026-11-23T07:13:00+09:00"
+        "source_checked_at": "2026-11-23T07:13:00+09:00",
+        "prize_text": "INR 10,000 + 트로피",
+        "prize_type": "cash",
+        "prize_value": 108,
+        "prize_value_approx": true,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Migoo Video Challenge",
@@ -527,7 +621,11 @@
         "status": "진행중",
         "source_checked_at": "2026-11-28T07:22:00+09:00",
         "deadline_kst": "2027-01-01 16:59",
-        "deadline_source": "2026-12-31 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2026-12-31 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "총 $12,000+ (Master Copy 1위 $2,000·2위 $1,000·3위 $500·4~73위 각 $60 / Social $1,000·$800·$500 / Judges' Choice $1,000·$800·$500) + 포인트·구독권",
+        "prize_type": "cash_plus",
+        "prize_value": 12300,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Berlin AI Film Festival",
@@ -546,7 +644,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-04T07:31:00+09:00",
         "deadline_kst": "2027-01-01 16:59",
-        "deadline_source": "2026-12-31 23:59 PT"
+        "deadline_source": "2026-12-31 23:59 PT",
+        "prize_text": "비현금(컨설팅 $1,500 상당 + 구독 $189)",
+        "prize_type": "goods",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Global AI Music Video Awards 2027 (GAIMVA)",
@@ -563,7 +664,11 @@
         "evidence": "Festhome 주최 페이지의 마감표에 Late/Final 2027-01-01, 통지 2027-03-01, 행사 2027-04-24가 표기되어 있으며 시간대는 없다. 현재 Late 참가비는 $40이다.",
         "summary": "AI로 만든 뮤직비디오 전용 시상으로 마감은 2027-01-01이며 AI 사용 공개가 필요하다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "prize_text": "$1,000 (Best AI Music Video)",
+        "prize_type": "cash",
+        "prize_value": 1000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "OMNI TOKYO 2027 (国際AI映画祭)",
@@ -580,7 +685,12 @@
         "evidence": "공식 공지(2026.11.19 게시)가 '作品応募受付を開始しました'라고 밝히고 응모 마감 2027-01-01 16:59:59(일본시간), 응모료 무료, 국적 불문(개인·팀, 프로·아마추어)을 명시함. 생성AI를 활용한 영상 작품을 쇼트필름·애니메이션·광고 3부문으로 모집하며 접수는 FilmFreeway에서 받음. 선정작 발표는 2027년 1월 상순, 영화제는 2027-01-16 도쿄 개최. 별도 접수 시작일 표기는 없어 접수 개시 공지 게시일(2026-11-19)을 접수 시작일로 기재함.",
         "summary": "생성AI 활용 영상을 쇼트필름·애니메이션·광고 3부문으로 국적 불문 무료 모집하는 도쿄 국제 AI 영화제.",
         "status": "진행중",
-        "source_checked_at": "2026-11-27T07:25:00+09:00"
+        "source_checked_at": "2026-11-27T07:25:00+09:00",
+        "prize_text": "총 50만엔 이상 (쇼트필름·애니메이션 부문상 각 10만엔, 광고 부문상 5만엔, 특별상 각 5만엔)",
+        "prize_type": "cash",
+        "prize_value": 3104,
+        "prize_value_approx": true,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "CapCut AI 紅白合戦 2026",
@@ -597,7 +707,12 @@
         "evidence": "CapCut Japan 공식 X 게시물에 '1月3日 23:59（日本時間）' 응모 마감과 2026년 11월 20일 개최 시작이 적혀 있다. 접수 페이지 전체 URL과 지역 제한 문구는 확인하지 못했고, 상금이 공식 게시물 500만엔, 보도 510만엔으로 불일치한다.",
         "summary": "CapCut Japan이 연 일본어 AI 영상 공모전으로 2027년 1월 3일 23:59(JST)까지 접수한다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "prize_text": "총 500만엔",
+        "prize_type": "cash",
+        "prize_value": 31039,
+        "prize_value_approx": true,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Montreal AI Indie Festival",
@@ -616,7 +731,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-01-05 16:59",
-        "deadline_source": "2027-01-04 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-01-04 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Chroma Awards Season 2",
@@ -636,7 +754,12 @@
         "source_checked_at": "2026-10-23T10:58:11+09:00",
         "deadline_kst": "2027-01-08 16:45",
         "deadline_source": "2027-01-07 23:45 PT",
-        "start_source": "2026-10-19 12:00 PT"
+        "start_source": "2026-10-19 12:00 PT",
+        "prize_text": "$450,000+ (현금과 여행 특전 합산 표기, 현금만의 금액은 원문에 없음)",
+        "prize_type": "cash_plus",
+        "prize_value": 450000,
+        "prize_checked_at": "2026-12-10",
+        "prize_value_approx": true
       },
       {
         "title": "Hollywood AI Short Film Awards 2027 (HASFA)",
@@ -653,7 +776,11 @@
         "evidence": "FilmFreeway 공식 마감표에 Regular 2026-10-31, Late 2026-12-15, Final 2027-01-11이 표기되어 있으며 시각과 시간대는 적혀 있지 않다. 현재는 Late 구간으로 카테고리당 $45이다.",
         "summary": "AI를 의미 있게 사용한 22분 이하 작품을 받는 시상이며 최종 마감은 2027-01-11이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "prize_text": "총 $2,750 (부문별 $250, GP $750)",
+        "prize_type": "cash",
+        "prize_value": 2750,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Napoli AI Film Festival",
@@ -672,7 +799,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2027-01-11 16:59",
-        "deadline_source": "2027-01-10 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-01-10 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Flick AI Film Festival 2026",
@@ -691,7 +821,11 @@
         "status": "진행중",
         "source_checked_at": "2026-11-26T07:16:00+09:00",
         "deadline_kst": "2027-01-16 16:59",
-        "deadline_source": "2027-01-15 23:59 PT"
+        "deadline_source": "2027-01-15 23:59 PT",
+        "prize_text": "최우수 작품 $10,000 / 애니메이션 $5,000 / 연출 $2,500 / 스토리·비주얼·기술 혁신·LGBTQ+·관객 선택 각 $2,000 + Flick Pro 등",
+        "prize_type": "cash_plus",
+        "prize_value": 27500,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "WAIFF USA Los Angeles 2027",
@@ -708,7 +842,10 @@
         "evidence": "WAIFF USA 공식 행사·약관이 2026-05-20~2027-01-20 접수, 2027-02-15 선정 통지와 3월 로스앤젤레스 행사를 명시함. 13세 이상 국제 참가자의 AI 영화·애니메이션·광고·뮤직비디오·세로 콘텐츠를 온라인으로 접수함.",
         "summary": "AI 영화와 애니메이션·광고·뮤직비디오를 모집하는 WAIFF 미국 로스앤젤레스 에디션.",
         "status": "진행중",
-        "source_checked_at": "2026-11-04T07:00:00+09:00"
+        "source_checked_at": "2026-11-04T07:00:00+09:00",
+        "prize_text": "미정(스폰서 패키지)",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Ai Film Festival 2026",
@@ -725,7 +862,11 @@
         "evidence": "FilmFreeway 공식 접수 페이지가 Best Ai Short Film 부문을 운영하며 각 장면에 AI Generated Shots를 사용한 1~10분 오리지널 스크립트 기반 영상을 요구한다고 명시함. 일정은 2026-04-16 Opening Date, 2026-07-16 July Deadline, 2026-08-20 August Deadline, 2026-12-17 December Deadline, 2027-01-21 Final Deadline, 2027-02-18 Notification Date, 2027-03-18~19 Event Date로 확인됨. 장소는 Helensburgh, New South Wales, Australia로 표시됨.",
         "summary": "AI Generated Shots를 사용한 단편 영상을 모집하는 호주 기반 AI 영화제. 최종 마감은 2027년 1월 21일.",
         "status": "진행중",
-        "source_checked_at": "2026-06-28T07:00:00+09:00"
+        "source_checked_at": "2026-06-28T07:00:00+09:00",
+        "prize_text": "$300 + PromptFrenzy 3개월($117) + 참가비 환급",
+        "prize_type": "cash_plus",
+        "prize_value": 300,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "CNAIFF New-Vision AI Film Week (Call for AI Films)",
@@ -744,7 +885,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-22T07:26:00+09:00",
         "deadline_kst": "2027-01-26 00:59",
-        "deadline_source": "2027-01-25 UTC+8 (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-01-25 UTC+8 (시각 미기재, 23:59 가정)",
+        "prize_text": "현금 상금 표기 없음, laurel 제공, 학생 부문 지원금은 금액 미기재",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Indywood International AI Cinefest 2027",
@@ -761,7 +905,10 @@
         "evidence": "공식 페이지 KEY DATES에 접수 시작 2026-07-01, 마감 2027-02-01, 최종 행사 2027-04-22가 명시되어 있으며 시간대는 없다. 참가비와 권리 조건은 공식 페이지에서 확인하지 못했다.",
         "summary": "AI 영화 25개 부문을 받는 전 세계 대상 공모로 마감은 2027-02-01이며 참가비와 상금 금액은 미확인이다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "prize_text": "현금 상금(최우수 2작, 금액 미기재)",
+        "prize_type": "cash",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "AI CINEMA - Film Festival (Montréal)",
@@ -780,7 +927,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-02-06 16:59",
-        "deadline_source": "2027-02-05 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-02-05 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "WAIFF Cannes 2027",
@@ -797,7 +947,10 @@
         "evidence": "WAIFF 공식 Cannes 2027 공고가 2026-09-15~2027-02-15 23:59 접수와 2027-04-06~07 칸 행사를 명시함. AI·하이브리드 영화, 시리즈, 광고, 뮤직비디오와 CapCut 전용 부문을 모집하며 미국·영국·일본·한국 등 일부 국가는 현지 에디션으로 참가해야 함.",
         "summary": "AI·하이브리드 영화와 광고·뮤직비디오·CapCut 작품을 모집하는 WAIFF 칸 그랜드 피날레.",
         "status": "진행중",
-        "source_checked_at": "2026-11-08T07:00:00+09:00"
+        "source_checked_at": "2026-11-08T07:00:00+09:00",
+        "prize_text": "비현금(부문 어워드, 금액 추후 공지)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Bali International AI Film Festival",
@@ -816,7 +969,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2027-02-16 16:59",
-        "deadline_source": "2027-02-15 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-02-15 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(laurel + 상영)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Milan AI Festival",
@@ -835,7 +991,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-04T07:31:00+09:00",
         "deadline_kst": "2027-02-16 16:59",
-        "deadline_source": "2027-02-15 23:59 PT"
+        "deadline_source": "2027-02-15 23:59 PT",
+        "prize_text": "비현금(트로피 + 상영)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AI London Film Festival 2027",
@@ -854,7 +1013,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-02-25 16:59",
-        "deadline_source": "2027-02-24 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-02-24 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "WAIFF London 2027",
@@ -871,7 +1033,10 @@
         "evidence": "공식 FilmFreeway 현행 접수 캘린더와 WAIFF London 공식 홈페이지가 영국 기반 13세 이상 창작자를 대상으로 AI 단편·장편·광고·뮤직비디오·다큐멘터리·세로형 작품을 모집하며 2026-07-15 개시, 2027-02-26 최종 마감, 02-27 통지, 03-01 런던 행사를 명시함. 접수 페이지 설명에 남은 2026-11 일정은 현행 캘린더와 충돌해 사용하지 않음.",
         "summary": "영국 기반 창작자의 AI 영화·광고·뮤직비디오를 모집하는 2027 World AI Film Festival 런던 에디션.",
         "status": "진행중",
-        "source_checked_at": "2026-11-08T07:00:00+09:00"
+        "source_checked_at": "2026-11-08T07:00:00+09:00",
+        "prize_text": "비현금(수상 5작 WAIFF Cannes 진출)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "3rd reEarth International Art Prize 2026 – AI Generative Art",
@@ -888,7 +1053,11 @@
         "evidence": "reEarth Studio 공식 공모 페이지·가이드·FAQ가 전 세계 4~25세 개인·학교 참가자를 대상으로 AI Generative Art 부문을 운영하며 2026-11-30 23:59 NZST 마감과 12월 결과 발표를 명시함. 2026-09-09 갱신된 공식 가이드에서 접수 절차와 전 세계 참가 자격을 확인함. (2026-12-03 갱신: https://reearth.studio/artprize/ 공식 페이지에 'DEADLINE EXTENDED – 26 February 2027'(Extended Deadline – 26 FEB. 2027) 표기, Shortlist 2027년 3월·Exhibition & Winners 2027년 4~8월(Aside 확인, 페이지 원문 재확인))",
         "summary": "자연과 지속가능성을 주제로 AI 생성 이미지를 모집하는 전 세계 4~25세 대상 국제 아트 프라이즈.",
         "status": "진행중",
-        "source_checked_at": "2026-12-03T07:15:00+09:00"
+        "source_checked_at": "2026-12-03T07:15:00+09:00",
+        "prize_text": "총 $50,000 상당 (현금 1위 $1,000×4, 2위 $750×4, 3위 $500×4 + 전시)",
+        "prize_type": "cash_plus",
+        "prize_value": 9000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "A' Generative, Algorithmic, Parametric and AI-Assisted Design Award 2027",
@@ -905,7 +1074,10 @@
         "evidence": "A' Design Award 공식 카테고리 페이지가 Generative, Algorithmic, Parametric and AI-Assisted Design Award의 2026-2027 접수를 열었다고 안내하며, Design Submission/Nomination 기간을 2026-04-21~2027-02-28, 공개 결과 발표를 2027-04-15로 명시함. AI-assisted design 전문가와 생성형 디자인 창작자를 전 세계 대상으로 모집함.",
         "summary": "생성형·알고리즘·파라메트릭·AI 보조 디자인 작품을 모집하는 국제 디자인 어워드.",
         "status": "진행중",
-        "source_checked_at": "2026-06-23T07:00:00+09:00"
+        "source_checked_at": "2026-06-23T07:00:00+09:00",
+        "prize_text": "비현금(A' Design Prize 각종 혜택)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "HKUST AI Film Festival 2027",
@@ -922,7 +1094,10 @@
         "evidence": "공식 홈페이지에 'Opening Date November 2, 2026'과 'Submission Deadline February 28, 2027'이 적혀 있다(시간대 미기재). 메인 경쟁은 3분 초과 AI 생성 영화이며 AI 도구와 워크플로 설명 PDF가 필요하고 참가비는 무료다.",
         "summary": "AI 생성 영화를 받는 HKUST 주최 AI 영화제로 2027년 2월 28일 마감이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-02T07:23:00+09:00"
+        "source_checked_at": "2026-12-02T07:23:00+09:00",
+        "prize_text": "원문에 상금 표기 없음",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Hong Kong AI International Film Festival 2027",
@@ -939,7 +1114,10 @@
         "evidence": "HKAIIFF 공식 2027 출품 가이드가 2026-10-01~2027-03-01 23:59 HKT 접수, 전 세계 개인·팀·스튜디오·기관 참가 가능과 AI가 영상·서사·생성 규칙에 실질적인 창작 역할을 하는 완성 AI-native 작품 요건을 명시함.",
         "summary": "AI-native 영화와 인터랙티브·생성형 시네마 작품을 전 세계에서 모집하는 홍콩 국제 영화제.",
         "status": "진행중",
-        "source_checked_at": "2026-11-04T07:00:00+09:00"
+        "source_checked_at": "2026-11-04T07:00:00+09:00",
+        "prize_text": "비현금(Unicorn Awards 7종)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Ai Toronto Shorts Fest",
@@ -958,7 +1136,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-03-02 16:59",
-        "deadline_source": "2027-03-01 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-03-01 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Filmboard Film & AI Awards",
@@ -977,7 +1158,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-03-05 16:59",
-        "deadline_source": "2027-03-04 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-03-04 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(아너)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "ADC 106th Annual Awards – AI Filmmaking: CapCut AI",
@@ -994,7 +1178,11 @@
         "evidence": "The One Club 공식 카테고리·자격 페이지가 2026-10-13 접수 시작, 2027-03-05 최종 마감, 국제 출품 가능과 CapCut Video Studio를 주 제작 플랫폼으로 사용해 작품의 60% 이상을 만들고 AI 생성·편집 기능을 의미 있게 활용하는 영화 제출 요건을 명시함.",
         "summary": "CapCut AI Video Studio를 중심으로 1인 제작 방식의 홀리데이 영화를 완성하는 ADC 106th Annual Awards 공식 AI 영화 부문.",
         "status": "진행중",
-        "source_checked_at": "2026-10-29T07:00:00+09:00"
+        "source_checked_at": "2026-10-29T07:00:00+09:00",
+        "prize_text": "Gold $8,000 / Silver $4,000×3 / Bronze $2,000×6 / Social Impact $2,000 / 소셜 성과 추가 $2,000",
+        "prize_type": "cash",
+        "prize_value": 36000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "1st annual Twin Rivers AI Film Fest",
@@ -1013,7 +1201,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-04T07:31:00+09:00",
         "deadline_kst": "2027-03-09 16:59",
-        "deadline_source": "2027-03-08 23:59 PT"
+        "deadline_source": "2027-03-08 23:59 PT",
+        "prize_text": "참가비 순수익의 20%",
+        "prize_type": "cash",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Rome AI Festival (RAIF)",
@@ -1032,7 +1223,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-04T07:31:00+09:00",
         "deadline_kst": "2027-03-17 15:59",
-        "deadline_source": "2027-03-16 23:59 PT"
+        "deadline_source": "2027-03-16 23:59 PT",
+        "prize_text": "미기재",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Young Ones 2027 – CapCut: Creative Use of AI",
@@ -1049,7 +1243,10 @@
         "evidence": "Young Ones 공식 CapCut 브리프와 규정이 2026-09-22~2027-03-19 제작·접수 기간, 2027-05-17 수상 발표, 국제 학생·최근 졸업생 참가 가능, 생성형 AI 산출물의 의미 있는 변형과 사용 도구 공개를 요구하는 Creative Use of AI 부문을 명시함.",
         "summary": "CapCut 브리프에 맞춰 인간의 창의성과 AI 활용을 결합한 국제 학생·최근 졸업생 대상 크리에이티브 공모 부문.",
         "status": "진행중",
-        "source_checked_at": "2026-10-29T07:00:00+09:00"
+        "source_checked_at": "2026-10-29T07:00:00+09:00",
+        "prize_text": "비현금(Gold Pencil 등)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Czech International AI Film Festival (CIAIFF)",
@@ -1068,7 +1265,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2027-03-22 15:59",
-        "deadline_source": "2027-03-21 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-03-21 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AI TALENTS NEW YORK",
@@ -1087,7 +1287,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-04-05 15:59",
-        "deadline_source": "2027-04-04 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-04-04 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Runway AI Festival 2027 (AIF) Film Track",
@@ -1106,7 +1309,11 @@
         "status": "진행중",
         "source_checked_at": "2026-11-21T07:24:00+09:00",
         "deadline_kst": "2027-04-06 00:59",
-        "deadline_source": "2027-04-05 11:59 ET"
+        "deadline_source": "2027-04-05 11:59 ET",
+        "prize_text": "총 ARV $127,000 (현금 $100,000 + 크레딧, 10명)",
+        "prize_type": "cash_plus",
+        "prize_value": 100000,
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "Red Rocks AI Film Festival",
@@ -1125,7 +1332,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-04-11 15:59",
-        "deadline_source": "2027-04-10 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-04-10 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(인증서)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Dasein AI Film Festival",
@@ -1144,7 +1354,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-04-19 15:59",
-        "deadline_source": "2027-04-18 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-04-18 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "UK Film AI Awards 2027",
@@ -1161,7 +1374,10 @@
         "evidence": "UK Film AI 공식 페이지가 국제 참가자를 대상으로 2026-09-01 접수 시작, 2026-11-30 조기 마감, 2027-04-21 최종 마감, 04-30 선정 통지와 05-23 시상 상영을 명시함. AI가 의미 있는 창작 역할을 한 완전 AI 또는 하이브리드 영화를 모집함. 런타임 안내가 페이지 내에서 상충해 세부 길이는 제출 전 공식 규정 재확인이 필요함.",
         "summary": "AI가 의미 있는 창작 역할을 한 완전 AI·하이브리드 영화를 국제적으로 모집하는 영국 영화 시상식.",
         "status": "진행중",
-        "source_checked_at": "2026-11-06T07:00:00+09:00"
+        "source_checked_at": "2026-11-06T07:00:00+09:00",
+        "prize_text": "미기재(트로피/어워드 중심)",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "AIMF - AI Media Festival",
@@ -1180,7 +1396,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-05-01 15:59",
-        "deadline_source": "2027-04-30 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-04-30 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(커스텀 트로피 + 갈라)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Meta Morph AI Film Award",
@@ -1199,7 +1418,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-05-16 15:59",
-        "deadline_source": "2027-05-15 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-05-15 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(트로피 + TapNow 크레딧)",
+        "prize_type": "credit",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Broadway Indie & AI Shorts",
@@ -1216,7 +1438,10 @@
         "evidence": "공식 사이트 SEASON 2 DEADLINES에 'Submissions open now'와 EARLY BIRD Friday, September 25, 2026, DEADLINE 4 Wednesday, December 16, 2026, DEADLINE 5 Tuesday, January 12, 2027, FINAL DEADLINE Saturday, May 29, 2027, NOTIFICATION Friday, June 4, 2027이 적혀 있다. 시각과 시간대는 미기재. 시작일 2026-09-18은 FilmFreeway Dates & Deadlines의 Opening Date 표기이며, 공식 사이트는 'AI-assisted and fully AI-generated films are welcome'을 명시한다.",
         "summary": "뉴욕 Queens NexDoor에서 열리는 단편 영화제로, AI 생성 영상도 접수하며 최종 마감은 2027-05-29이다.",
         "status": "진행중",
-        "source_checked_at": "2026-12-05T07:23:00+09:00"
+        "source_checked_at": "2026-12-05T07:23:00+09:00",
+        "prize_text": "비현금(laurel + 상영, 관객상)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "London AI Independent",
@@ -1235,7 +1460,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-06-03 15:59",
-        "deadline_source": "2027-06-02 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-06-02 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AI Indie Valley LA",
@@ -1254,7 +1482,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-06-22 15:59",
-        "deadline_source": "2027-06-21 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-06-21 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Toronto AI Awards",
@@ -1273,7 +1504,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-03T07:15:00+09:00",
         "deadline_kst": "2027-06-23 15:59",
-        "deadline_source": "2027-06-22 23:59 PT"
+        "deadline_source": "2027-06-22 23:59 PT",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "AI Independent Montreal Festival",
@@ -1292,7 +1526,10 @@
         "status": "진행중",
         "source_checked_at": "2026-11-25T07:25:00+09:00",
         "deadline_kst": "2027-07-03 15:59",
-        "deadline_source": "2027-07-02 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-07-02 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Warsaw Glitch Awards 2027",
@@ -1309,7 +1546,10 @@
         "evidence": "공식 제출 페이지(warsawglitch.com/submissions) 일정표에 2026-09-01 제출 시작, 최종 마감 2027-08-01(얼리버드 2027-01-01, 레귤러 2027-05-31)이 표기됨. 접수는 FilmFreeway로 하며 마감 시각·시간대는 공식 페이지에 미기재. 공식 FAQ는 완전 생성 AI 작품도 접수 대상이라고 밝힘.",
         "summary": "완전 생성 AI, AI 보조, 혼합 작품을 모두 받는 바르샤바 영상 페스티벌의 단편 부문(Short 5분 이하)으로, 최종 마감은 2027-08-01이다. 얼리버드는 2027-01-01, 레귤러는 2027-05-31까지다.",
         "status": "진행중",
-        "source_checked_at": "2026-11-24T07:24:00+09:00"
+        "source_checked_at": "2026-11-24T07:24:00+09:00",
+        "prize_text": "원문에 상금 금액 표기 없음 (상금 세부는 추후 공식 채널 공지)",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "AI Indie Shorts Vancouver",
@@ -1328,7 +1568,10 @@
         "status": "진행중",
         "source_checked_at": "2026-12-05T07:23:00+09:00",
         "deadline_kst": "2027-08-08 15:59",
-        "deadline_source": "2027-08-07 PT (시각 미기재, 23:59 가정)"
+        "deadline_source": "2027-08-07 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "비현금(부문 어워드)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       }
     ],
     "awaiting_results": [
@@ -1349,7 +1592,10 @@
         "status": "발표 대기",
         "source_checked_at": "2026-12-05T07:23:00+09:00",
         "deadline_kst": "2026-12-09 05:59",
-        "deadline_source": "2026-12-08 23:59 GMT+3"
+        "deadline_source": "2026-12-08 23:59 GMT+3",
+        "prize_text": "최대 $1,000 (크레딧)",
+        "prize_type": "credit",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Higgsfield RUN:TIME Contest (48-hour hackathon)",
@@ -1368,7 +1614,11 @@
         "status": "발표 대기",
         "source_checked_at": "2026-12-08T07:22:00+09:00",
         "deadline_kst": "2026-12-09 20:59",
-        "deadline_source": "2026-12-09 11:59 UTC"
+        "deadline_source": "2026-12-09 11:59 UTC",
+        "prize_text": "$500,000 (1위 5명 각 $50,000, 50명 각 $5,000)",
+        "prize_type": "cash",
+        "prize_value": 500000,
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Graphis AI Creative Awards 2026",
@@ -1385,7 +1635,10 @@
         "evidence": "2026-10-28 Aside 원문 재확인: Graphis 공식 AI Creative Awards 페이지와 공식 공지가 전 세계 전문 크리에이터 대상 AI 이미지·영상·디자인 공모전의 Final Deadline을 2026-10-27로 명시함. 공개 수상 결과는 아직 확인되지 않음. (2026-11-21 갱신: https://graphis.com/competition/ai-awards/info 에 EXTENDED DEADLINE: December 8, 2026이 표기되어 있다. 같은 페이지의 Final Deadline October 27 표기는 갱신되지 않은 상태다.)",
         "summary": "전 세계 전문 크리에이터와 에이전시의 AI 기반 시각 스토리텔링·디자인·이미지·영상 공모전으로, 접수가 종료되어 결과 발표를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-11-21T07:24:00+09:00"
+        "source_checked_at": "2026-11-21T07:24:00+09:00",
+        "prize_text": "비현금(어워드/수상 인증)",
+        "prize_type": "none",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Higgsfield WCC#7: Before They Meet",
@@ -1402,7 +1655,10 @@
         "evidence": "Higgsfield 공식 챌린지 페이지 타임라인에 '제출 접수 중 12월 2일 – 12월 8일', '심사 12월 8일 – 12월 9일', '수상작 12월 9일'이 표기되어 있다(마감 시각 미기재). 공식 위클리 챌린지 규칙 6.3은 '챌린지 페이지의 타임라인이 공식 일정'이라고 명시한다. 목록 카드의 'Open until Dec 09'와 안내문의 'before Sunday 23:59 UTC' 문구는 타임라인과 다르다.",
         "summary": "Higgsfield 주간 챌린지 WCC#7로, Cinema Studio에서 정확히 120초 애니메이션 필름을 만드는 과제이며 상금은 총 100,000 크레딧이다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-12-04T07:31:00+09:00"
+        "source_checked_at": "2026-12-04T07:31:00+09:00",
+        "prize_text": "크레딧 100,000",
+        "prize_type": "credit",
+        "prize_checked_at": "2026-12-08"
       },
       {
         "title": "Zopia x Vidu 2nd Creation Challenge (Vidu Cinematic)",
