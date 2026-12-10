@@ -88,37 +88,43 @@ function dday(end, today) {
   if (days === 0) return '오늘 마감';
   return `D-${days}`;
 }
-const PRIZE_NO_CASH = new Set(['none', 'credit', 'goods']);
-function prizeNumber(item) {
-  const value = item.prize_value;
-  if (value === null || value === undefined || value === '') return null;
-  const number = Number(value);
-  return Number.isFinite(number) && number > 0 ? number : null;
+// 상금 필터·정렬·표기. 서버 렌더와 브라우저 스크립트가 같은 함수를 쓴다(toString으로 페이지에 넣음).
+// P.edges: 금액대 경계(오름차순). 첫 구간은 '이하', 나머지는 [아래 경계, 위 경계).
+// P.krw: 통화별 1단위의 원화 값(해외 카드의 '한화 약' 표기용).
+function prizeTools(P) {
+  const tiers = P.labels.map((label, index) => ({ key: `t${index}`, label }));
+  const keys = ['all', ...tiers.map(tier => tier.key).reverse(), 'nocash', 'unknown'];
+  const names = { all: '상금 전체', ...Object.fromEntries(tiers.map(tier => [tier.key, tier.label])), nocash: '현금 상금 없음', unknown: '금액 미확인' };
+  const symbols = { USD: '$', GBP: '£', EUR: '€', JPY: '¥', INR: '₹', CNY: 'CN¥', CAD: 'CA$', AUD: 'A$' };
+  function number(item) { const value = item.prize_value; if (value === null || value === undefined || value === '') return null; const n = Number(value); return Number.isFinite(n) && n > 0 ? n : null; }
+  function bucket(item) { if (['none', 'credit', 'goods'].includes(item.prize_type)) return 'nocash'; const value = number(item); if (value === null) return 'unknown'; if (value <= P.edges[0]) return 't0'; for (let i = 1; i < P.edges.length; i++) if (value < P.edges[i]) return `t${i}`; return `t${P.edges.length}`; }
+  function won(value) { const v = Math.round(value); if (v >= 100000000) { const eok = Math.floor(v / 100000000); const man = Math.round((v % 100000000) / 1000000) * 100; return man >= 10000 ? `${eok + 1}억원` : `${eok}억${man ? ` ${man.toLocaleString('ko-KR')}만` : ''}원`; } if (v >= 10000) return `${Math.round(v / 10000).toLocaleString('ko-KR')}만원`; return `${v.toLocaleString('ko-KR')}원`; }
+  function money(amount, currency) { const n = Number(amount); const symbol = symbols[currency]; return symbol ? `${symbol}${n.toLocaleString('en-US')}` : `${n.toLocaleString('en-US')} ${currency}`; }
+  function label(item) {
+    const b = bucket(item);
+    if (b === 'nocash') return item.prize_type === 'credit' ? '크레딧·포인트만' : item.prize_type === 'goods' ? '현물·혜택만' : '현금 상금 없음';
+    if (b === 'unknown') return item.prize_type ? '금액 미확인' : '상금 미확인';
+    const extra = item.prize_type === 'cash_plus' ? ' + 부상' : '';
+    if (P.currency === 'KRW') return `총 ${won(number(item))}${extra}`;
+    const currency = String(item.prize_currency || '').toUpperCase();
+    const amount = Number(item.prize_amount);
+    if (currency && Number.isFinite(amount) && amount > 0) {
+      const rate = P.krw && P.krw[currency];
+      const head = `총 ${item.prize_value_approx && currency === 'USD' ? '약 ' : ''}${money(amount, currency)}`;
+      return `${head}${rate ? ` (한화 약 ${won(amount * rate)})` : ''}${extra}`;
+    }
+    return `총 약 $${Math.round(number(item)).toLocaleString('en-US')}${P.krw && P.krw.USD ? ` (한화 약 ${won(number(item) * P.krw.USD)})` : ''}${extra}`;
+  }
+  return { keys, names, number, bucket, label };
 }
-function prizeBucket(item, prize) {
-  if (PRIZE_NO_CASH.has(item.prize_type)) return 'nocash';
-  const value = prizeNumber(item);
-  if (value === null) return 'unknown';
-  return value <= prize.low ? 'low' : value < prize.high ? 'mid' : 'high';
+function prizeMarkup(item, tools) {
+  return `<p class="prize"><b>상금</b> ${escapeHtml(tools.label(item))}${item.prize_text ? `<span>${escapeHtml(item.prize_text)}</span>` : ''}</p>`;
 }
-function prizeAmount(value, prize) {
-  if (prize.currency === 'KRW') return value >= 10000 && value % 10000 === 0 ? `${(value / 10000).toLocaleString('ko-KR')}만원` : `${value.toLocaleString('ko-KR')}원`;
-  return `$${Math.round(value).toLocaleString('en-US')}`;
-}
-function prizeLabel(item, prize) {
-  const bucket = prizeBucket(item, prize);
-  if (bucket === 'nocash') return item.prize_type === 'credit' ? '크레딧·포인트만' : item.prize_type === 'goods' ? '현물·혜택만' : '현금 상금 없음';
-  if (bucket === 'unknown') return item.prize_type ? '금액 미확인' : '상금 미확인';
-  return `총 ${item.prize_value_approx ? '약 ' : ''}${prizeAmount(prizeNumber(item), prize)}${item.prize_type === 'cash_plus' ? ' + 부상' : ''}`;
-}
-function prizeMarkup(item, prize) {
-  return `<p class="prize"><b>상금</b> ${escapeHtml(prizeLabel(item, prize))}${item.prize_text ? `<span>${escapeHtml(item.prize_text)}</span>` : ''}</p>`;
-}
-function cardMarkup(item, status, today, regionLabel, prize) {
+function cardMarkup(item, status, today, regionLabel, tools) {
   const tag = status === 'published' ? '발표 완료' : status === 'closed' ? '발표 예정' : dday(item.submission_end, today);
   const date = status === 'published' ? item.results_published_at : item.submission_end;
   const country = regionLabel === '해외' && item.country ? `<span>${escapeHtml(item.country)}</span>` : '';
-  return `<article class="entry" id="${escapeHtml(item._id)}" data-category="${escapeHtml(item.category)}"><div class="row"><div><div class="meta"><span class="kind">${escapeHtml(item.category || '분야 미정')}</span>${escapeHtml(item.organizer || '주최 미정')}</div><h3>${escapeHtml(item.title || '제목 미정')}</h3>${item.summary ? `<p class="desc">${escapeHtml(item.summary)}</p>` : ''}${prizeMarkup(item, prize)}</div><div class="deadline"><strong class="${status === 'open' && validDate(date) && (dateValue(date)-dateValue(today))/86400000 <= 3 ? 'urgent' : ''}">${escapeHtml(tag)}</strong><time datetime="${validDate(date) ? escapeHtml(date) : ''}">${escapeHtml(date || '미정')}</time>${status === 'open' && item.deadline_kst ? `<small class="deadline-kst">${escapeHtml(String(item.deadline_kst).slice(11))} 마감 (한국시간)</small>` : ''}</div></div><div class="bottom">${country}<span>${linkMarkup(item)}</span></div>${guidelineMarkup(item)}</article>`;
+  return `<article class="entry" id="${escapeHtml(item._id)}" data-category="${escapeHtml(item.category)}"><div class="row"><div><div class="meta"><span class="kind">${escapeHtml(item.category || '분야 미정')}</span>${escapeHtml(item.organizer || '주최 미정')}</div><h3>${escapeHtml(item.title || '제목 미정')}</h3>${item.summary ? `<p class="desc">${escapeHtml(item.summary)}</p>` : ''}${prizeMarkup(item, tools)}</div><div class="deadline"><strong class="${status === 'open' && validDate(date) && (dateValue(date)-dateValue(today))/86400000 <= 3 ? 'urgent' : ''}">${escapeHtml(tag)}</strong><time datetime="${validDate(date) ? escapeHtml(date) : ''}">${escapeHtml(date || '미정')}</time>${status === 'open' && item.deadline_kst ? `<small class="deadline-kst">${escapeHtml(String(item.deadline_kst).slice(11))} 마감 (한국시간)</small>` : ''}</div></div><div class="bottom">${country}<span>${linkMarkup(item)}</span></div>${guidelineMarkup(item)}</article>`;
 }
 
 const styles = `
@@ -130,9 +136,9 @@ function clientApp(options) {
   const initialData = JSON.parse(initialNode.textContent);
   const GUIDES = options.guidelines;
   const whitelist = new Set(options.musicVideoWhitelist);
-  const PRIZE = options.prize;
-  const PRIZE_KEYS = ['all', 'high', 'mid', 'low', 'nocash', 'unknown'];
-  const PRIZE_NAMES = { ...PRIZE.labels, nocash: '현금 상금 없음', unknown: '금액 미확인' };
+  const PT = prizeTools(options.prize);
+  const PRIZE_KEYS = PT.keys;
+  const PRIZE_NAMES = PT.names;
   const state = { data: initialData, status: 'open', cat: 'all', days: 0, prize: 'all', query: '', sort: 'deadline' };
   const $ = id => document.getElementById(id);
   const nodes = { query: $('query'), list: $('list'), count: $('count'), explanation: $('status-explanation'), warning: $('fetch-warning'), sort: $('sort'), toggle: $('mobile-filter-toggle'), extra: $('filter-extra') };
@@ -151,11 +157,9 @@ function clientApp(options) {
   function link(item) { const url = safe(item.url); return url ? `<a class="source" href="${url}" target="_blank" rel="noopener noreferrer">${isOfficial(item) ? '공식 원문' : '참고 원문'} ↗</a>` : '<span class="source missing">원문 미확인</span>'; }
   function guide(item) { const g = GUIDES[item.title]; if (!g) return `<details class="guide-detail"><summary>공모요강 보기 <span class="guide-label">확인 전</span></summary><div class="guide-unknown"><strong>${esc(options.guidelineBlockers?.[item.title] || '상세 공모요강은 아직 구조화하지 않았습니다.')}</strong><p>접수 기간: ${esc(item.submission_start || '미정')} ~ ${esc(item.submission_end || '미정')}</p><p>참가 자격, 작품 규격, 시상, 권리 조건은 원문에서 확인하세요.</p>${link(item)}</div></details>`; const facts = g.facts.map(([a, b]) => `<div><small>${esc(a)}</small><strong>${esc(b)}</strong></div>`).join(''); const sections = g.sections.map(([heading, rows]) => `<section class="guide-section"><h4>${esc(heading)}</h4><dl>${rows.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl></section>`).join(''); const sources = g.sources.map(([a, b]) => `<a href="${safe(b)}" target="_blank" rel="noopener noreferrer">${esc(a)} ↗</a>`).join(''); const action = String(g.action[1] || ''); return `<details class="guide-detail"><summary>공모요강 보기 <span class="guide-label">${g.verification === 'partial' ? '부분 확인' : '요강 정리'}</span></summary><div class="guide-content"><div class="guide-header"><h3>공모요강</h3><span>공식 출처 확인 ${esc(g.checked)}</span></div>${g.alert ? `<div class="guide-alert"><b>출품 전 확인</b><br>${esc(g.alert)}</div>` : ''}<div class="guide-facts">${facts}</div><div class="guide-grid">${sections}</div><div class="guide-sources"><b>근거 자료</b><br>${sources}<p>공식 자료를 구조화한 요약입니다. 출품 직전 변경 여부를 확인하세요.</p></div><div class="guide-actions"><a href="${esc(action)}"${action.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : ''}>${esc(g.action[0])} ↗</a><button type="button" data-close-guide>요강 접기</button></div></div></details>`; }
   function day(end) { return validDate(end) ? Math.round((dateValue(end) - dateValue(today())) / 86400000) : null; }
-  function prizeNumber(item) { const value = item.prize_value; if (value === null || value === undefined || value === '') return null; const number = Number(value); return Number.isFinite(number) && number > 0 ? number : null; }
-  function prizeBucket(item) { if (['none', 'credit', 'goods'].includes(item.prize_type)) return 'nocash'; const value = prizeNumber(item); if (value === null) return 'unknown'; return value <= PRIZE.low ? 'low' : value < PRIZE.high ? 'mid' : 'high'; }
-  function prizeAmount(value) { if (PRIZE.currency === 'KRW') return value >= 10000 && value % 10000 === 0 ? `${(value / 10000).toLocaleString('ko-KR')}만원` : `${value.toLocaleString('ko-KR')}원`; return `$${Math.round(value).toLocaleString('en-US')}`; }
-  function prizeLabel(item) { const b = prizeBucket(item); if (b === 'nocash') return item.prize_type === 'credit' ? '크레딧·포인트만' : item.prize_type === 'goods' ? '현물·혜택만' : '현금 상금 없음'; if (b === 'unknown') return item.prize_type ? '금액 미확인' : '상금 미확인'; return `총 ${item.prize_value_approx ? '약 ' : ''}${prizeAmount(prizeNumber(item))}${item.prize_type === 'cash_plus' ? ' + 부상' : ''}`; }
-  function prize(item) { return `<p class="prize"><b>상금</b> ${esc(prizeLabel(item))}${item.prize_text ? `<span>${esc(item.prize_text)}</span>` : ''}</p>`; }
+  const prizeNumber = PT.number;
+  const prizeBucket = PT.bucket;
+  function prize(item) { return `<p class="prize"><b>상금</b> ${esc(PT.label(item))}${item.prize_text ? `<span>${esc(item.prize_text)}</span>` : ''}</p>`; }
   function card(item) { const d = day(item.submission_end); const tag = state.status === 'published' ? '발표 완료' : state.status === 'closed' ? '발표 예정' : d === 0 ? '오늘 마감' : d === null ? '마감 확인' : `D-${d}`; const date = state.status === 'published' ? item.results_published_at : item.submission_end; return `<article class="entry" id="${esc(item._id)}" data-category="${esc(item.category)}"><div class="row"><div><div class="meta"><span class="kind">${esc(item.category || '분야 미정')}</span>${esc(item.organizer || '주최 미정')}</div><h3>${esc(item.title || '제목 미정')}</h3>${item.summary ? `<p class="desc">${esc(item.summary)}</p>` : ''}${prize(item)}</div><div class="deadline"><strong class="${state.status === 'open' && d !== null && d <= 3 ? 'urgent' : ''}">${esc(tag)}</strong><time datetime="${validDate(date) ? esc(date) : ''}">${esc(date || '미정')}</time>${state.status === 'open' && item.deadline_kst ? `<small class="deadline-kst">${esc(String(item.deadline_kst).slice(11))} 마감 (한국시간)</small>` : ''}</div></div><div class="bottom"><span>${options.regionLabel === '해외' ? esc(item.country || '') : ''}</span><span>${link(item)}</span></div>${guide(item)}</article>`; }
   function explanations(status) { return status === 'published' ? '실제 결과 발표가 확인된 공고만 표시합니다. 발표 확인일로부터 7일이 지나면 목록에서 자동 제외됩니다.' : status === 'closed' ? '접수가 끝나고 결과 발표를 기다리는 공고입니다. 예정일이 지나도 실제 발표 확인 전까지 이곳에 남습니다.' : '현재 접수 가능한 공고입니다. 접수 시작 전 공고는 표시하지 않습니다.'; }
   function categoryMatch(item, category) { if (category === 'all') return true; return String(item.category || '').includes(category); }
@@ -185,9 +189,9 @@ function pageHtml(page, data) {
   if (!validDate(renderDate)) throw new Error('Invalid BOARD_DATE');
   const grouped = recordsByBucket(data, renderDate);
   const open = grouped.open;
-  const list = open.map(item => cardMarkup(item, 'open', renderDate, page.regionLabel, page.prize)).join('');
-  const prizeNames = { all: '상금 전체', ...page.prize.labels, nocash: '현금 상금 없음', unknown: '금액 미확인' };
-  const prizeButtons = ['all', 'high', 'mid', 'low', 'nocash', 'unknown'].map(key => `<button type="button" data-prize="${key}"${key === 'all' ? ' class="active" aria-pressed="true"' : ' aria-pressed="false"'}>${escapeHtml(prizeNames[key])} <small>${key === 'all' ? open.length : open.filter(item => prizeBucket(item, page.prize) === key).length}</small></button>`).join('');
+  const tools = prizeTools(page.prize);
+  const list = open.map(item => cardMarkup(item, 'open', renderDate, page.regionLabel, tools)).join('');
+  const prizeButtons = tools.keys.map(key => `<button type="button" data-prize="${key}"${key === 'all' ? ' class="active" aria-pressed="true"' : ' aria-pressed="false"'}>${escapeHtml(tools.names[key])} <small>${key === 'all' ? open.length : open.filter(item => tools.bucket(item) === key).length}</small></button>`).join('');
   const counts = { open: grouped.open.length, closed: grouped.closed.length, published: grouped.published.length };
   const categoryCounts = Object.fromEntries(['이미지', '영상', '디자인', '음악'].map(category => [category, open.filter(item => String(item.category || '').includes(category)).length]));
   const alternate = page.regionLabel === '국내' ? config.pages.overseas : config.pages.domestic;
@@ -233,7 +237,8 @@ function pageHtml(page, data) {
 <footer class="footer"><div class="wrap"><p><b>AI 공모전 보드</b> · 공개 공고를 읽기 쉽게 정리합니다.</p><p><a href="${alternate.canonical}">${alternate.regionLabel} 공모전 보기</a> · <a href="mailto:${escapeHtml(config.site.author.email)}">${escapeHtml(config.site.author.email)}</a></p></div></footer>
 <button id="back-to-top" type="button" aria-label="맨 위로 이동" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script type="application/json" id="initial-data">${initialJson}</script>
-<script>(${clientApp.toString()})(${appOptions});</script>
+<script>${prizeTools.toString()}
+(${clientApp.toString()})(${appOptions});</script>
 </body>
 </html>\n`;
 }

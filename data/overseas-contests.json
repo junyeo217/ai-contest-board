@@ -58,6 +58,8 @@
         "prize_text": "$5,000 + 코인 (1위 $4,000 + 620,000 코인)",
         "prize_type": "cash_plus",
         "prize_value": 5000,
+        "prize_amount": 5000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -81,6 +83,8 @@
         "prize_text": "1위 $250+30,000크레딧 / 2위 $150+20,000×2명 / 3위 $100+15,000×3명",
         "prize_type": "cash_plus",
         "prize_value": 850,
+        "prize_amount": 850,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -104,6 +108,8 @@
         "prize_text": "1위 $250+30,000크레딧 / 2위 $150+20,000×2명 / 3위 $100+15,000×3명",
         "prize_type": "cash_plus",
         "prize_value": 850,
+        "prize_amount": 850,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -128,6 +134,8 @@
         "prize_text": "$500,000 (93명, 1위 $25,000~$5,000)",
         "prize_type": "cash",
         "prize_value": 500000,
+        "prize_amount": 500000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -193,6 +201,8 @@
         "prize_text": "$6,000 (3,000/2,000/1,000)",
         "prize_type": "cash",
         "prize_value": 6000,
+        "prize_amount": 6000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -234,6 +244,8 @@
         "prize_text": "$100,000 in prizes (현금 상 4개 합계 $65,000, 나머지 $35,000은 성격 미기재)",
         "prize_type": "cash_plus",
         "prize_value": 65000,
+        "prize_amount": 65000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -275,6 +287,8 @@
         "prize_text": "$20,000",
         "prize_type": "cash",
         "prize_value": 20000,
+        "prize_amount": 20000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -359,8 +373,10 @@
         "source_checked_at": "2026-12-03T07:15:00+09:00",
         "prize_text": "총 150만엔 (Newtake賞 100만엔, GP 20만엔 등)",
         "prize_type": "cash",
-        "prize_value": 9312,
+        "prize_value": 9316,
         "prize_value_approx": true,
+        "prize_amount": 1500000,
+        "prize_currency": "JPY",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -448,6 +464,8 @@
         "prize_text": "1위 $50,000 / 2위 $25,000 / 3위 $15,000 / 파이널리스트 10명 각 $2,500",
         "prize_type": "cash",
         "prize_value": 115000,
+        "prize_amount": 115000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -471,6 +489,8 @@
         "prize_text": "총 가치 $120,000 (현금 $5,000 + 혜택)",
         "prize_type": "cash_plus",
         "prize_value": 5000,
+        "prize_amount": 5000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -494,6 +514,8 @@
         "prize_text": "1위 $2,500 / 2위 $1,500 / 3위 $1,000 + 상위 20편 크레딧 (검색 발췌로 확인, 페이지 직접 확인 못 함)",
         "prize_type": "cash_plus",
         "prize_value": 5000,
+        "prize_amount": 5000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -538,6 +560,8 @@
         "prize_type": "cash_plus",
         "prize_value": 652,
         "prize_value_approx": true,
+        "prize_amount": 500,
+        "prize_currency": "GBP",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -602,6 +626,8 @@
         "prize_type": "cash",
         "prize_value": 108,
         "prize_value_approx": true,
+        "prize_amount": 10000,
+        "prize_currency": "INR",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -625,6 +651,8 @@
         "prize_text": "총 $12,000+ (Master Copy 1위 $2,000·2위 $1,000·3위 $500·4~73위 각 $60 / Social $1,000·$800·$500 / Judges' Choice $1,000·$800·$500) + 포인트·구독권",
         "prize_type": "cash_plus",
         "prize_value": 12300,
+        "prize_amount": 12300,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -668,6 +696,8 @@
         "prize_text": "$1,000 (Best AI Music Video)",
         "prize_type": "cash",
         "prize_value": 1000,
+        "prize_amount": 1000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -688,8 +718,10 @@
         "source_checked_at": "2026-11-27T07:25:00+09:00",
         "prize_text": "총 50만엔 이상 (쇼트필름·애니메이션 부문상 각 10만엔, 광고 부문상 5만엔, 특별상 각 5만엔)",
         "prize_type": "cash",
-        "prize_value": 3104,
+        "prize_value": 3105,
         "prize_value_approx": true,
+        "prize_amount": 500000,
+        "prize_currency": "JPY",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -710,8 +742,10 @@
         "source_checked_at": "2026-12-02T07:23:00+09:00",
         "prize_text": "총 500만엔",
         "prize_type": "cash",
-        "prize_value": 31039,
+        "prize_value": 31052,
         "prize_value_approx": true,
+        "prize_amount": 5000000,
+        "prize_currency": "JPY",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -758,6 +792,8 @@
         "prize_text": "$450,000+ (현금과 여행 특전 합산 표기, 현금만의 금액은 원문에 없음)",
         "prize_type": "cash_plus",
         "prize_value": 450000,
+        "prize_amount": 450000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10",
         "prize_value_approx": true
       },
@@ -780,6 +816,8 @@
         "prize_text": "총 $2,750 (부문별 $250, GP $750)",
         "prize_type": "cash",
         "prize_value": 2750,
+        "prize_amount": 2750,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -825,6 +863,8 @@
         "prize_text": "최우수 작품 $10,000 / 애니메이션 $5,000 / 연출 $2,500 / 스토리·비주얼·기술 혁신·LGBTQ+·관객 선택 각 $2,000 + Flick Pro 등",
         "prize_type": "cash_plus",
         "prize_value": 27500,
+        "prize_amount": 27500,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -866,6 +906,8 @@
         "prize_text": "$300 + PromptFrenzy 3개월($117) + 참가비 환급",
         "prize_type": "cash_plus",
         "prize_value": 300,
+        "prize_amount": 300,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -1057,6 +1099,8 @@
         "prize_text": "총 $50,000 상당 (현금 1위 $1,000×4, 2위 $750×4, 3위 $500×4 + 전시)",
         "prize_type": "cash_plus",
         "prize_value": 9000,
+        "prize_amount": 9000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -1182,6 +1226,8 @@
         "prize_text": "Gold $8,000 / Silver $4,000×3 / Bronze $2,000×6 / Social Impact $2,000 / 소셜 성과 추가 $2,000",
         "prize_type": "cash",
         "prize_value": 36000,
+        "prize_amount": 36000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -1313,6 +1359,8 @@
         "prize_text": "총 ARV $127,000 (현금 $100,000 + 크레딧, 10명)",
         "prize_type": "cash_plus",
         "prize_value": 100000,
+        "prize_amount": 100000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-10"
       },
       {
@@ -1618,6 +1666,8 @@
         "prize_text": "$500,000 (1위 5명 각 $50,000, 50명 각 $5,000)",
         "prize_type": "cash",
         "prize_value": 500000,
+        "prize_amount": 500000,
+        "prize_currency": "USD",
         "prize_checked_at": "2026-12-08"
       },
       {
