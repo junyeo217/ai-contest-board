@@ -1065,7 +1065,11 @@
         "results_confirmed": true,
         "results_published_at": "2026-12-09",
         "results_url": "https://www.sisul.or.kr/open_content/undershop/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=8971",
-        "results_evidence": "서울시설공단 공식 공지 '[안내] 제2회 잠실 미디어아트 공모전 수상작 안내'의 등록일이 2026/12/09 16:55이고, 본문은 '공모전 수상자 발표' 이미지다. 앞선 공지(msg_seq=8960, 2026/12/01)에서 발표일을 12/4에서 12/9로 변경했다고 안내했다."
+        "results_evidence": "서울시설공단 공식 공지 '[안내] 제2회 잠실 미디어아트 공모전 수상작 안내'의 등록일이 2026/12/09 16:55이고, 본문은 '공모전 수상자 발표' 이미지다. 앞선 공지(msg_seq=8960, 2026/12/01)에서 발표일을 12/4에서 12/9로 변경했다고 안내했다.",
+        "prize_text": "대상 1명 300만원, 우수상 2명 각 200만원, 장려상 4명 각 100만원, 입선 6명 각 10만원 상품권. 총 13명 1,160만원",
+        "prize_type": "cash",
+        "prize_value": 11600000,
+        "prize_checked_at": "2026-12-12"
       },
       {
         "title": "2026 내가 소개하는 서울 숏폼 공모전",
