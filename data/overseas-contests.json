@@ -2316,10 +2316,10 @@
         "title": "Atlanta AI Ad Fest 2026",
         "category": "AI 영상",
         "country": "United States / International",
-        "organizer": "SouArt Alliance",
+        "organizer": "SouArt Alliance · Atlanta International Art Academy(AIAA) 공동 주최",
         "submission_start": "2026-09-15",
         "submission_end": "2026-11-15",
-        "result_date": "2026-12-01 파이널리스트 · 2026-12-10 시상",
+        "result_date": "2026-12-10 시상 (미국 동부시간)",
         "url": "https://atlantaaiadfest.com/",
         "source_type": "official_homepage",
         "discovery_source": "aside",
@@ -2331,7 +2331,13 @@
         "results_confirmed": true,
         "results_published_at": "2026-12-10",
         "results_url": "https://www.atlantaaiadfest.com/ko/showcase",
-        "results_evidence": "주최 공식 홈페이지(https://www.atlantaaiadfest.com/ko)에 '제1회 대회 성료 · 수상작은 2026년 12월 10일에 발표되었습니다'라고 적혀 있다. 수상작 페이지(/ko/showcase)에도 '제1회 · 2026년 12월 10일 · 애틀랜타'와 'AIAF 2026 수상작과 우수작' 전시가 적혀 있다. 수상작 개별 목록은 열어 확인하지 못했다."
+        "results_evidence": "주최 공식 홈페이지(https://www.atlantaaiadfest.com/ko)에 '제1회 대회 성료 · 수상작은 2026년 12월 10일에 발표되었습니다'라고 적혀 있다. 수상작 페이지(/ko/showcase)에도 '제1회 · 2026년 12월 10일 · 애틀랜타'와 'AIAF 2026 수상작과 우수작' 전시가 적혀 있다. 수상작 개별 목록은 열어 확인하지 못했다.",
+        "prize_text": "부문별(Youth·University·Open) Grand Prix 각 $500 현금, 총 $1,500. 카테고리상은 현금 금액 미기재",
+        "prize_type": "cash",
+        "prize_value": 1500,
+        "prize_amount": 1500,
+        "prize_currency": "USD",
+        "prize_checked_at": "2026-12-12"
       },
       {
         "title": "Uzumasa JidAI Short Film Competition 2026",
