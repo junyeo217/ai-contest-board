@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:00:00+09:00",
+  "generated_at": "2026-12-13T07:00:00+09:00",
   "notice": "해외 AI 이미지·영상 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "scope": {
     "countries": [
@@ -106,29 +106,6 @@
         "prize_amount": 500000,
         "prize_currency": "USD",
         "prize_checked_at": "2026-12-08"
-      },
-      {
-        "title": "Cascade Greenlight Competition 2026",
-        "category": "AI 영상",
-        "country": "Global / Online",
-        "organizer": "Cascade Holdings Limited",
-        "submission_start": "2026-10-13",
-        "submission_end": "2026-12-15",
-        "result_date": "2027-02 초",
-        "url": "https://cascadestudio.ai/competition",
-        "source_type": "official_apply_page",
-        "discovery_source": "aside",
-        "discovery_url": "https://cascadestudio.ai/terms-submission",
-        "evidence": "Cascade 공식 공모 페이지와 제출 약관이 2026-10-13 18:00~12-15 23:59 GST 접수, 국제 성인 참가와 2027년 2월 초 결과 발표를 명시함. 1~5분 16:9 티저·트레일러·파일럿의 모든 영상 숏을 Cascade에서 생성해야 하며 외부 편집은 허용됨. 공식 약관의 국가·제재지역 제외 조건을 적용함.",
-        "summary": "Cascade에서 모든 영상 숏을 생성해 장편 이야기의 1~5분 티저·트레일러·파일럿을 제작하는 국제 공모전.",
-        "status": "진행중",
-        "source_checked_at": "2026-11-06T07:00:00+09:00",
-        "prize_text": "$100,000 in prizes (현금 상 4개 합계 $65,000, 나머지 $35,000은 성격 미기재)",
-        "prize_type": "cash_plus",
-        "prize_value": 65000,
-        "prize_amount": 65000,
-        "prize_currency": "USD",
-        "prize_checked_at": "2026-12-10"
       },
       {
         "title": "World AI Cinema Competition – JIFF 2027",
@@ -772,6 +749,31 @@
         "prize_checked_at": "2026-12-10"
       },
       {
+        "title": "Cascade Greenlight Competition 2026",
+        "category": "AI 영상",
+        "country": "Global / Online",
+        "organizer": "Cascade Holdings Limited",
+        "submission_start": "2026-10-13",
+        "submission_end": "2027-01-20",
+        "result_date": "Early 2027 (정확한 날짜 미기재)",
+        "url": "https://cascadestudio.ai/rules",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://cascadestudio.ai/terms-submission",
+        "evidence": "Cascade 공식 공모 페이지와 제출 약관이 2026-10-13 18:00~12-15 23:59 GST 접수, 국제 성인 참가와 2027년 2월 초 결과 발표를 명시함. 1~5분 16:9 티저·트레일러·파일럿의 모든 영상 숏을 Cascade에서 생성해야 하며 외부 편집은 허용됨. 공식 약관의 국가·제재지역 제외 조건을 적용함. (2026-12-13 갱신: cascadestudio.ai/rules (Last updated: 10 December 2026) 타임라인에 'Tuesday 19 January 2027 Submission Deadline: 11:59pm GST (UTC+4)'로 적혀 있다. 기존 기록의 12-15 23:59 GST(이전 제출 약관 표기)와 달라 최신 규칙 페이지 값을 따랐다. cascadestudio.ai/competition 페이지에는 마감 날짜가 없다.)",
+        "summary": "Cascade에서 모든 영상 숏을 생성해 장편 이야기의 1~5분 티저·트레일러·파일럿을 제작하는 국제 공모전.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-13T07:17:00+09:00",
+        "prize_text": "$100,000 in prizes (현금 상 4개 합계 $65,000, 나머지 $35,000은 성격 미기재)",
+        "prize_type": "cash_plus",
+        "prize_value": 65000,
+        "prize_amount": 65000,
+        "prize_currency": "USD",
+        "prize_checked_at": "2026-12-10",
+        "deadline_kst": "2027-01-20 04:59",
+        "deadline_source": "2027-01-19 23:59 UTC+4"
+      },
+      {
         "title": "WAIFF USA Los Angeles 2027",
         "category": "AI 영상",
         "country": "United States / International",
@@ -1155,6 +1157,32 @@
         "prize_text": "참가비 순수익의 20%",
         "prize_type": "cash",
         "prize_checked_at": "2026-12-10"
+      },
+      {
+        "title": "AI Cinema & Future Storytelling Section (EU-China Film Festival 9th, Global Call)",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "EU-China Film Festival",
+        "submission_start": "2026-12-08",
+        "submission_end": "2027-03-16",
+        "result_date": "미기재",
+        "url": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.eucnff.com/ai-cinema/call-for-entries-en",
+        "evidence": "공식 원문(eucnff.com 영문 Global Call)에 접수 기간이 2026-12-08 08:00 CET부터 2027-03-15 23:59:00 CET까지로 적혀 있고, 'Worldwide · Free to enter'로 표기되어 있다. 본문에 AI가 창작·제작에 실질적으로 기여해야 한다고 명시되어 있다.",
+        "summary": "전 세계 누구나 무료로 참가하는 AI 영화·단편·마이크로드라마·애니메이션 공모 부문으로, 9개 작품 부문 아래 18개 수상 자리에 각 €1,000을 준다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-13T07:17:00+09:00",
+        "deadline_kst": "2027-03-16 07:59",
+        "deadline_source": "2027-03-15 23:59 CET",
+        "prize_text": "Film Competition 18 winning places, EUR 1,000 each (total EUR 18,000). Nine award titles with China/international split. Industry Innovation Awards (8) no cash prize.",
+        "prize_type": "cash",
+        "prize_value": 19410,
+        "prize_value_approx": true,
+        "prize_amount": 18000,
+        "prize_currency": "EUR",
+        "prize_checked_at": "2026-12-13"
       },
       {
         "title": "Rome AI Festival (RAIF)",
@@ -3385,6 +3413,6 @@
       }
     ]
   },
-  "change_notes": "2026-12-12 07:00: 신규 0건, 변경 0건, 결과 확인 1건(Atlanta AI Ad Fest 2026), 섹션 이동 2건. 환율 갱신(하나은행 매매기준율, 12-12 06:41 표시값 확인: USD 1327.0). 결과 확인 근거: Atlanta AI Ad Fest 공식 홈페이지 '수상작은 2026년 12월 10일에 발표' 문구와 showcase 페이지(개별 수상작 목록은 미열람). 신규 발굴: FilmFreeway AI 검색·Higgsfield·Kling·Runway 허브 확인, 일정 확인된 신규 후보 없음(스윕 일부만 완료). 결과 미반영: Higgsfield Talent Contest·WCC#7·Fairground(수상자 있으나 게시일 미확인), each::labs·HeyGen·PixVerse Advent·Hailuo·Jade Lens(일정만 확인). Vidu AD 마감 표기 불일치(본문 12-17 vs 헤더 12-18, 기존값 유지). Cascade Greenlight 마감 미표기, JIFF 사이트 접속 실패.",
+  "change_notes": "2026-12-13 07:00: 신규 1건(AI Cinema & Future Storytelling Section (EU-China Film Festival 9th, Global Call)), 변경 1건(Cascade Greenlight Competition 2026), 결과 확인 0건, 섹션 이동 0건. 환율 변동 없음(하나은행 매매기준율 12-11 고시, 12-12 17:45 표시값: USD 1327.5). Cascade Greenlight 마감은 공식 규칙(2026-12-10 갱신) 타임라인의 2027-01-19 23:59 GST로 반영. 신규 발굴: FilmFreeway는 Cloudflare 보안 확인에 막혀 미열람(OMNI: ERRATA 2027 등 공식 원문 미확인 후보 보류), PixVerse·Vidu·Pika·Krea 등 플랫폼 챌린지 목록 미확인. 결과 게시일 확인된 항목 없음. Vidu AD 마감 표기 불일치(12-17 vs 12-18) 기존값 유지.",
   "verification_pending": []
 }
