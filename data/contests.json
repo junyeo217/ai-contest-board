@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:00:00+09:00",
+  "generated_at": "2026-12-13T19:00:00+09:00",
   "notice": "국내 AI 이미지·영상·생성형 AI 관련 공모전 공개 정보 기반 보드입니다. 공식 링크 우선, 공식 링크가 없으면 확인 가능한 후보/참고 링크를 사용합니다.",
   "sections": {
     "starting_today": [],
@@ -462,6 +462,26 @@
         "prize_type": "cash",
         "prize_value": 4000000,
         "prize_checked_at": "2026-12-10"
+      },
+      {
+        "title": "ZENprep Global AI & Marketing Challenge 2027",
+        "category": "AI 콘텐츠",
+        "organizer": "Zentryx (ZENprep)",
+        "submission_start": "2026-12-02",
+        "submission_end": "2027-01-02",
+        "result_date": "미기재",
+        "url": "https://www.zenprep.io/challenge",
+        "source_type": "official_homepage",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112736",
+        "evidence": "공식 페이지에 접수 기간 2026. 12. 2 – 2027. 1. 2, 기획서 마감 2027. 1. 9, 20팀 발표 2027. 1. 16, 시상식 2027. 2. 1(KST 기준)이 적혀 있습니다. 공식 페이지에 결과 게시일은 없고, 참가 자격은 '만 14세 이상, 고등학생·대학생 연령'으로 적혀 있습니다.",
+        "summary": "AI 기반 숏폼 영상으로 ZENprep 유저 확보 마케팅 전략을 겨루는 온라인 글로벌 챌린지입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-13T19:25:00+09:00",
+        "prize_text": "1등 100만 원, 2등 50만 원, 3등 30만 원, 인기상 20만 원 (공식 페이지 표기)",
+        "prize_type": "cash",
+        "prize_value": 2000000,
+        "prize_checked_at": "2026-12-13"
       },
       {
         "title": "뉴테이크 AI 영상 공모전 (Newtake X AI-Kive)",
