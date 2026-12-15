@@ -37,9 +37,10 @@
         "summary": "직무별 생성형 AI 활용 과제를 수행하는 실무형 AI 경진대회다.",
         "status": "진행중",
         "source_checked_at": "2026-12-14T19:17:00+09:00",
-        "prize_text": "미기재 (aggregator 표기: 시상규모 140만 원, 원문 미확인)",
-        "prize_type": "unknown",
-        "prize_checked_at": "2026-12-14"
+        "prize_text": "최우수상 1명 30만원, 우수상 3명 각 20만원, 장려상 5명 각 10만원. 총 9명 140만원",
+        "prize_type": "cash",
+        "prize_checked_at": "2026-12-15",
+        "prize_value": 1400000
       },
       {
         "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
@@ -257,10 +258,10 @@
         "summary": "서울대 학생을 대상으로 AI 도구를 활용해 게임을 만드는 겨울방학 게임잼이다.",
         "status": "진행중",
         "source_checked_at": "2026-12-14T19:17:00+09:00",
-        "prize_text": "총상금 1,100만원: 대상 500만원, 최우수상 300만원, 우수상 200만원, 아이디어 특별상 100만원 (세금 공제 후 지급, 인턴십 최종합격 혜택 병기)",
+        "prize_text": "총상금 1,100만원: 대상 500만원, 최우수상 300만원, 우수상 200만원, 아이디어 특별상 100만원 (세금 공제 후 지급, 인턴 서류·과제 전형 통과 혜택 병기)",
         "prize_type": "cash_plus",
         "prize_value": 11000000,
-        "prize_checked_at": "2026-12-14"
+        "prize_checked_at": "2026-12-15"
       },
       {
         "title": "2026 saaskr 게임 어워드 — AI로 만든 웹게임 연말 시상",
@@ -495,9 +496,10 @@
         "summary": "K-MOOC 강좌 내용을 소개하는 생성형 AI 활용 미니게임을 만드는 공모전이다.",
         "status": "진행중",
         "source_checked_at": "2026-12-14T19:17:00+09:00",
-        "prize_text": "미기재",
-        "prize_type": "unknown",
-        "prize_checked_at": "2026-12-14"
+        "prize_text": "최우수상 1명 30만원, 우수상 2명 각 20만원, 장려상 3명 각 10만원. 총 6명 100만원",
+        "prize_type": "cash",
+        "prize_checked_at": "2026-12-15",
+        "prize_value": 1000000
       },
       {
         "title": "ZENprep Global AI & Marketing Challenge 2027",
@@ -505,7 +507,7 @@
         "organizer": "Zentryx (ZENprep)",
         "submission_start": "2026-12-02",
         "submission_end": "2027-01-02",
-        "result_date": "미기재",
+        "result_date": "2027-01-16 20팀 발표 (시상식 2027-02-01)",
         "url": "https://www.zenprep.io/challenge",
         "source_type": "official_homepage",
         "discovery_source": "aside",
