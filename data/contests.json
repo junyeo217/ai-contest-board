@@ -615,9 +615,10 @@
         "summary": "멜로이 AI 캐릭터 채팅 서비스에 올리는 대학생 대상 AI 채팅 콘텐츠 공모전(12.01~01.10 접수).",
         "status": "진행중",
         "source_checked_at": "2026-12-15T19:26:00+09:00",
-        "prize_text": "미기재",
-        "prize_type": "unknown",
-        "prize_checked_at": "2026-12-15"
+        "prize_text": "최우수상 1명 현금 50만원, 우수상 5명 각 현금 20만원, 참여상 20명 각 3만원 기프티콘(추첨). 총 26명 210만원 상당",
+        "prize_type": "cash",
+        "prize_checked_at": "2026-12-15",
+        "prize_value": 2100000
       },
       {
         "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
