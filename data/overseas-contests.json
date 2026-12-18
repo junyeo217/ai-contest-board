@@ -144,7 +144,7 @@
         "source_type": "official_apply_page",
         "discovery_source": "aside",
         "discovery_url": "https://filmfreeway.com/AustralianAIFestival",
-        "evidence": "FilmFreeway 공식 페이지 Dates & Deadlines에 Opening Date 2026-11-17, Regular Deadline 2026-11-22, Late Deadline 2026-12-18, Notification Date 2026-12-20, Event Date 2026-12-23가 적혀 있다. 최종 마감 2026-12-18은 FilmFreeway 표기이며 PT 23:59 기준이다. 카테고리에 Best in AI Animation, AI Art, AI Short Films, AI Music Videos 등이 있다. (2026-12-18 재확인: FilmFreeway Dates & Deadlines block (date precedes its label): Regular Deadline = Nov 22, 2026 (passed); Late Deadline = Dec 20, 2026; Notification Date = Dec 21, 2026; Event Date = Dec 23, 2026. Awards section: 'Winners will be announced December 23rd 2026 in Brisbane, Australia and they will receive a trophy!')",
+        "evidence": "FilmFreeway 공식 페이지 Dates & Deadlines에 Opening Date 2026-11-17, Regular Deadline 2026-11-22, Late Deadline 2026-12-20, Notification Date 2026-12-21, Event Date 2026-12-23가 적혀 있다(2026-12-18 재확인에서 Late Deadline 12-18→12-20, 통지일 12-20→12-21로 바뀐 것 확인). 최종 마감 2026-12-20은 FilmFreeway 표기이며 시각이 없어 PT 23:59로 가정했다. 카테고리에 Best in AI Animation, AI Art, AI Short Films, AI Music Videos 등이 있다. (2026-12-18 재확인: FilmFreeway Dates & Deadlines block (date precedes its label): Regular Deadline = Nov 22, 2026 (passed); Late Deadline = Dec 20, 2026; Notification Date = Dec 21, 2026; Event Date = Dec 23, 2026. Awards section: 'Winners will be announced December 23rd 2026 in Brisbane, Australia and they will receive a trophy!')",
         "summary": "호주 Australian AI Festival의 AI 애니메이션·아트·단편 공모로, 접수는 2026-11-17에 시작해 Late Deadline 2026-12-20(PT)까지 받는다.",
         "status": "진행중",
         "source_checked_at": "2026-12-18T07:22:00+09:00",
