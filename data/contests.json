@@ -721,6 +721,26 @@
         "prize_checked_at": "2026-12-16"
       },
       {
+        "title": "제44회 부산국제단편영화제 인공지능(AI) 경쟁 부문 출품 공모",
+        "category": "AI 영상",
+        "organizer": "사단법인 부산국제단편영화제",
+        "submission_start": "2026-11-09",
+        "submission_end": "2027-01-11",
+        "result_date": "선정작 2027년 3월 5일 홈페이지 공고 및 개별 통보 (영화제 2027-04-22~04-27)",
+        "url": "https://bisff.org/page/?pid=recruitment01",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://bisff.org/down/BISFF2027_Submission_Rules_and_Regulations_%20Artificial_Intelligence%28AI%29_Competition%28261105%29.pdf",
+        "evidence": "공식 출품 페이지와 「인공지능(AI) 경쟁 부문 출품 규정」(2026-11-05자 PDF) 대조: \"출품 시작 2026년 11월 9일\", \"출품 마감 2027년 1월 11일 23시 59분\", \"인공지능상 상금 300만 원과 트로피\", \"Artefact MK2 상 상금 300만 원과 트로피\", 선정작 \"2027년 3월 5일\" 공고. 각본·영상·음향 등 주요 표현 요소에 AI를 활용한 작품이 출품 조건. (2026-12-19 수동 추가)",
+        "summary": "2026년 1월 이후 제작한 30분 미만 AI 활용 단편영화를 국적·주제·장르 제한 없이 받는 경쟁 부문으로, 접수는 2026-11-09부터 2027-01-11 23:59까지입니다. 출품료 €15(23,000원), 한국 최초 상영작이 원칙입니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-19T21:52:00+09:00",
+        "prize_text": "인공지능상 300만원+트로피, Artefact MK2상 300만원+트로피 (총 2개 부문, 영화제 사정에 따라 변경 가능)",
+        "prize_type": "cash_plus",
+        "prize_value": 6000000,
+        "prize_checked_at": "2026-12-19"
+      },
+      {
         "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
         "category": "AI 영상",
         "organizer": "무신사스튜디오",
