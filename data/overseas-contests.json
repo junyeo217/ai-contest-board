@@ -1953,6 +1953,28 @@
         "prize_checked_at": "2026-12-08"
       },
       {
+        "title": "AI Media Award 2027",
+        "category": "AI 영상",
+        "country": "International",
+        "organizer": "SIA Swiss Influencer Award AG / AMA AI Media Agency AG",
+        "submission_start": "2026-11-01",
+        "submission_end": "2027-09-06",
+        "result_date": "2027-10-25 통보 예정(공식 일정표). 시상식은 같은 공식 홈페이지에 10월 25일과 10월 27일이 함께 표기됨",
+        "url": "https://ai-media-award.com/en/conditions-of-participation/",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://ai-media-award.com/",
+        "evidence": "공식 홈페이지에 'AI MEDIA AWARD 2027 SUBMISSIONS OPEN', 일정표에 'Opening Date 1 November 2026', 'Regular Deadline 5 September 2027', 'Notification Date 25 October 2027', 'Event Date 25 October 2027'이 표기됨. 같은 페이지 상단에는 시상식이 'OCTOBER 27, 2027'(취리히 Kongresshaus)로 표기되어 시상식 날짜가 서로 다름. 참가 규정에도 접수 2026-11-01, 마감 2027-09-05로 표기됨. 접수는 FilmFreeway로만 받고 마감 시각은 원문에 없어 FilmFreeway 기준 PT 23:59로 간주함. 주최는 공식 Imprint의 공동 프로젝트 표기를 따름. 2026-12-22 사용자 요청으로 수동 추가.",
+        "summary": "영상의 80% 이상을 생성형 AI로 만든 작품을 받는 스위스 국제 어워드로, 광고·애니메이션·아트·패션·뮤직 클립·내러티브 6개 부문(최대 10분)이며 출품료가 있습니다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-22T08:05:00+09:00",
+        "deadline_kst": "2027-09-06 15:59",
+        "deadline_source": "2027-09-05 PT (시각 미기재, 23:59 가정)",
+        "prize_text": "미기재",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-22"
+      },
+      {
         "title": "Glasgow Filmstock International Ai Film Festival",
         "category": "AI 영상",
         "country": "International",
