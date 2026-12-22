@@ -166,7 +166,7 @@
         "discovery_source": "aside",
         "discovery_url": "https://o.youku.com/m/happywan_mrulespc",
         "evidence": "공식 규칙 페이지(o.youku.com/m/happywan_mrulespc, 규칙 이미지)에 작품 접수 2026년 12월 18일~12월 25일 23:59:59(북경시간), 수상 발표 2027년 1월 14일, 총상금 100만 위안(세전)이 적혀 있다. 참가 자격은 전공 무관 개인·팀이며 거주·국적 제한 문구는 없다. 다만 상금 지급 때 신분증 번호·사본과 수취 계좌를 받고 중국 세법에 따라 원천징수하며, 중국 법률이 적용된다.",
-        "summary": "HappyWan 모델로 만든 5분 이내 AI 영상을 Youku에 올려 총상금 100만 위안을 겨루는 공모전이다.",
+        "summary": "HappyWan 모델로 만든 5분 이상 AI 영상을 Youku에 올려 총상금 100만 위안을 겨루는 공모전이다.",
         "status": "진행중",
         "source_checked_at": "2026-12-23T07:53:00+09:00",
         "deadline_kst": "2026-12-26 00:59",
