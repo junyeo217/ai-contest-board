@@ -1191,7 +1191,7 @@
       {
         "title": "Genflick AI Film Festival",
         "category": "AI 영상",
-        "country": "International",
+        "country": "United States",
         "organizer": "Genflick AI Film Festival",
         "submission_start": "2026-12-08",
         "submission_end": "2027-02-27",
@@ -1200,14 +1200,14 @@
         "source_type": "official_apply_page",
         "discovery_source": "aside",
         "discovery_url": "https://filmfreeway.com/GenflickAIFilmFestival",
-        "evidence": "FilmFreeway 공식 페이지에 Opening Date December 8, 2026, Late Deadline February 26, 2027, Notification Date March 12, 2027, Event Date March 30, 2027이 표기되어 있다. 페이지가 생성형 AI 영화제라고 명시하며, 마감 시각과 시간대는 원문에 없다.",
+        "evidence": "FilmFreeway 공식 페이지에 Opening Date December 8, 2026, Late Deadline February 26, 2027, Notification Date March 12, 2027, Event Date March 30, 2027이 표기되어 있다. 페이지가 생성형 AI 영화제라고 명시하며, 마감 시각과 시간대는 원문에 없다. (2026-12-22 수동 정정: FilmFreeway의 'Other Sponsors and Prizes for Grand Prix Winner including $1000 in tokens and cash TBA', 'Genflick Tokens to 9 categories'와 뉴욕 연락처를 Aside로 확인. 현금 금액이 없어 총액은 넣지 않음. 참가 국적 제한 문구는 없음)",
         "summary": "생성형 AI 영상을 받는 영화제로, FilmFreeway에서 2027년 2월 26일 late deadline으로 접수한다.",
         "status": "진행중",
         "source_checked_at": "2026-12-22T07:58:00+09:00",
         "deadline_kst": "2027-02-27 16:59",
         "deadline_source": "2027-02-26 PT (시각 미기재, 23:59 가정)",
-        "prize_text": "미기재",
-        "prize_type": "unknown",
+        "prize_text": "그랑프리 $1,000 상당 토큰 + 현금(금액 추후 공지), 9개 부문 Genflick 토큰",
+        "prize_type": "cash_plus",
         "prize_checked_at": "2026-12-22"
       },
       {
@@ -1964,8 +1964,8 @@
         "source_type": "official_notice",
         "discovery_source": "aside",
         "discovery_url": "https://ai-media-award.com/",
-        "evidence": "공식 홈페이지에 'AI MEDIA AWARD 2027 SUBMISSIONS OPEN', 일정표에 'Opening Date 1 November 2026', 'Regular Deadline 5 September 2027', 'Notification Date 25 October 2027', 'Event Date 25 October 2027'이 표기됨. 같은 페이지 상단에는 시상식이 'OCTOBER 27, 2027'(취리히 Kongresshaus)로 표기되어 시상식 날짜가 서로 다름. 참가 규정에도 접수 2026-11-01, 마감 2027-09-05로 표기됨. 접수는 FilmFreeway로만 받고 마감 시각은 원문에 없어 FilmFreeway 기준 PT 23:59로 간주함. 주최는 공식 Imprint의 공동 프로젝트 표기를 따름. 2026-12-22 사용자 요청으로 수동 추가. (2026-12-22 수동 정정: 상금은 FilmFreeway의 'Prize money of CHF 500 will be awarded to the winner in each category.'(Aside 확인), 총액은 특별 부문 포함 여부가 불분명해 넣지 않음. 출품료 CHF 50과 시상식 2027-10-25(THE HALL, Dübendorf)는 공식 참가 규정에서 직접 확인. FilmFreeway 규정 본문에는 시상식이 17 October 2027로도 표기됨)",
-        "summary": "영상의 80% 이상을 생성형 AI로 만든 작품을 받는 스위스 국제 어워드로, 광고·애니메이션·아트·패션·뮤직 클립·내러티브 6개 부문(최대 10분)이며 출품료는 한 편당 CHF 50입니다.",
+        "evidence": "공식 홈페이지에 'AI MEDIA AWARD 2027 SUBMISSIONS OPEN', 일정표에 'Opening Date 1 November 2026', 'Regular Deadline 5 September 2027', 'Notification Date 25 October 2027', 'Event Date 25 October 2027'이 표기됨. 같은 페이지 상단에는 시상식이 'OCTOBER 27, 2027'(취리히 Kongresshaus)로 표기되어 시상식 날짜가 서로 다름. 참가 규정에도 접수 2026-11-01, 마감 2027-09-05로 표기됨. 접수는 FilmFreeway로만 받고 마감 시각은 원문에 없어 FilmFreeway 기준 PT 23:59로 간주함. 주최는 공식 Imprint의 공동 프로젝트 표기를 따름. 2026-12-22 사용자 요청으로 수동 추가. (2026-12-22 수동 정정: 상금은 FilmFreeway의 'Prize money of CHF 500 will be awarded to the winner in each category.'(Aside 확인), 총액은 특별 부문 포함 여부가 불분명해 넣지 않음. 출품료 CHF 50과 시상식 2027-10-25(THE HALL, Dübendorf)는 공식 참가 규정에서 직접 확인. FilmFreeway 규정 본문에는 시상식이 17 October 2027로도 표기됨) (2026-12-22 수동 정정: 국제 6개 부문의 최대 길이가 공식 참가 규정에는 10분, 공식 홈페이지에는 5분으로 표기된 것을 직접 확인)",
+        "summary": "영상의 80% 이상을 생성형 AI로 만든 작품을 받는 스위스 국제 어워드로, 광고·애니메이션·아트·패션·뮤직 클립·내러티브 6개 부문(최대 길이는 참가 규정 10분, 홈페이지 5분으로 표기가 다름)이며 출품료는 한 편당 CHF 50입니다.",
         "status": "진행중",
         "source_checked_at": "2026-12-22T08:05:00+09:00",
         "deadline_kst": "2027-09-06 15:59",
@@ -4094,7 +4094,11 @@
         "evidence": "공식 AI Media Award 2026 홈페이지에서 submission now open, 프로젝트 제출 마감이 2026-09-13으로 연장되었고 최종 쇼케이스 및 시상식은 2026-10-27 취리히에서 열린다고 확인함. 전 세계 개인·전문 에이전시·미디어 제작사가 참가 가능하며, AI 기술이 기획·디자인·제작에 핵심 역할을 한 5분 이하 audiovisual short format을 대상으로 함. 2026-09-14 재확인 시 공식 홈페이지·공식 접수 연결 페이지에서 실제 후보 또는 수상 결과 공개를 확인하지 못함.",
         "summary": "AI가 핵심적으로 쓰인 5분 이하 광고·미디어·브랜드 영상과 AI 뮤직비디오 국제 어워드. 9월 13일 접수가 종료되어 후보·결과 공개를 기다립니다.",
         "status": "발표 대기",
-        "source_checked_at": "2026-09-14T07:01:44+09:00"
+        "source_checked_at": "2026-09-14T07:01:44+09:00",
+        "results_confirmed": true,
+        "results_published_at": "2026-10-28",
+        "results_url": "https://ai-media-award.com/results-2026/",
+        "results_evidence": "공식 'Results 2026' 페이지에 국제 6개 부문과 Swiss AI Creator 특별상의 1~3위, 모두 21편의 수상작이 공개됨(AI Advertising 1위 'DIA PRÉSENCE' Claudia Lalau). 시상식은 2026-10-27 취리히 Kongresshaus. 게시일은 페이지 메타데이터 datePublished 2026-10-28 기준임."
       },
       {
         "title": "AAIFF 2026 – Astana AI Film Festival",
