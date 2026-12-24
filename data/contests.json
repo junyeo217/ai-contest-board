@@ -919,6 +919,26 @@
         "prize_type": "cash",
         "prize_value": 5000000,
         "prize_checked_at": "2026-12-12"
+      },
+      {
+        "title": "우분투하우스 AI 영상 공모전",
+        "category": "AI 영상",
+        "organizer": "주식회사 우분투 하우스",
+        "submission_start": "2026-12-21",
+        "submission_end": "2027-03-10",
+        "result_date": "2027.3.17.(수) 개별 발표",
+        "url": "https://주택마련.com/house-preview/ai-video-entry.html",
+        "source_type": "official_apply_page",
+        "discovery_source": "aside",
+        "discovery_url": "https://www.wevity.com/?c=find&s=1&gbn=viewok&gp=1&ix=113085",
+        "evidence": "공식 접수 페이지 원문: '영상 접수 2026.12.21.(월) ~ 2027.3.10.(수) 마지막 날 오후 2시까지', '수상 발표 2027.3.17.(수) 개별 발표', '생성형 AI로 만든 숏폼 (쇼츠·릴스)', '참가비 무료 · 주택 응모와는 별개', '만 19세 이상 성인입니다'. 주최는 같은 페이지의 개인정보 수집 주체와 회사 정보에 적힌 '주식회사 우분투 하우스'. 같은 업체가 '응모금 1회 기준 5,000원', '주택 가격 13억 원'인 주택 추첨을 운영한다. (2026-12-24 사용자 확인 후 게재)",
+        "summary": "유료 주택 추첨을 운영하는 우분투하우스의 홍보 영상을 생성형 AI로 만드는 세로 9:16, 30초 내외 숏폼 공모전이다. 만 19세 이상이면 참가비 없이 응모할 수 있고, 마감은 2027년 3월 10일 오후 2시다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-24T20:13:00+09:00",
+        "prize_text": "총상금 200만원 상당: 1등 100만원 1명, 2등 50만원 1명, 참가상(추첨) 신세계상품권 5만원권 10명",
+        "prize_type": "cash",
+        "prize_value": 2000000,
+        "prize_checked_at": "2026-12-24"
       }
     ],
     "awaiting_results": [
