@@ -605,6 +605,25 @@
         "prize_checked_at": "2026-12-23"
       },
       {
+        "title": "2027 괴산축제 상징물 디자인 공모전",
+        "category": "AI 디자인",
+        "organizer": "중원대학교 지역발전연구소",
+        "submission_start": "2026-12-24",
+        "submission_end": "2027-01-10",
+        "result_date": "2027-01-13 결과발표 (시상식 2027-01-18)",
+        "url": "https://www.instagram.com/p/DhT5CQ-nx1L/",
+        "source_type": "official_notice",
+        "discovery_source": "aside",
+        "discovery_url": "https://linkareer.com/activity/373563",
+        "evidence": "괴산군 공식 인스타그램(@goesangun) 게시물과 포스터 원문: '공모대상 중원대학교 학생 및 괴산 지역민', '접수기간 공고일 ~ 2027. 1. 10.(일)', '결과발표 2027. 1. 13.(수)', '생성형 AI 활용 가능, 사용 도구 및 활용 범위 명시', '1인(팀) 1작품 제출', '주최·주관 중원대학교 지역발전연구소'. 접수 시작일은 게시일(2026-12-24 KST)과 링커리어의 접수기간(2026.12.24~)을 따랐다. (2026-12-26 사용자 확인 후 게재)",
+        "summary": "중원대학교 학생과 괴산 지역민만 참가할 수 있는 디자인 공모전이다. 괴산 축제의 로고·상징 그래픽, 굿즈, 상품·패키지를 받으며, 생성형 AI는 필수가 아니지만 사용 도구와 범위를 밝히면 쓸 수 있다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-26T22:34:00+09:00",
+        "prize_text": "대상 1명(팀) 50만원 상당, 최우수상 1명(팀) 30만원 상당, 우수상 1명(팀) 20만원 상당, 장려상 10명(팀) 5만원 상당 특산품",
+        "prize_type": "unknown",
+        "prize_checked_at": "2026-12-26"
+      },
+      {
         "title": "GenRank.com 개발·영상 공모전 2027",
         "category": "AI 영상",
         "organizer": "주식회사 어크로스(GenRank.com)",
