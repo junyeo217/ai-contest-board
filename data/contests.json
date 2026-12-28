@@ -858,6 +858,26 @@
         "prize_checked_at": "2026-12-17"
       },
       {
+        "title": "SCENE BL·로맨스판타지 숏드라마 공모전",
+        "category": "AI 영상",
+        "organizer": "씬(SCENE)",
+        "submission_start": "2026-12-01",
+        "submission_end": "2027-01-31",
+        "result_date": "2027년 2월 중순",
+        "url": "https://scenedramas.com/#contest/romance",
+        "source_type": "official_homepage",
+        "discovery_source": "aside",
+        "discovery_url": "https://scenedramas.com/competition",
+        "evidence": "공식 요강: '접수: 2026년 12월 1일 00:00부터 2027년 1월 31일 23:59까지, 한국시간. 결과 발표: 2027년 2월 중순', '대상 1팀 50만 원, 최우수상 1팀 30만 원, 우수상 1팀 10만 원', '총상금 90만 원이며 세전 금액입니다', 'AI 제작과 일반 실사 작품 모두 출품할 수 있습니다', '참가비는 없으며 개인·팀 모두 참여할 수 있습니다', '기존 2026 SCENE 숏드라마 공모전과 별개로 진행합니다'. 운영사는 사이트 사업자정보의 상호 '씬'을 따랐다. (2026-12-28 사용자 확인 후 게재)",
+        "summary": "BL 또는 로맨스판타지 장르의 5화 이상(회당 본편 1분 20초 이상) 숏드라마를 모집하는 공모전이다. AI 제작과 실사 모두 가능하고 참가비는 없으며, 일반 SCENE 숏드라마 공모전과는 별도로 신청한다.",
+        "status": "진행중",
+        "source_checked_at": "2026-12-28T20:29:00+09:00",
+        "prize_text": "총상금 90만 원 (대상 50만·최우수 30만·우수 10만 원, 각 1팀, 세전)",
+        "prize_type": "cash",
+        "prize_value": 900000,
+        "prize_checked_at": "2026-12-28"
+      },
+      {
         "title": "제2회 대전국제AI영화제(DIAIF) 출품 공모",
         "category": "AI 영상",
         "organizer": "대전국제AI영화제 사무국(대전영화협회 씬영사이)",
